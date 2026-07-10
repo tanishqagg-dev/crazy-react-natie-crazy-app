@@ -1,0 +1,2717 @@
+{
+  "generatedFrom": [
+    "ig_0029dafb13c82caa016a499d127c1c819197d866e03c1d145e.png",
+    "ig_0029dafb13c82caa016a499dbb4c808191ac2c04d85e756a44.png",
+    "ig_0029dafb13c82caa016a499e0513e48191be09c2d5c812c95a.png",
+    "ig_0029dafb13c82caa016a499e5303ac819198f65332064ccf8b.png",
+    "ig_08227f67e45405dd016a4a1108fd20819192a1d50cb9407aa7.png",
+    "ig_08227f67e45405dd016a4a1187d9d8819195d974d498bcd2c8.png",
+    "ig_08227f67e45405dd016a4a121e79c4819187925b70fe0aab62.png",
+    "ig_08227f67e45405dd016a4a127ca1cc81918fec7dfb4b4192a0.png",
+    "ig_08227f67e45405dd016a4a13086cb08191b8808920f92b06c3.png"
+  ],
+  "count": 192,
+  "note": "Assets were generated as imagegen source sheets, cropped into individual PNG files, then wrapped into static and subtly animated self-contained SVG files.",
+  "animated": true,
+  "groups": {
+    "avatar": 20,
+    "skills": 24,
+    "proof-ui": 24,
+    "world": 24,
+    "animated-portals": 20,
+    "animated-props": 20,
+    "micro-effects": 20,
+    "room-details": 20,
+    "ui-motion": 20
+  },
+  "assets": [
+    {
+      "name": "avatar-idle-01",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-idle-01.png",
+      "svg": "/assets/imagegen-game/svg/avatar-idle-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-idle-01.svg",
+      "cell": {
+        "col": 0,
+        "row": 0,
+        "width": 251,
+        "height": 314
+      }
+    },
+    {
+      "name": "avatar-idle-02-blink",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-idle-02-blink.png",
+      "svg": "/assets/imagegen-game/svg/avatar-idle-02-blink.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-idle-02-blink.svg",
+      "cell": {
+        "col": 1,
+        "row": 0,
+        "width": 251,
+        "height": 314
+      }
+    },
+    {
+      "name": "avatar-idle-03-breathe",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-idle-03-breathe.png",
+      "svg": "/assets/imagegen-game/svg/avatar-idle-03-breathe.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-idle-03-breathe.svg",
+      "cell": {
+        "col": 2,
+        "row": 0,
+        "width": 250,
+        "height": 314
+      }
+    },
+    {
+      "name": "avatar-idle-04-look",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-idle-04-look.png",
+      "svg": "/assets/imagegen-game/svg/avatar-idle-04-look.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-idle-04-look.svg",
+      "cell": {
+        "col": 3,
+        "row": 0,
+        "width": 251,
+        "height": 314
+      }
+    },
+    {
+      "name": "avatar-walk-01",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-walk-01.png",
+      "svg": "/assets/imagegen-game/svg/avatar-walk-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-walk-01.svg",
+      "cell": {
+        "col": 4,
+        "row": 0,
+        "width": 251,
+        "height": 314
+      }
+    },
+    {
+      "name": "avatar-walk-02",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-walk-02.png",
+      "svg": "/assets/imagegen-game/svg/avatar-walk-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-walk-02.svg",
+      "cell": {
+        "col": 0,
+        "row": 1,
+        "width": 251,
+        "height": 313
+      }
+    },
+    {
+      "name": "avatar-walk-03",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-walk-03.png",
+      "svg": "/assets/imagegen-game/svg/avatar-walk-03.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-walk-03.svg",
+      "cell": {
+        "col": 1,
+        "row": 1,
+        "width": 251,
+        "height": 313
+      }
+    },
+    {
+      "name": "avatar-walk-04",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-walk-04.png",
+      "svg": "/assets/imagegen-game/svg/avatar-walk-04.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-walk-04.svg",
+      "cell": {
+        "col": 2,
+        "row": 1,
+        "width": 250,
+        "height": 313
+      }
+    },
+    {
+      "name": "avatar-jump-up",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-jump-up.png",
+      "svg": "/assets/imagegen-game/svg/avatar-jump-up.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-jump-up.svg",
+      "cell": {
+        "col": 3,
+        "row": 1,
+        "width": 251,
+        "height": 313
+      }
+    },
+    {
+      "name": "avatar-land",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-land.png",
+      "svg": "/assets/imagegen-game/svg/avatar-land.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-land.svg",
+      "cell": {
+        "col": 4,
+        "row": 1,
+        "width": 251,
+        "height": 313
+      }
+    },
+    {
+      "name": "avatar-point-right",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-point-right.png",
+      "svg": "/assets/imagegen-game/svg/avatar-point-right.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-point-right.svg",
+      "cell": {
+        "col": 0,
+        "row": 2,
+        "width": 251,
+        "height": 314
+      }
+    },
+    {
+      "name": "avatar-talk",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-talk.png",
+      "svg": "/assets/imagegen-game/svg/avatar-talk.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-talk.svg",
+      "cell": {
+        "col": 1,
+        "row": 2,
+        "width": 251,
+        "height": 314
+      }
+    },
+    {
+      "name": "avatar-sit",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-sit.png",
+      "svg": "/assets/imagegen-game/svg/avatar-sit.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-sit.svg",
+      "cell": {
+        "col": 2,
+        "row": 2,
+        "width": 250,
+        "height": 314
+      }
+    },
+    {
+      "name": "avatar-sleep",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-sleep.png",
+      "svg": "/assets/imagegen-game/svg/avatar-sleep.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-sleep.svg",
+      "cell": {
+        "col": 3,
+        "row": 2,
+        "width": 251,
+        "height": 314
+      }
+    },
+    {
+      "name": "avatar-hold-laptop",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-hold-laptop.png",
+      "svg": "/assets/imagegen-game/svg/avatar-hold-laptop.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-hold-laptop.svg",
+      "cell": {
+        "col": 4,
+        "row": 2,
+        "width": 251,
+        "height": 314
+      }
+    },
+    {
+      "name": "avatar-hold-notebook",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-hold-notebook.png",
+      "svg": "/assets/imagegen-game/svg/avatar-hold-notebook.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-hold-notebook.svg",
+      "cell": {
+        "col": 0,
+        "row": 3,
+        "width": 251,
+        "height": 313
+      }
+    },
+    {
+      "name": "avatar-idea-cube",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-idea-cube.png",
+      "svg": "/assets/imagegen-game/svg/avatar-idea-cube.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-idea-cube.svg",
+      "cell": {
+        "col": 1,
+        "row": 3,
+        "width": 251,
+        "height": 313
+      }
+    },
+    {
+      "name": "avatar-present-map",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-present-map.png",
+      "svg": "/assets/imagegen-game/svg/avatar-present-map.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-present-map.svg",
+      "cell": {
+        "col": 2,
+        "row": 3,
+        "width": 250,
+        "height": 313
+      }
+    },
+    {
+      "name": "avatar-health-scan",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-health-scan.png",
+      "svg": "/assets/imagegen-game/svg/avatar-health-scan.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-health-scan.svg",
+      "cell": {
+        "col": 3,
+        "row": 3,
+        "width": 251,
+        "height": 313
+      }
+    },
+    {
+      "name": "avatar-celebrate",
+      "group": "avatar",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/avatar-source.png",
+      "png": "/assets/imagegen-game/png/avatar-celebrate.png",
+      "svg": "/assets/imagegen-game/svg/avatar-celebrate.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/avatar-celebrate.svg",
+      "cell": {
+        "col": 4,
+        "row": 3,
+        "width": 251,
+        "height": 313
+      }
+    },
+    {
+      "name": "skill-product-compass",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-product-compass.png",
+      "svg": "/assets/imagegen-game/svg/skill-product-compass.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-product-compass.svg",
+      "cell": {
+        "col": 0,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-idea-lightbulb",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-idea-lightbulb.png",
+      "svg": "/assets/imagegen-game/svg/skill-idea-lightbulb.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-idea-lightbulb.svg",
+      "cell": {
+        "col": 1,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-ai-cube",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-ai-cube.png",
+      "svg": "/assets/imagegen-game/svg/skill-ai-cube.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-ai-cube.svg",
+      "cell": {
+        "col": 2,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-copy-pencil",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-copy-pencil.png",
+      "svg": "/assets/imagegen-game/svg/skill-copy-pencil.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-copy-pencil.svg",
+      "cell": {
+        "col": 3,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-automation-gear",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-automation-gear.png",
+      "svg": "/assets/imagegen-game/svg/skill-automation-gear.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-automation-gear.svg",
+      "cell": {
+        "col": 4,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-code-brackets",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-code-brackets.png",
+      "svg": "/assets/imagegen-game/svg/skill-code-brackets.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-code-brackets.svg",
+      "cell": {
+        "col": 5,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-growth-chart",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-growth-chart.png",
+      "svg": "/assets/imagegen-game/svg/skill-growth-chart.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-growth-chart.svg",
+      "cell": {
+        "col": 0,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-open-book",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-open-book.png",
+      "svg": "/assets/imagegen-game/svg/skill-open-book.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-open-book.svg",
+      "cell": {
+        "col": 1,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-health-scanner",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-health-scanner.png",
+      "svg": "/assets/imagegen-game/svg/skill-health-scanner.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-health-scanner.svg",
+      "cell": {
+        "col": 2,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-web-screen",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-web-screen.png",
+      "svg": "/assets/imagegen-game/svg/skill-web-screen.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-web-screen.svg",
+      "cell": {
+        "col": 3,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-game-controller",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-game-controller.png",
+      "svg": "/assets/imagegen-game/svg/skill-game-controller.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-game-controller.svg",
+      "cell": {
+        "col": 4,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-outreach-plane",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-outreach-plane.png",
+      "svg": "/assets/imagegen-game/svg/skill-outreach-plane.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-outreach-plane.svg",
+      "cell": {
+        "col": 5,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-program-blueprint",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-program-blueprint.png",
+      "svg": "/assets/imagegen-game/svg/skill-program-blueprint.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-program-blueprint.svg",
+      "cell": {
+        "col": 0,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-judging-clipboard",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-judging-clipboard.png",
+      "svg": "/assets/imagegen-game/svg/skill-judging-clipboard.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-judging-clipboard.svg",
+      "cell": {
+        "col": 1,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-community-people",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-community-people.png",
+      "svg": "/assets/imagegen-game/svg/skill-community-people.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-community-people.svg",
+      "cell": {
+        "col": 2,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-research-magnifier",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-research-magnifier.png",
+      "svg": "/assets/imagegen-game/svg/skill-research-magnifier.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-research-magnifier.svg",
+      "cell": {
+        "col": 3,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-learning-path-map",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-learning-path-map.png",
+      "svg": "/assets/imagegen-game/svg/skill-learning-path-map.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-learning-path-map.svg",
+      "cell": {
+        "col": 4,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-hospital-cross-scanner",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-hospital-cross-scanner.png",
+      "svg": "/assets/imagegen-game/svg/skill-hospital-cross-scanner.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-hospital-cross-scanner.svg",
+      "cell": {
+        "col": 5,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-cursor-sparkle",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-cursor-sparkle.png",
+      "svg": "/assets/imagegen-game/svg/skill-cursor-sparkle.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-cursor-sparkle.svg",
+      "cell": {
+        "col": 0,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-folder",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-folder.png",
+      "svg": "/assets/imagegen-game/svg/skill-folder.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-folder.svg",
+      "cell": {
+        "col": 1,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-calendar",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-calendar.png",
+      "svg": "/assets/imagegen-game/svg/skill-calendar.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-calendar.svg",
+      "cell": {
+        "col": 2,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-trophy-star",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-trophy-star.png",
+      "svg": "/assets/imagegen-game/svg/skill-trophy-star.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-trophy-star.svg",
+      "cell": {
+        "col": 3,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-speech-bubble",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-speech-bubble.png",
+      "svg": "/assets/imagegen-game/svg/skill-speech-bubble.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-speech-bubble.svg",
+      "cell": {
+        "col": 4,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "skill-settings-slider",
+      "group": "skills",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/skills-source.png",
+      "png": "/assets/imagegen-game/png/skill-settings-slider.png",
+      "svg": "/assets/imagegen-game/svg/skill-settings-slider.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/skill-settings-slider.svg",
+      "cell": {
+        "col": 5,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "badge-iit-style-trophy",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/badge-iit-style-trophy.png",
+      "svg": "/assets/imagegen-game/svg/badge-iit-style-trophy.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/badge-iit-style-trophy.svg",
+      "cell": {
+        "col": 0,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "badge-runner-up-star",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/badge-runner-up-star.png",
+      "svg": "/assets/imagegen-game/svg/badge-runner-up-star.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/badge-runner-up-star.svg",
+      "cell": {
+        "col": 1,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "badge-scholarship-coin",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/badge-scholarship-coin.png",
+      "svg": "/assets/imagegen-game/svg/badge-scholarship-coin.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/badge-scholarship-coin.svg",
+      "cell": {
+        "col": 2,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "badge-global-reach",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/badge-global-reach.png",
+      "svg": "/assets/imagegen-game/svg/badge-global-reach.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/badge-global-reach.svg",
+      "cell": {
+        "col": 3,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "badge-collaboration-handshake",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/badge-collaboration-handshake.png",
+      "svg": "/assets/imagegen-game/svg/badge-collaboration-handshake.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/badge-collaboration-handshake.svg",
+      "cell": {
+        "col": 4,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "badge-hospital-testing",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/badge-hospital-testing.png",
+      "svg": "/assets/imagegen-game/svg/badge-hospital-testing.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/badge-hospital-testing.svg",
+      "cell": {
+        "col": 5,
+        "row": 0,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "badge-certificate",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/badge-certificate.png",
+      "svg": "/assets/imagegen-game/svg/badge-certificate.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/badge-certificate.svg",
+      "cell": {
+        "col": 0,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "badge-lab-flask",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/badge-lab-flask.png",
+      "svg": "/assets/imagegen-game/svg/badge-lab-flask.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/badge-lab-flask.svg",
+      "cell": {
+        "col": 1,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "badge-shield",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/badge-shield.png",
+      "svg": "/assets/imagegen-game/svg/badge-shield.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/badge-shield.svg",
+      "cell": {
+        "col": 2,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "badge-crown",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/badge-crown.png",
+      "svg": "/assets/imagegen-game/svg/badge-crown.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/badge-crown.svg",
+      "cell": {
+        "col": 3,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "ui-play-button",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/ui-play-button.png",
+      "svg": "/assets/imagegen-game/svg/ui-play-button.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-play-button.svg",
+      "cell": {
+        "col": 4,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "ui-check-button",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/ui-check-button.png",
+      "svg": "/assets/imagegen-game/svg/ui-check-button.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-check-button.svg",
+      "cell": {
+        "col": 5,
+        "row": 1,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "ui-close-button",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/ui-close-button.png",
+      "svg": "/assets/imagegen-game/svg/ui-close-button.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-close-button.svg",
+      "cell": {
+        "col": 0,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "ui-info-button",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/ui-info-button.png",
+      "svg": "/assets/imagegen-game/svg/ui-info-button.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-info-button.svg",
+      "cell": {
+        "col": 1,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "ui-dialogue-bubble",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/ui-dialogue-bubble.png",
+      "svg": "/assets/imagegen-game/svg/ui-dialogue-bubble.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-dialogue-bubble.svg",
+      "cell": {
+        "col": 2,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "ui-map-button",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/ui-map-button.png",
+      "svg": "/assets/imagegen-game/svg/ui-map-button.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-map-button.svg",
+      "cell": {
+        "col": 3,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "ui-lock-button",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/ui-lock-button.png",
+      "svg": "/assets/imagegen-game/svg/ui-lock-button.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-lock-button.svg",
+      "cell": {
+        "col": 4,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "ui-settings-button",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/ui-settings-button.png",
+      "svg": "/assets/imagegen-game/svg/ui-settings-button.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-settings-button.svg",
+      "cell": {
+        "col": 5,
+        "row": 2,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "particle-yellow-sparkle",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/particle-yellow-sparkle.png",
+      "svg": "/assets/imagegen-game/svg/particle-yellow-sparkle.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/particle-yellow-sparkle.svg",
+      "cell": {
+        "col": 0,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "particle-blue-sparkle",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/particle-blue-sparkle.png",
+      "svg": "/assets/imagegen-game/svg/particle-blue-sparkle.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/particle-blue-sparkle.svg",
+      "cell": {
+        "col": 1,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "particle-green-sparkle",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/particle-green-sparkle.png",
+      "svg": "/assets/imagegen-game/svg/particle-green-sparkle.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/particle-green-sparkle.svg",
+      "cell": {
+        "col": 2,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "particle-cursor-trail",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/particle-cursor-trail.png",
+      "svg": "/assets/imagegen-game/svg/particle-cursor-trail.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/particle-cursor-trail.svg",
+      "cell": {
+        "col": 3,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "particle-gray-dust",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/particle-gray-dust.png",
+      "svg": "/assets/imagegen-game/svg/particle-gray-dust.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/particle-gray-dust.svg",
+      "cell": {
+        "col": 4,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "particle-confetti-burst",
+      "group": "proof-ui",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/proof-ui-source.png",
+      "png": "/assets/imagegen-game/png/particle-confetti-burst.png",
+      "svg": "/assets/imagegen-game/svg/particle-confetti-burst.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/particle-confetti-burst.svg",
+      "cell": {
+        "col": 5,
+        "row": 3,
+        "width": 256,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-study-desk-laptop",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-study-desk-laptop.png",
+      "svg": "/assets/imagegen-game/svg/prop-study-desk-laptop.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-study-desk-laptop.svg",
+      "cell": {
+        "col": 0,
+        "row": 0,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "prop-small-plant",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-small-plant.png",
+      "svg": "/assets/imagegen-game/svg/prop-small-plant.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-small-plant.svg",
+      "cell": {
+        "col": 1,
+        "row": 0,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "prop-planning-whiteboard",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-planning-whiteboard.png",
+      "svg": "/assets/imagegen-game/svg/prop-planning-whiteboard.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-planning-whiteboard.svg",
+      "cell": {
+        "col": 2,
+        "row": 0,
+        "width": 278,
+        "height": 236
+      }
+    },
+    {
+      "name": "prop-innovation-stage",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-innovation-stage.png",
+      "svg": "/assets/imagegen-game/svg/prop-innovation-stage.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-innovation-stage.svg",
+      "cell": {
+        "col": 3,
+        "row": 0,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "prop-book-stack",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-book-stack.png",
+      "svg": "/assets/imagegen-game/svg/prop-book-stack.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-book-stack.svg",
+      "cell": {
+        "col": 4,
+        "row": 0,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "prop-filing-cabinet",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-filing-cabinet.png",
+      "svg": "/assets/imagegen-game/svg/prop-filing-cabinet.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-filing-cabinet.svg",
+      "cell": {
+        "col": 5,
+        "row": 0,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "prop-microscope",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-microscope.png",
+      "svg": "/assets/imagegen-game/svg/prop-microscope.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-microscope.svg",
+      "cell": {
+        "col": 0,
+        "row": 1,
+        "width": 277,
+        "height": 237
+      }
+    },
+    {
+      "name": "prop-health-scanner-bed",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-health-scanner-bed.png",
+      "svg": "/assets/imagegen-game/svg/prop-health-scanner-bed.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-health-scanner-bed.svg",
+      "cell": {
+        "col": 1,
+        "row": 1,
+        "width": 277,
+        "height": 237
+      }
+    },
+    {
+      "name": "prop-future-portal",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-future-portal.png",
+      "svg": "/assets/imagegen-game/svg/prop-future-portal.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-future-portal.svg",
+      "cell": {
+        "col": 2,
+        "row": 1,
+        "width": 278,
+        "height": 237
+      }
+    },
+    {
+      "name": "prop-ladder",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-ladder.png",
+      "svg": "/assets/imagegen-game/svg/prop-ladder.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-ladder.svg",
+      "cell": {
+        "col": 3,
+        "row": 1,
+        "width": 277,
+        "height": 237
+      }
+    },
+    {
+      "name": "prop-window",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-window.png",
+      "svg": "/assets/imagegen-game/svg/prop-window.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-window.svg",
+      "cell": {
+        "col": 4,
+        "row": 1,
+        "width": 277,
+        "height": 237
+      }
+    },
+    {
+      "name": "prop-door",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/prop-door.png",
+      "svg": "/assets/imagegen-game/svg/prop-door.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-door.svg",
+      "cell": {
+        "col": 5,
+        "row": 1,
+        "width": 277,
+        "height": 237
+      }
+    },
+    {
+      "name": "tile-paper-floor",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/tile-paper-floor.png",
+      "svg": "/assets/imagegen-game/svg/tile-paper-floor.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/tile-paper-floor.svg",
+      "cell": {
+        "col": 0,
+        "row": 2,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "tile-grass-floor",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/tile-grass-floor.png",
+      "svg": "/assets/imagegen-game/svg/tile-grass-floor.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/tile-grass-floor.svg",
+      "cell": {
+        "col": 1,
+        "row": 2,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "tile-stone-floor",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/tile-stone-floor.png",
+      "svg": "/assets/imagegen-game/svg/tile-stone-floor.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/tile-stone-floor.svg",
+      "cell": {
+        "col": 2,
+        "row": 2,
+        "width": 278,
+        "height": 236
+      }
+    },
+    {
+      "name": "tile-wood-floor",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/tile-wood-floor.png",
+      "svg": "/assets/imagegen-game/svg/tile-wood-floor.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/tile-wood-floor.svg",
+      "cell": {
+        "col": 3,
+        "row": 2,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "tile-lab-wall",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/tile-lab-wall.png",
+      "svg": "/assets/imagegen-game/svg/tile-lab-wall.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/tile-lab-wall.svg",
+      "cell": {
+        "col": 4,
+        "row": 2,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "tile-portal-floor",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/tile-portal-floor.png",
+      "svg": "/assets/imagegen-game/svg/tile-portal-floor.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/tile-portal-floor.svg",
+      "cell": {
+        "col": 5,
+        "row": 2,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "room-profile-card",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/room-profile-card.png",
+      "svg": "/assets/imagegen-game/svg/room-profile-card.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/room-profile-card.svg",
+      "cell": {
+        "col": 0,
+        "row": 3,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "room-topperly-learning",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/room-topperly-learning.png",
+      "svg": "/assets/imagegen-game/svg/room-topperly-learning.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/room-topperly-learning.svg",
+      "cell": {
+        "col": 1,
+        "row": 3,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "room-project-grid-innovation",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/room-project-grid-innovation.png",
+      "svg": "/assets/imagegen-game/svg/room-project-grid-innovation.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/room-project-grid-innovation.svg",
+      "cell": {
+        "col": 2,
+        "row": 3,
+        "width": 278,
+        "height": 236
+      }
+    },
+    {
+      "name": "room-aestrum-studio",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/room-aestrum-studio.png",
+      "svg": "/assets/imagegen-game/svg/room-aestrum-studio.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/room-aestrum-studio.svg",
+      "cell": {
+        "col": 3,
+        "row": 3,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "room-oroscan-health-lab",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/room-oroscan-health-lab.png",
+      "svg": "/assets/imagegen-game/svg/room-oroscan-health-lab.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/room-oroscan-health-lab.svg",
+      "cell": {
+        "col": 4,
+        "row": 3,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "room-future-portal",
+      "group": "world",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/world-source.png",
+      "png": "/assets/imagegen-game/png/room-future-portal.png",
+      "svg": "/assets/imagegen-game/svg/room-future-portal.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/room-future-portal.svg",
+      "cell": {
+        "col": 5,
+        "row": 3,
+        "width": 277,
+        "height": 236
+      }
+    },
+    {
+      "name": "portal-future-idle-01",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-future-idle-01.png",
+      "svg": "/assets/imagegen-game/svg/portal-future-idle-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-future-idle-01.svg",
+      "cell": {
+        "col": 0,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-future-idle-02",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-future-idle-02.png",
+      "svg": "/assets/imagegen-game/svg/portal-future-idle-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-future-idle-02.svg",
+      "cell": {
+        "col": 1,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-future-idle-03",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-future-idle-03.png",
+      "svg": "/assets/imagegen-game/svg/portal-future-idle-03.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-future-idle-03.svg",
+      "cell": {
+        "col": 2,
+        "row": 0,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-future-open-01",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-future-open-01.png",
+      "svg": "/assets/imagegen-game/svg/portal-future-open-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-future-open-01.svg",
+      "cell": {
+        "col": 3,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-future-open-02",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-future-open-02.png",
+      "svg": "/assets/imagegen-game/svg/portal-future-open-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-future-open-02.svg",
+      "cell": {
+        "col": 4,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-profile-doorway-idle",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-profile-doorway-idle.png",
+      "svg": "/assets/imagegen-game/svg/portal-profile-doorway-idle.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-profile-doorway-idle.svg",
+      "cell": {
+        "col": 0,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-profile-doorway-glow",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-profile-doorway-glow.png",
+      "svg": "/assets/imagegen-game/svg/portal-profile-doorway-glow.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-profile-doorway-glow.svg",
+      "cell": {
+        "col": 1,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-skills-doorway",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-skills-doorway.png",
+      "svg": "/assets/imagegen-game/svg/portal-skills-doorway.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-skills-doorway.svg",
+      "cell": {
+        "col": 2,
+        "row": 1,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-projects-map-doorway",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-projects-map-doorway.png",
+      "svg": "/assets/imagegen-game/svg/portal-projects-map-doorway.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-projects-map-doorway.svg",
+      "cell": {
+        "col": 3,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-proof-wall-doorway",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-proof-wall-doorway.png",
+      "svg": "/assets/imagegen-game/svg/portal-proof-wall-doorway.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-proof-wall-doorway.svg",
+      "cell": {
+        "col": 4,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-topperly-room",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-topperly-room.png",
+      "svg": "/assets/imagegen-game/svg/portal-topperly-room.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-topperly-room.svg",
+      "cell": {
+        "col": 0,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-project-grid-arena",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-project-grid-arena.png",
+      "svg": "/assets/imagegen-game/svg/portal-project-grid-arena.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-project-grid-arena.svg",
+      "cell": {
+        "col": 1,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-aestrum-studio",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-aestrum-studio.png",
+      "svg": "/assets/imagegen-game/svg/portal-aestrum-studio.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-aestrum-studio.svg",
+      "cell": {
+        "col": 2,
+        "row": 2,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-oroscan-lab",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-oroscan-lab.png",
+      "svg": "/assets/imagegen-game/svg/portal-oroscan-lab.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-oroscan-lab.svg",
+      "cell": {
+        "col": 3,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "portal-contact",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/portal-contact.png",
+      "svg": "/assets/imagegen-game/svg/portal-contact.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/portal-contact.svg",
+      "cell": {
+        "col": 4,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "gate-unlock-closed",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/gate-unlock-closed.png",
+      "svg": "/assets/imagegen-game/svg/gate-unlock-closed.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/gate-unlock-closed.svg",
+      "cell": {
+        "col": 0,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "gate-unlock-opening",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/gate-unlock-opening.png",
+      "svg": "/assets/imagegen-game/svg/gate-unlock-opening.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/gate-unlock-opening.svg",
+      "cell": {
+        "col": 1,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "gate-unlock-open",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/gate-unlock-open.png",
+      "svg": "/assets/imagegen-game/svg/gate-unlock-open.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/gate-unlock-open.svg",
+      "cell": {
+        "col": 2,
+        "row": 3,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "checkpoint-ring",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/checkpoint-ring.png",
+      "svg": "/assets/imagegen-game/svg/checkpoint-ring.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/checkpoint-ring.svg",
+      "cell": {
+        "col": 3,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "final-exit-door",
+      "group": "animated-portals",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-portals-source.png",
+      "png": "/assets/imagegen-game/png/final-exit-door.png",
+      "svg": "/assets/imagegen-game/svg/final-exit-door.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/final-exit-door.svg",
+      "cell": {
+        "col": 4,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-laptop-glow-01",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-laptop-glow-01.png",
+      "svg": "/assets/imagegen-game/svg/prop-laptop-glow-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-laptop-glow-01.svg",
+      "cell": {
+        "col": 0,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-laptop-glow-02",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-laptop-glow-02.png",
+      "svg": "/assets/imagegen-game/svg/prop-laptop-glow-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-laptop-glow-02.svg",
+      "cell": {
+        "col": 1,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-notebook-pages-01",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-notebook-pages-01.png",
+      "svg": "/assets/imagegen-game/svg/prop-notebook-pages-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-notebook-pages-01.svg",
+      "cell": {
+        "col": 2,
+        "row": 0,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-notebook-pages-02",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-notebook-pages-02.png",
+      "svg": "/assets/imagegen-game/svg/prop-notebook-pages-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-notebook-pages-02.svg",
+      "cell": {
+        "col": 3,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-desk-lamp-on",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-desk-lamp-on.png",
+      "svg": "/assets/imagegen-game/svg/prop-desk-lamp-on.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-desk-lamp-on.svg",
+      "cell": {
+        "col": 4,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-desk-lamp-glow",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-desk-lamp-glow.png",
+      "svg": "/assets/imagegen-game/svg/prop-desk-lamp-glow.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-desk-lamp-glow.svg",
+      "cell": {
+        "col": 0,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-coffee-steam-01",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-coffee-steam-01.png",
+      "svg": "/assets/imagegen-game/svg/prop-coffee-steam-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-coffee-steam-01.svg",
+      "cell": {
+        "col": 1,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-coffee-steam-02",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-coffee-steam-02.png",
+      "svg": "/assets/imagegen-game/svg/prop-coffee-steam-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-coffee-steam-02.svg",
+      "cell": {
+        "col": 2,
+        "row": 1,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-plant-sway-01",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-plant-sway-01.png",
+      "svg": "/assets/imagegen-game/svg/prop-plant-sway-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-plant-sway-01.svg",
+      "cell": {
+        "col": 3,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-plant-sway-02",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-plant-sway-02.png",
+      "svg": "/assets/imagegen-game/svg/prop-plant-sway-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-plant-sway-02.svg",
+      "cell": {
+        "col": 4,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-whiteboard-marker-01",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-whiteboard-marker-01.png",
+      "svg": "/assets/imagegen-game/svg/prop-whiteboard-marker-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-whiteboard-marker-01.svg",
+      "cell": {
+        "col": 0,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-whiteboard-marker-02",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-whiteboard-marker-02.png",
+      "svg": "/assets/imagegen-game/svg/prop-whiteboard-marker-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-whiteboard-marker-02.svg",
+      "cell": {
+        "col": 1,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-book-bounce-01",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-book-bounce-01.png",
+      "svg": "/assets/imagegen-game/svg/prop-book-bounce-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-book-bounce-01.svg",
+      "cell": {
+        "col": 2,
+        "row": 2,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-book-bounce-02",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-book-bounce-02.png",
+      "svg": "/assets/imagegen-game/svg/prop-book-bounce-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-book-bounce-02.svg",
+      "cell": {
+        "col": 3,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-gear-rotate-01",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-gear-rotate-01.png",
+      "svg": "/assets/imagegen-game/svg/prop-gear-rotate-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-gear-rotate-01.svg",
+      "cell": {
+        "col": 4,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-gear-rotate-02",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-gear-rotate-02.png",
+      "svg": "/assets/imagegen-game/svg/prop-gear-rotate-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-gear-rotate-02.svg",
+      "cell": {
+        "col": 0,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-scanner-beam-01",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-scanner-beam-01.png",
+      "svg": "/assets/imagegen-game/svg/prop-scanner-beam-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-scanner-beam-01.svg",
+      "cell": {
+        "col": 1,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-scanner-beam-02",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-scanner-beam-02.png",
+      "svg": "/assets/imagegen-game/svg/prop-scanner-beam-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-scanner-beam-02.svg",
+      "cell": {
+        "col": 2,
+        "row": 3,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-trophy-shine-01",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-trophy-shine-01.png",
+      "svg": "/assets/imagegen-game/svg/prop-trophy-shine-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-trophy-shine-01.svg",
+      "cell": {
+        "col": 3,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "prop-trophy-shine-02",
+      "group": "animated-props",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/animated-props-source.png",
+      "png": "/assets/imagegen-game/png/prop-trophy-shine-02.png",
+      "svg": "/assets/imagegen-game/svg/prop-trophy-shine-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/prop-trophy-shine-02.svg",
+      "cell": {
+        "col": 4,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-cursor-sparkle-01",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-cursor-sparkle-01.png",
+      "svg": "/assets/imagegen-game/svg/effect-cursor-sparkle-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-cursor-sparkle-01.svg",
+      "cell": {
+        "col": 0,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-cursor-sparkle-02",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-cursor-sparkle-02.png",
+      "svg": "/assets/imagegen-game/svg/effect-cursor-sparkle-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-cursor-sparkle-02.svg",
+      "cell": {
+        "col": 1,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-hover-ring-01",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-hover-ring-01.png",
+      "svg": "/assets/imagegen-game/svg/effect-hover-ring-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-hover-ring-01.svg",
+      "cell": {
+        "col": 2,
+        "row": 0,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-hover-ring-02",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-hover-ring-02.png",
+      "svg": "/assets/imagegen-game/svg/effect-hover-ring-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-hover-ring-02.svg",
+      "cell": {
+        "col": 3,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-click-burst-01",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-click-burst-01.png",
+      "svg": "/assets/imagegen-game/svg/effect-click-burst-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-click-burst-01.svg",
+      "cell": {
+        "col": 4,
+        "row": 0,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-click-burst-02",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-click-burst-02.png",
+      "svg": "/assets/imagegen-game/svg/effect-click-burst-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-click-burst-02.svg",
+      "cell": {
+        "col": 0,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-section-unlock-01",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-section-unlock-01.png",
+      "svg": "/assets/imagegen-game/svg/effect-section-unlock-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-section-unlock-01.svg",
+      "cell": {
+        "col": 1,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-section-unlock-02",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-section-unlock-02.png",
+      "svg": "/assets/imagegen-game/svg/effect-section-unlock-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-section-unlock-02.svg",
+      "cell": {
+        "col": 2,
+        "row": 1,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-inventory-pickup-01",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-inventory-pickup-01.png",
+      "svg": "/assets/imagegen-game/svg/effect-inventory-pickup-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-inventory-pickup-01.svg",
+      "cell": {
+        "col": 3,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-inventory-pickup-02",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-inventory-pickup-02.png",
+      "svg": "/assets/imagegen-game/svg/effect-inventory-pickup-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-inventory-pickup-02.svg",
+      "cell": {
+        "col": 4,
+        "row": 1,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-proof-badge-unlock-01",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-proof-badge-unlock-01.png",
+      "svg": "/assets/imagegen-game/svg/effect-proof-badge-unlock-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-proof-badge-unlock-01.svg",
+      "cell": {
+        "col": 0,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-proof-badge-unlock-02",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-proof-badge-unlock-02.png",
+      "svg": "/assets/imagegen-game/svg/effect-proof-badge-unlock-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-proof-badge-unlock-02.svg",
+      "cell": {
+        "col": 1,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-scroll-dust-01",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-scroll-dust-01.png",
+      "svg": "/assets/imagegen-game/svg/effect-scroll-dust-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-scroll-dust-01.svg",
+      "cell": {
+        "col": 2,
+        "row": 2,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-scroll-dust-02",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-scroll-dust-02.png",
+      "svg": "/assets/imagegen-game/svg/effect-scroll-dust-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-scroll-dust-02.svg",
+      "cell": {
+        "col": 3,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-confetti-01",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-confetti-01.png",
+      "svg": "/assets/imagegen-game/svg/effect-confetti-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-confetti-01.svg",
+      "cell": {
+        "col": 4,
+        "row": 2,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-confetti-02",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-confetti-02.png",
+      "svg": "/assets/imagegen-game/svg/effect-confetti-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-confetti-02.svg",
+      "cell": {
+        "col": 0,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-path-arrow-pulse-01",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-path-arrow-pulse-01.png",
+      "svg": "/assets/imagegen-game/svg/effect-path-arrow-pulse-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-path-arrow-pulse-01.svg",
+      "cell": {
+        "col": 1,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-path-arrow-pulse-02",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-path-arrow-pulse-02.png",
+      "svg": "/assets/imagegen-game/svg/effect-path-arrow-pulse-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-path-arrow-pulse-02.svg",
+      "cell": {
+        "col": 2,
+        "row": 3,
+        "width": 308,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-checkpoint-flag-01",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-checkpoint-flag-01.png",
+      "svg": "/assets/imagegen-game/svg/effect-checkpoint-flag-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-checkpoint-flag-01.svg",
+      "cell": {
+        "col": 3,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "effect-checkpoint-flag-02",
+      "group": "micro-effects",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/micro-effects-source.png",
+      "png": "/assets/imagegen-game/png/effect-checkpoint-flag-02.png",
+      "svg": "/assets/imagegen-game/svg/effect-checkpoint-flag-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/effect-checkpoint-flag-02.svg",
+      "cell": {
+        "col": 4,
+        "row": 3,
+        "width": 307,
+        "height": 256
+      }
+    },
+    {
+      "name": "detail-profile-desk",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-profile-desk.png",
+      "svg": "/assets/imagegen-game/svg/detail-profile-desk.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-profile-desk.svg",
+      "cell": {
+        "col": 0,
+        "row": 0,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-school-bag",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-school-bag.png",
+      "svg": "/assets/imagegen-game/svg/detail-school-bag.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-school-bag.svg",
+      "cell": {
+        "col": 1,
+        "row": 0,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-blazer-hanger",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-blazer-hanger.png",
+      "svg": "/assets/imagegen-game/svg/detail-blazer-hanger.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-blazer-hanger.svg",
+      "cell": {
+        "col": 2,
+        "row": 0,
+        "width": 323,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-study-timetable",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-study-timetable.png",
+      "svg": "/assets/imagegen-game/svg/detail-study-timetable.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-study-timetable.svg",
+      "cell": {
+        "col": 3,
+        "row": 0,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-topperly-practice-screen",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-topperly-practice-screen.png",
+      "svg": "/assets/imagegen-game/svg/detail-topperly-practice-screen.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-topperly-practice-screen.svg",
+      "cell": {
+        "col": 4,
+        "row": 0,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-topperly-mock-paper-stack",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-topperly-mock-paper-stack.png",
+      "svg": "/assets/imagegen-game/svg/detail-topperly-mock-paper-stack.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-topperly-mock-paper-stack.svg",
+      "cell": {
+        "col": 0,
+        "row": 1,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-topperly-revision-cards",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-topperly-revision-cards.png",
+      "svg": "/assets/imagegen-game/svg/detail-topperly-revision-cards.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-topperly-revision-cards.svg",
+      "cell": {
+        "col": 1,
+        "row": 1,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-project-grid-stage",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-project-grid-stage.png",
+      "svg": "/assets/imagegen-game/svg/detail-project-grid-stage.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-project-grid-stage.svg",
+      "cell": {
+        "col": 2,
+        "row": 1,
+        "width": 323,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-project-grid-world-map",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-project-grid-world-map.png",
+      "svg": "/assets/imagegen-game/svg/detail-project-grid-world-map.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-project-grid-world-map.svg",
+      "cell": {
+        "col": 3,
+        "row": 1,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-project-grid-judging-podium",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-project-grid-judging-podium.png",
+      "svg": "/assets/imagegen-game/svg/detail-project-grid-judging-podium.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-project-grid-judging-podium.svg",
+      "cell": {
+        "col": 4,
+        "row": 1,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-aestrum-design-canvas",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-aestrum-design-canvas.png",
+      "svg": "/assets/imagegen-game/svg/detail-aestrum-design-canvas.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-aestrum-design-canvas.svg",
+      "cell": {
+        "col": 0,
+        "row": 2,
+        "width": 324,
+        "height": 242
+      }
+    },
+    {
+      "name": "detail-aestrum-automation-graph",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-aestrum-automation-graph.png",
+      "svg": "/assets/imagegen-game/svg/detail-aestrum-automation-graph.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-aestrum-automation-graph.svg",
+      "cell": {
+        "col": 1,
+        "row": 2,
+        "width": 324,
+        "height": 242
+      }
+    },
+    {
+      "name": "detail-aestrum-client-mockup",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-aestrum-client-mockup.png",
+      "svg": "/assets/imagegen-game/svg/detail-aestrum-client-mockup.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-aestrum-client-mockup.svg",
+      "cell": {
+        "col": 2,
+        "row": 2,
+        "width": 323,
+        "height": 242
+      }
+    },
+    {
+      "name": "detail-oroscan-scanner-console",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-oroscan-scanner-console.png",
+      "svg": "/assets/imagegen-game/svg/detail-oroscan-scanner-console.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-oroscan-scanner-console.svg",
+      "cell": {
+        "col": 3,
+        "row": 2,
+        "width": 324,
+        "height": 242
+      }
+    },
+    {
+      "name": "detail-oroscan-sample-tray",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-oroscan-sample-tray.png",
+      "svg": "/assets/imagegen-game/svg/detail-oroscan-sample-tray.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-oroscan-sample-tray.svg",
+      "cell": {
+        "col": 4,
+        "row": 2,
+        "width": 324,
+        "height": 242
+      }
+    },
+    {
+      "name": "detail-oroscan-hospital-monitor",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-oroscan-hospital-monitor.png",
+      "svg": "/assets/imagegen-game/svg/detail-oroscan-hospital-monitor.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-oroscan-hospital-monitor.svg",
+      "cell": {
+        "col": 0,
+        "row": 3,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-scratch-block-stack",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-scratch-block-stack.png",
+      "svg": "/assets/imagegen-game/svg/detail-scratch-block-stack.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-scratch-block-stack.svg",
+      "cell": {
+        "col": 1,
+        "row": 3,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-game-dev-joystick",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-game-dev-joystick.png",
+      "svg": "/assets/imagegen-game/svg/detail-game-dev-joystick.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-game-dev-joystick.svg",
+      "cell": {
+        "col": 2,
+        "row": 3,
+        "width": 323,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-level-platform",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-level-platform.png",
+      "svg": "/assets/imagegen-game/svg/detail-level-platform.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-level-platform.svg",
+      "cell": {
+        "col": 3,
+        "row": 3,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "detail-builder-toolbox",
+      "group": "room-details",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/room-details-source.png",
+      "png": "/assets/imagegen-game/png/detail-builder-toolbox.png",
+      "svg": "/assets/imagegen-game/svg/detail-builder-toolbox.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/detail-builder-toolbox.svg",
+      "cell": {
+        "col": 4,
+        "row": 3,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-start-idle",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-start-idle.png",
+      "svg": "/assets/imagegen-game/svg/ui-start-idle.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-start-idle.svg",
+      "cell": {
+        "col": 0,
+        "row": 0,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-start-hover",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-start-hover.png",
+      "svg": "/assets/imagegen-game/svg/ui-start-hover.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-start-hover.svg",
+      "cell": {
+        "col": 1,
+        "row": 0,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-start-pressed",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-start-pressed.png",
+      "svg": "/assets/imagegen-game/svg/ui-start-pressed.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-start-pressed.svg",
+      "cell": {
+        "col": 2,
+        "row": 0,
+        "width": 323,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-skip-idle",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-skip-idle.png",
+      "svg": "/assets/imagegen-game/svg/ui-skip-idle.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-skip-idle.svg",
+      "cell": {
+        "col": 3,
+        "row": 0,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-skip-hover",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-skip-hover.png",
+      "svg": "/assets/imagegen-game/svg/ui-skip-hover.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-skip-hover.svg",
+      "cell": {
+        "col": 4,
+        "row": 0,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-inventory-empty",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-inventory-empty.png",
+      "svg": "/assets/imagegen-game/svg/ui-inventory-empty.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-inventory-empty.svg",
+      "cell": {
+        "col": 0,
+        "row": 1,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-inventory-filled",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-inventory-filled.png",
+      "svg": "/assets/imagegen-game/svg/ui-inventory-filled.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-inventory-filled.svg",
+      "cell": {
+        "col": 1,
+        "row": 1,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-inventory-active",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-inventory-active.png",
+      "svg": "/assets/imagegen-game/svg/ui-inventory-active.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-inventory-active.svg",
+      "cell": {
+        "col": 2,
+        "row": 1,
+        "width": 323,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-project-card-idle",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-project-card-idle.png",
+      "svg": "/assets/imagegen-game/svg/ui-project-card-idle.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-project-card-idle.svg",
+      "cell": {
+        "col": 3,
+        "row": 1,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-project-card-hover",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-project-card-hover.png",
+      "svg": "/assets/imagegen-game/svg/ui-project-card-hover.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-project-card-hover.svg",
+      "cell": {
+        "col": 4,
+        "row": 1,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-project-card-selected",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-project-card-selected.png",
+      "svg": "/assets/imagegen-game/svg/ui-project-card-selected.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-project-card-selected.svg",
+      "cell": {
+        "col": 0,
+        "row": 2,
+        "width": 324,
+        "height": 242
+      }
+    },
+    {
+      "name": "ui-dialogue-idle",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-dialogue-idle.png",
+      "svg": "/assets/imagegen-game/svg/ui-dialogue-idle.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-dialogue-idle.svg",
+      "cell": {
+        "col": 1,
+        "row": 2,
+        "width": 324,
+        "height": 242
+      }
+    },
+    {
+      "name": "ui-dialogue-talking",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-dialogue-talking.png",
+      "svg": "/assets/imagegen-game/svg/ui-dialogue-talking.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-dialogue-talking.svg",
+      "cell": {
+        "col": 2,
+        "row": 2,
+        "width": 323,
+        "height": 242
+      }
+    },
+    {
+      "name": "ui-progress-pip-01",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-progress-pip-01.png",
+      "svg": "/assets/imagegen-game/svg/ui-progress-pip-01.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-progress-pip-01.svg",
+      "cell": {
+        "col": 3,
+        "row": 2,
+        "width": 324,
+        "height": 242
+      }
+    },
+    {
+      "name": "ui-progress-pip-02",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-progress-pip-02.png",
+      "svg": "/assets/imagegen-game/svg/ui-progress-pip-02.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-progress-pip-02.svg",
+      "cell": {
+        "col": 4,
+        "row": 2,
+        "width": 324,
+        "height": 242
+      }
+    },
+    {
+      "name": "ui-minimap-marker-idle",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-minimap-marker-idle.png",
+      "svg": "/assets/imagegen-game/svg/ui-minimap-marker-idle.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-minimap-marker-idle.svg",
+      "cell": {
+        "col": 0,
+        "row": 3,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-minimap-marker-active",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-minimap-marker-active.png",
+      "svg": "/assets/imagegen-game/svg/ui-minimap-marker-active.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-minimap-marker-active.svg",
+      "cell": {
+        "col": 1,
+        "row": 3,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-scroll-arrow-idle",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-scroll-arrow-idle.png",
+      "svg": "/assets/imagegen-game/svg/ui-scroll-arrow-idle.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-scroll-arrow-idle.svg",
+      "cell": {
+        "col": 2,
+        "row": 3,
+        "width": 323,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-scroll-arrow-active",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-scroll-arrow-active.png",
+      "svg": "/assets/imagegen-game/svg/ui-scroll-arrow-active.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-scroll-arrow-active.svg",
+      "cell": {
+        "col": 3,
+        "row": 3,
+        "width": 324,
+        "height": 243
+      }
+    },
+    {
+      "name": "ui-contact-button",
+      "group": "ui-motion",
+      "sourceSheet": "/assets/imagegen-game/source-sheets/ui-motion-source.png",
+      "png": "/assets/imagegen-game/png/ui-contact-button.png",
+      "svg": "/assets/imagegen-game/svg/ui-contact-button.svg",
+      "animatedSvg": "/assets/imagegen-game/animated-svg/ui-contact-button.svg",
+      "cell": {
+        "col": 4,
+        "row": 3,
+        "width": 324,
+        "height": 243
+      }
+    }
+  ]
+}

@@ -1,0 +1,3280 @@
+{
+  "checkedAt": "2026-07-05T08:58:12.736Z",
+  "assetCount": 192,
+  "failureCount": 0,
+  "warningCount": 5,
+  "failures": [],
+  "warnings": [
+    "ui-dialogue-idle: visible pixels are close to the crop edge",
+    "ui-dialogue-talking: visible pixels are close to the crop edge",
+    "ui-progress-pip-02: visible pixels are close to the crop edge",
+    "ui-scroll-arrow-idle: visible pixels are close to the crop edge",
+    "ui-scroll-arrow-active: visible pixels are close to the crop edge"
+  ],
+  "checked": [
+    {
+      "name": "avatar-idle-01",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.23670921409901793,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 92,
+          "minY": 52,
+          "maxX": 207,
+          "maxY": 297
+        }
+      }
+    },
+    {
+      "name": "avatar-idle-02-blink",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.23950059634075163,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 72,
+          "minY": 53,
+          "maxX": 188,
+          "maxY": 297
+        }
+      }
+    },
+    {
+      "name": "avatar-idle-03-breathe",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.23836942675159237,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 60,
+          "minY": 53,
+          "maxX": 191,
+          "maxY": 297
+        }
+      }
+    },
+    {
+      "name": "avatar-idle-04-look",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.23078387088588323,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 50,
+          "minY": 55,
+          "maxX": 165,
+          "maxY": 297
+        }
+      }
+    },
+    {
+      "name": "avatar-walk-01",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.22669830233207297,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 32,
+          "minY": 56,
+          "maxX": 149,
+          "maxY": 297
+        }
+      }
+    },
+    {
+      "name": "avatar-walk-02",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.19156600435319426,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 93,
+          "minY": 47,
+          "maxX": 206,
+          "maxY": 261
+        }
+      }
+    },
+    {
+      "name": "avatar-walk-03",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.18966943726690683,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 78,
+          "minY": 44,
+          "maxX": 191,
+          "maxY": 261
+        }
+      }
+    },
+    {
+      "name": "avatar-walk-04",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.188,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 68,
+          "minY": 50,
+          "maxX": 183,
+          "maxY": 261
+        }
+      }
+    },
+    {
+      "name": "avatar-jump-up",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.18453979608721663,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 52,
+          "minY": 54,
+          "maxX": 164,
+          "maxY": 261
+        }
+      }
+    },
+    {
+      "name": "avatar-land",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.16306658350623066,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 16,
+          "minY": 42,
+          "maxX": 143,
+          "maxY": 264
+        }
+      }
+    },
+    {
+      "name": "avatar-point-right",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.19354429416093588,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 73,
+          "minY": 14,
+          "maxX": 219,
+          "maxY": 229
+        }
+      }
+    },
+    {
+      "name": "avatar-talk",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.20684142411246734,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 62,
+          "minY": 12,
+          "maxX": 214,
+          "maxY": 229
+        }
+      }
+    },
+    {
+      "name": "avatar-sit",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.20332484076433122,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 58,
+          "minY": 12,
+          "maxX": 193,
+          "maxY": 230
+        }
+      }
+    },
+    {
+      "name": "avatar-sleep",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.18811378689065394,
+        "edgeInkRatio": 0.018885741265344664,
+        "boundingBox": {
+          "minX": 21,
+          "minY": 63,
+          "maxX": 250,
+          "maxY": 223
+        }
+      }
+    },
+    {
+      "name": "avatar-hold-laptop",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.22125510696069225,
+        "edgeInkRatio": 0.022766372290400277,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 78,
+          "maxX": 204,
+          "maxY": 313
+        }
+      }
+    },
+    {
+      "name": "avatar-hold-notebook",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2328958924684648,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 56,
+          "minY": 10,
+          "maxX": 224,
+          "maxY": 227
+        }
+      }
+    },
+    {
+      "name": "avatar-idea-cube",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.3126153532833522,
+        "edgeInkRatio": 0.0004478827361563518,
+        "boundingBox": {
+          "minX": 23,
+          "minY": 6,
+          "maxX": 248,
+          "maxY": 227
+        }
+      }
+    },
+    {
+      "name": "avatar-present-map",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2606773162939297,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 57,
+          "minY": 5,
+          "maxX": 230,
+          "maxY": 228
+        }
+      }
+    },
+    {
+      "name": "avatar-health-scan",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.21895803367997657,
+        "edgeInkRatio": 0.0027903732124171608,
+        "boundingBox": {
+          "minX": 56,
+          "minY": 2,
+          "maxX": 250,
+          "maxY": 230
+        }
+      }
+    },
+    {
+      "name": "avatar-celebrate",
+      "group": "avatar",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.26555757799473034,
+        "edgeInkRatio": 0.009778076019747879,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 191,
+          "maxY": 233
+        }
+      }
+    },
+    {
+      "name": "skill-product-compass",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2211151123046875,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 49,
+          "minY": 41,
+          "maxX": 244,
+          "maxY": 248
+        }
+      }
+    },
+    {
+      "name": "skill-idea-lightbulb",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1870574951171875,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 36,
+          "minY": 41,
+          "maxX": 232,
+          "maxY": 248
+        }
+      }
+    },
+    {
+      "name": "skill-ai-cube",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2492828369140625,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 41,
+          "maxX": 219,
+          "maxY": 248
+        }
+      }
+    },
+    {
+      "name": "skill-copy-pencil",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1920318603515625,
+        "edgeInkRatio": 0.030591974572904253,
+        "boundingBox": {
+          "minX": 11,
+          "minY": 41,
+          "maxX": 255,
+          "maxY": 248
+        }
+      }
+    },
+    {
+      "name": "skill-automation-gear",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.25823974609375,
+        "edgeInkRatio": 0.025112266603639802,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 41,
+          "maxX": 255,
+          "maxY": 248
+        }
+      }
+    },
+    {
+      "name": "skill-code-brackets",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1514129638671875,
+        "edgeInkRatio": 0.006348886425476166,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 41,
+          "maxX": 185,
+          "maxY": 248
+        }
+      }
+    },
+    {
+      "name": "skill-growth-chart",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.181060791015625,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 49,
+          "minY": 24,
+          "maxX": 244,
+          "maxY": 230
+        }
+      }
+    },
+    {
+      "name": "skill-open-book",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2376556396484375,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 36,
+          "minY": 24,
+          "maxX": 232,
+          "maxY": 230
+        }
+      }
+    },
+    {
+      "name": "skill-health-scanner",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.360443115234375,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 24,
+          "maxX": 219,
+          "maxY": 230
+        }
+      }
+    },
+    {
+      "name": "skill-web-screen",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2559661865234375,
+        "edgeInkRatio": 0.03076005961251863,
+        "boundingBox": {
+          "minX": 11,
+          "minY": 24,
+          "maxX": 255,
+          "maxY": 230
+        }
+      }
+    },
+    {
+      "name": "skill-game-controller",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.28497314453125,
+        "edgeInkRatio": 0.022649389590918827,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 24,
+          "maxX": 255,
+          "maxY": 230
+        }
+      }
+    },
+    {
+      "name": "skill-outreach-plane",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1299896240234375,
+        "edgeInkRatio": 0.007395234182415777,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 24,
+          "maxX": 185,
+          "maxY": 230
+        }
+      }
+    },
+    {
+      "name": "skill-program-blueprint",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.3226776123046875,
+        "edgeInkRatio": 0.017212843429328037,
+        "boundingBox": {
+          "minX": 49,
+          "minY": 9,
+          "maxX": 244,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "skill-judging-clipboard",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.219940185546875,
+        "edgeInkRatio": 0.024975718051893993,
+        "boundingBox": {
+          "minX": 36,
+          "minY": 9,
+          "maxX": 232,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "skill-community-people",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.23822021484375,
+        "edgeInkRatio": 0.023955931334870614,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 9,
+          "maxX": 219,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "skill-research-magnifier",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.22857666015625,
+        "edgeInkRatio": 0.05527369826435247,
+        "boundingBox": {
+          "minX": 11,
+          "minY": 9,
+          "maxX": 255,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "skill-learning-path-map",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.95379638671875,
+        "edgeInkRatio": 0.04626607794202342,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "skill-hospital-cross-scanner",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.9404296875,
+        "edgeInkRatio": 0.04799454828660436,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "skill-cursor-sparkle",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.10406494140625,
+        "edgeInkRatio": 0.005131964809384164,
+        "boundingBox": {
+          "minX": 49,
+          "minY": 0,
+          "maxX": 244,
+          "maxY": 205
+        }
+      }
+    },
+    {
+      "name": "skill-folder",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.3007049560546875,
+        "edgeInkRatio": 0.001725275282894403,
+        "boundingBox": {
+          "minX": 36,
+          "minY": 0,
+          "maxX": 232,
+          "maxY": 205
+        }
+      }
+    },
+    {
+      "name": "skill-calendar",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.24969482421875,
+        "edgeInkRatio": 0.0020166218528477145,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 0,
+          "maxX": 219,
+          "maxY": 205
+        }
+      }
+    },
+    {
+      "name": "skill-trophy-star",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.267852783203125,
+        "edgeInkRatio": 0.032528198701150736,
+        "boundingBox": {
+          "minX": 11,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 205
+        }
+      }
+    },
+    {
+      "name": "skill-speech-bubble",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.995849609375,
+        "edgeInkRatio": 0.04644214268202991,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "skill-settings-slider",
+      "group": "skills",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1609039306640625,
+        "edgeInkRatio": 0.006543385490753912,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 185,
+          "maxY": 205
+        }
+      }
+    },
+    {
+      "name": "badge-iit-style-trophy",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.241455078125,
+        "edgeInkRatio": 0.0015166835187057635,
+        "boundingBox": {
+          "minX": 33,
+          "minY": 43,
+          "maxX": 237,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "badge-runner-up-star",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.29156494140625,
+        "edgeInkRatio": 0.0012560184216035169,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 43,
+          "maxX": 230,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "badge-scholarship-coin",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.335723876953125,
+        "edgeInkRatio": 0.0009999090991728026,
+        "boundingBox": {
+          "minX": 18,
+          "minY": 44,
+          "maxX": 224,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "badge-global-reach",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.990814208984375,
+        "edgeInkRatio": 0.045338343548834203,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "badge-collaboration-handshake",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.9737548828125,
+        "edgeInkRatio": 0.04743324558104551,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "badge-hospital-testing",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1753692626953125,
+        "edgeInkRatio": 0.00800487253110589,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 44,
+          "maxX": 192,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "badge-certificate",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.195037841796875,
+        "edgeInkRatio": 0.004459396025661086,
+        "boundingBox": {
+          "minX": 33,
+          "minY": 0,
+          "maxX": 237,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "badge-lab-flask",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1605987548828125,
+        "edgeInkRatio": 0.004845605700712589,
+        "boundingBox": {
+          "minX": 19,
+          "minY": 0,
+          "maxX": 230,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "badge-shield",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.257965087890625,
+        "edgeInkRatio": 0.018514136992783627,
+        "boundingBox": {
+          "minX": 6,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "badge-crown",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.9838409423828125,
+        "edgeInkRatio": 0.0468384074941452,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "ui-play-button",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.9741058349609375,
+        "edgeInkRatio": 0.04433026833127085,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "ui-check-button",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2111358642578125,
+        "edgeInkRatio": 0.0037580400375804004,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 192,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "ui-close-button",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2210235595703125,
+        "edgeInkRatio": 0.01525716258198136,
+        "boundingBox": {
+          "minX": 36,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "ui-info-button",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.12762451171875,
+        "edgeInkRatio": 0.06205164992826399,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "ui-dialogue-bubble",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2352142333984375,
+        "edgeInkRatio": 0.026921829386960753,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "ui-map-button",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1997528076171875,
+        "edgeInkRatio": 0.059048201054159345,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "ui-lock-button",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1287841796875,
+        "edgeInkRatio": 0.07796208530805687,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "ui-settings-button",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1998291015625,
+        "edgeInkRatio": 0.02267868051313378,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 192,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "particle-yellow-sparkle",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.0699310302734375,
+        "edgeInkRatio": 0.043857735108007855,
+        "boundingBox": {
+          "minX": 40,
+          "minY": 16,
+          "maxX": 255,
+          "maxY": 203
+        }
+      }
+    },
+    {
+      "name": "particle-blue-sparkle",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.0724334716796875,
+        "edgeInkRatio": 0.07499473351590479,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 16,
+          "maxX": 255,
+          "maxY": 203
+        }
+      }
+    },
+    {
+      "name": "particle-green-sparkle",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.07794189453125,
+        "edgeInkRatio": 0.010180109631949883,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 16,
+          "maxX": 255,
+          "maxY": 203
+        }
+      }
+    },
+    {
+      "name": "particle-cursor-trail",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.06976318359375,
+        "edgeInkRatio": 0.005249343832020997,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 16,
+          "maxX": 235,
+          "maxY": 203
+        }
+      }
+    },
+    {
+      "name": "particle-gray-dust",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.0756683349609375,
+        "edgeInkRatio": 0.00524299253881831,
+        "boundingBox": {
+          "minX": 16,
+          "minY": 16,
+          "maxX": 255,
+          "maxY": 203
+        }
+      }
+    },
+    {
+      "name": "particle-confetti-burst",
+      "group": "proof-ui",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.0822601318359375,
+        "edgeInkRatio": 0.010573177518085699,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 16,
+          "maxX": 191,
+          "maxY": 203
+        }
+      }
+    },
+    {
+      "name": "prop-study-desk-laptop",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.41653919109098697,
+        "edgeInkRatio": 0.027983841351450607,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 22,
+          "maxX": 276,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "prop-small-plant",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.24943400844398214,
+        "edgeInkRatio": 0.015209125475285171,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 22,
+          "maxX": 267,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "prop-planning-whiteboard",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4171137666138276,
+        "edgeInkRatio": 0.03270481619527881,
+        "boundingBox": {
+          "minX": 2,
+          "minY": 22,
+          "maxX": 277,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "prop-innovation-stage",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.9880988802545432,
+        "edgeInkRatio": 0.045205437037495744,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 276,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "prop-book-stack",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.9779875175916295,
+        "edgeInkRatio": 0.045031517369746456,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 276,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "prop-filing-cabinet",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.39426665850822984,
+        "edgeInkRatio": 0.01862341894932878,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 22,
+          "maxX": 255,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "prop-microscope",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.30416304894210117,
+        "edgeInkRatio": 0.057041266025641024,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 0,
+          "maxX": 276,
+          "maxY": 236
+        }
+      }
+    },
+    {
+      "name": "prop-health-scanner-bed",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.3857027525171747,
+        "edgeInkRatio": 0.012677224438213341,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 267,
+          "maxY": 236
+        }
+      }
+    },
+    {
+      "name": "prop-future-portal",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.45446680630179404,
+        "edgeInkRatio": 0.04852553184383662,
+        "boundingBox": {
+          "minX": 2,
+          "minY": 0,
+          "maxX": 277,
+          "maxY": 236
+        }
+      }
+    },
+    {
+      "name": "prop-ladder",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.9732516870020869,
+        "edgeInkRatio": 0.04394847635891256,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 276,
+          "maxY": 236
+        }
+      }
+    },
+    {
+      "name": "prop-window",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.9811725997349541,
+        "edgeInkRatio": 0.0446648968375949,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 276,
+          "maxY": 236
+        }
+      }
+    },
+    {
+      "name": "prop-door",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.42946579536626606,
+        "edgeInkRatio": 0.042810527062495565,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 255,
+          "maxY": 236
+        }
+      }
+    },
+    {
+      "name": "tile-paper-floor",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.40528054824695586,
+        "edgeInkRatio": 0.04185853400769986,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 0,
+          "maxX": 276,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "tile-grass-floor",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4306124946460258,
+        "edgeInkRatio": 0.0274955595026643,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 276,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "tile-stone-floor",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4693634922570418,
+        "edgeInkRatio": 0.03494187179320647,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 277,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "tile-wood-floor",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.47518815394970326,
+        "edgeInkRatio": 0.030260108163790884,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 276,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "tile-lab-wall",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.414994187113749,
+        "edgeInkRatio": 0.013306793468244314,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 276,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "tile-portal-floor",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4390717738481307,
+        "edgeInkRatio": 0.020485663519492735,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 254,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "room-profile-card",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.7484396989536805,
+        "edgeInkRatio": 0.01616694258793713,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 0,
+          "maxX": 274,
+          "maxY": 215
+        }
+      }
+    },
+    {
+      "name": "room-topperly-learning",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.7652205837361562,
+        "edgeInkRatio": 0.01671197825043979,
+        "boundingBox": {
+          "minX": 9,
+          "minY": 0,
+          "maxX": 276,
+          "maxY": 215
+        }
+      }
+    },
+    {
+      "name": "room-project-grid-innovation",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.7864894525057919,
+        "edgeInkRatio": 0.022984496124031008,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 277,
+          "maxY": 215
+        }
+      }
+    },
+    {
+      "name": "room-aestrum-studio",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.800097901242122,
+        "edgeInkRatio": 0.023344294891404098,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 276,
+          "maxY": 215
+        }
+      }
+    },
+    {
+      "name": "room-oroscan-health-lab",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.8081135654408615,
+        "edgeInkRatio": 0.015294919360944953,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 266,
+          "maxY": 215
+        }
+      }
+    },
+    {
+      "name": "room-future-portal",
+      "group": "world",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.7499847029309185,
+        "edgeInkRatio": 0.019927388431100597,
+        "boundingBox": {
+          "minX": 1,
+          "minY": 0,
+          "maxX": 254,
+          "maxY": 215
+        }
+      }
+    },
+    {
+      "name": "portal-future-idle-01",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.5016795602605864,
+        "edgeInkRatio": 0.015800953637009233,
+        "boundingBox": {
+          "minX": 53,
+          "minY": 24,
+          "maxX": 296,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "portal-future-idle-02",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.48922282166123776,
+        "edgeInkRatio": 0.016099248354963718,
+        "boundingBox": {
+          "minX": 27,
+          "minY": 24,
+          "maxX": 268,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "portal-future-idle-03",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4867846996753247,
+        "edgeInkRatio": 0.01672659058933875,
+        "boundingBox": {
+          "minX": 6,
+          "minY": 24,
+          "maxX": 307,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "portal-future-open-01",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.39115940553745926,
+        "edgeInkRatio": 0.024851994014703012,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 24,
+          "maxX": 306,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "portal-future-open-02",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.34446254071661236,
+        "edgeInkRatio": 0.029661643026004728,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 24,
+          "maxX": 240,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "portal-profile-doorway-idle",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.45070745114006516,
+        "edgeInkRatio": 0.015244763141550448,
+        "boundingBox": {
+          "minX": 54,
+          "minY": 0,
+          "maxX": 274,
+          "maxY": 239
+        }
+      }
+    },
+    {
+      "name": "portal-profile-doorway-glow",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4342044991856677,
+        "edgeInkRatio": 0.015706959706959706,
+        "boundingBox": {
+          "minX": 29,
+          "minY": 0,
+          "maxX": 251,
+          "maxY": 239
+        }
+      }
+    },
+    {
+      "name": "portal-skills-doorway",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.43888240665584416,
+        "edgeInkRatio": 0.01667389105620575,
+        "boundingBox": {
+          "minX": 9,
+          "minY": 0,
+          "maxX": 307,
+          "maxY": 239
+        }
+      }
+    },
+    {
+      "name": "portal-projects-map-doorway",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4549445236156352,
+        "edgeInkRatio": 0.017508040833449867,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 306,
+          "maxY": 239
+        }
+      }
+    },
+    {
+      "name": "portal-proof-wall-doorway",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.44400193403908794,
+        "edgeInkRatio": 0.016993838658833645,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 218,
+          "maxY": 239
+        }
+      }
+    },
+    {
+      "name": "portal-topperly-room",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.46228623778501626,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 49,
+          "minY": 15,
+          "maxX": 271,
+          "maxY": 236
+        }
+      }
+    },
+    {
+      "name": "portal-project-grid-arena",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.5100646376221498,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 28,
+          "minY": 15,
+          "maxX": 262,
+          "maxY": 236
+        }
+      }
+    },
+    {
+      "name": "portal-aestrum-studio",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4808365462662338,
+        "edgeInkRatio": 0.0018727085696199192,
+        "boundingBox": {
+          "minX": 7,
+          "minY": 17,
+          "maxX": 307,
+          "maxY": 236
+        }
+      }
+    },
+    {
+      "name": "portal-oroscan-lab",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4923020154723127,
+        "edgeInkRatio": 0.004264557649065674,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 17,
+          "maxX": 306,
+          "maxY": 236
+        }
+      }
+    },
+    {
+      "name": "portal-contact",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4711421009771987,
+        "edgeInkRatio": 0.0028626984984336176,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 17,
+          "maxX": 223,
+          "maxY": 236
+        }
+      }
+    },
+    {
+      "name": "gate-unlock-closed",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.36104183631921827,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 49,
+          "minY": 45,
+          "maxX": 269,
+          "maxY": 211
+        }
+      }
+    },
+    {
+      "name": "gate-unlock-opening",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.3577336115635179,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 32,
+          "minY": 46,
+          "maxX": 250,
+          "maxY": 214
+        }
+      }
+    },
+    {
+      "name": "gate-unlock-open",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2829875202922078,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 12,
+          "minY": 21,
+          "maxX": 230,
+          "maxY": 214
+        }
+      }
+    },
+    {
+      "name": "checkpoint-ring",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.27154163273615634,
+        "edgeInkRatio": 0.01602549083922965,
+        "boundingBox": {
+          "minX": 4,
+          "minY": 12,
+          "maxX": 306,
+          "maxY": 229
+        }
+      }
+    },
+    {
+      "name": "final-exit-door",
+      "group": "animated-portals",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.514492569218241,
+        "edgeInkRatio": 0.008606405341906764,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 16,
+          "maxX": 242,
+          "maxY": 229
+        }
+      }
+    },
+    {
+      "name": "prop-laptop-glow-01",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.24851129885993486,
+        "edgeInkRatio": 0.03701807383134504,
+        "boundingBox": {
+          "minX": 33,
+          "minY": 31,
+          "maxX": 293,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "prop-laptop-glow-02",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2526847516286645,
+        "edgeInkRatio": 0.03680950702452289,
+        "boundingBox": {
+          "minX": 16,
+          "minY": 31,
+          "maxX": 278,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "prop-notebook-pages-01",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.20862926136363635,
+        "edgeInkRatio": 0.06316109422492401,
+        "boundingBox": {
+          "minX": 1,
+          "minY": 31,
+          "maxX": 307,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "prop-notebook-pages-02",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2292472516286645,
+        "edgeInkRatio": 0.03380140977965255,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 306,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "prop-desk-lamp-on",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.16030893729641693,
+        "edgeInkRatio": 0.053972537502976425,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 31,
+          "maxX": 233,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "prop-desk-lamp-glow",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.17355456026058633,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 33,
+          "minY": 23,
+          "maxX": 293,
+          "maxY": 244
+        }
+      }
+    },
+    {
+      "name": "prop-coffee-steam-01",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.18340289087947884,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 16,
+          "minY": 23,
+          "maxX": 278,
+          "maxY": 244
+        }
+      }
+    },
+    {
+      "name": "prop-coffee-steam-02",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1931057224025974,
+        "edgeInkRatio": 0.027978457900958886,
+        "boundingBox": {
+          "minX": 1,
+          "minY": 23,
+          "maxX": 307,
+          "maxY": 244
+        }
+      }
+    },
+    {
+      "name": "prop-plant-sway-01",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.21327870521172637,
+        "edgeInkRatio": 0.0022670325736785586,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 23,
+          "maxX": 306,
+          "maxY": 244
+        }
+      }
+    },
+    {
+      "name": "prop-plant-sway-02",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.19848076140065146,
+        "edgeInkRatio": 0.001153920123084813,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 23,
+          "maxX": 233,
+          "maxY": 244
+        }
+      }
+    },
+    {
+      "name": "prop-whiteboard-marker-01",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.0977707654723127,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 33,
+          "minY": 13,
+          "maxX": 293,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "prop-whiteboard-marker-02",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.10755547638436481,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 16,
+          "minY": 13,
+          "maxX": 278,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "prop-book-bounce-01",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.3459440949675325,
+        "edgeInkRatio": 0.015800857865601054,
+        "boundingBox": {
+          "minX": 1,
+          "minY": 13,
+          "maxX": 307,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "prop-book-bounce-02",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.33746437296416937,
+        "edgeInkRatio": 0.0014327727923987633,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 13,
+          "maxX": 306,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "prop-gear-rotate-01",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.22204550081433225,
+        "edgeInkRatio": 0.0010314595152140279,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 13,
+          "maxX": 233,
+          "maxY": 235
+        }
+      }
+    },
+    {
+      "name": "prop-gear-rotate-02",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.23716154315960913,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 33,
+          "minY": 3,
+          "maxX": 293,
+          "maxY": 224
+        }
+      }
+    },
+    {
+      "name": "prop-scanner-beam-01",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.28284049267100975,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 16,
+          "minY": 3,
+          "maxX": 278,
+          "maxY": 224
+        }
+      }
+    },
+    {
+      "name": "prop-scanner-beam-02",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2924994926948052,
+        "edgeInkRatio": 0.018601222737718425,
+        "boundingBox": {
+          "minX": 1,
+          "minY": 3,
+          "maxX": 307,
+          "maxY": 224
+        }
+      }
+    },
+    {
+      "name": "prop-trophy-shine-01",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.24617009364820847,
+        "edgeInkRatio": 0.003256318809117693,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 3,
+          "maxX": 306,
+          "maxY": 224
+        }
+      }
+    },
+    {
+      "name": "prop-trophy-shine-02",
+      "group": "animated-props",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2342604845276873,
+        "edgeInkRatio": 0.002498506327738852,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 3,
+          "maxX": 233,
+          "maxY": 224
+        }
+      }
+    },
+    {
+      "name": "effect-cursor-sparkle-01",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.073404417752443,
+        "edgeInkRatio": 0.010573756283584677,
+        "boundingBox": {
+          "minX": 31,
+          "minY": 30,
+          "maxX": 294,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "effect-cursor-sparkle-02",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.06528654315960912,
+        "edgeInkRatio": 0.011693626973299552,
+        "boundingBox": {
+          "minX": 27,
+          "minY": 30,
+          "maxX": 289,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "effect-hover-ring-01",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.07614650974025974,
+        "edgeInkRatio": 0.009993337774816789,
+        "boundingBox": {
+          "minX": 22,
+          "minY": 30,
+          "maxX": 284,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "effect-hover-ring-02",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.07654723127035831,
+        "edgeInkRatio": 0.010472074468085107,
+        "boundingBox": {
+          "minX": 15,
+          "minY": 30,
+          "maxX": 278,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "effect-click-burst-01",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.08322730048859935,
+        "edgeInkRatio": 0.009172909341079345,
+        "boundingBox": {
+          "minX": 10,
+          "minY": 30,
+          "maxX": 273,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "effect-click-burst-02",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.0850086522801303,
+        "edgeInkRatio": 0.013022002694207453,
+        "boundingBox": {
+          "minX": 31,
+          "minY": 0,
+          "maxX": 294,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "effect-section-unlock-01",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.19178796824104236,
+        "edgeInkRatio": 0.0054401910701253895,
+        "boundingBox": {
+          "minX": 27,
+          "minY": 0,
+          "maxX": 289,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "effect-section-unlock-02",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.19201501623376624,
+        "edgeInkRatio": 0.005614266842800529,
+        "boundingBox": {
+          "minX": 21,
+          "minY": 0,
+          "maxX": 284,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "effect-inventory-pickup-01",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.17434344462540716,
+        "edgeInkRatio": 0.006495402131075755,
+        "boundingBox": {
+          "minX": 15,
+          "minY": 0,
+          "maxX": 278,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "effect-inventory-pickup-02",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1611996131921824,
+        "edgeInkRatio": 0.006867156050201279,
+        "boundingBox": {
+          "minX": 10,
+          "minY": 0,
+          "maxX": 273,
+          "maxY": 255
+        }
+      }
+    },
+    {
+      "name": "effect-proof-badge-unlock-01",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2290182206840391,
+        "edgeInkRatio": 0.0033335185288071558,
+        "boundingBox": {
+          "minX": 31,
+          "minY": 0,
+          "maxX": 294,
+          "maxY": 252
+        }
+      }
+    },
+    {
+      "name": "effect-proof-badge-unlock-02",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.22111665309446255,
+        "edgeInkRatio": 0.002992289101162389,
+        "boundingBox": {
+          "minX": 27,
+          "minY": 0,
+          "maxX": 289,
+          "maxY": 252
+        }
+      }
+    },
+    {
+      "name": "effect-scroll-dust-01",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.09193638392857142,
+        "edgeInkRatio": 0.006759553041798869,
+        "boundingBox": {
+          "minX": 22,
+          "minY": 0,
+          "maxX": 284,
+          "maxY": 252
+        }
+      }
+    },
+    {
+      "name": "effect-scroll-dust-02",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.11446457654723127,
+        "edgeInkRatio": 0.0067807914628723875,
+        "boundingBox": {
+          "minX": 15,
+          "minY": 0,
+          "maxX": 278,
+          "maxY": 252
+        }
+      }
+    },
+    {
+      "name": "effect-confetti-01",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.09210861156351792,
+        "edgeInkRatio": 0.008426578256665285,
+        "boundingBox": {
+          "minX": 10,
+          "minY": 0,
+          "maxX": 273,
+          "maxY": 252
+        }
+      }
+    },
+    {
+      "name": "effect-confetti-02",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.07564383143322476,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 31,
+          "minY": 16,
+          "maxX": 294,
+          "maxY": 225
+        }
+      }
+    },
+    {
+      "name": "effect-path-arrow-pulse-01",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.10138436482084691,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 27,
+          "minY": 16,
+          "maxX": 289,
+          "maxY": 225
+        }
+      }
+    },
+    {
+      "name": "effect-path-arrow-pulse-02",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.09967278814935066,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 22,
+          "minY": 16,
+          "maxX": 284,
+          "maxY": 225
+        }
+      }
+    },
+    {
+      "name": "effect-checkpoint-flag-01",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.20789647801302932,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 15,
+          "minY": 16,
+          "maxX": 278,
+          "maxY": 225
+        }
+      }
+    },
+    {
+      "name": "effect-checkpoint-flag-02",
+      "group": "micro-effects",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.20709486970684038,
+        "edgeInkRatio": 0,
+        "boundingBox": {
+          "minX": 10,
+          "minY": 16,
+          "maxX": 273,
+          "maxY": 225
+        }
+      }
+    },
+    {
+      "name": "detail-profile-desk",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.46043540110755476,
+        "edgeInkRatio": 0.023282116355410887,
+        "boundingBox": {
+          "minX": 27,
+          "minY": 23,
+          "maxX": 323,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "detail-school-bag",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.34405324391606973,
+        "edgeInkRatio": 0.017387773183697577,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 27,
+          "maxX": 313,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "detail-blazer-hanger",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.36588566550726853,
+        "edgeInkRatio": 0.018246395988578593,
+        "boundingBox": {
+          "minX": 9,
+          "minY": 27,
+          "maxX": 322,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "detail-study-timetable",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.36668698877203676,
+        "edgeInkRatio": 0.017630758572913057,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 27,
+          "maxX": 323,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "detail-topperly-practice-screen",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4847965249199817,
+        "edgeInkRatio": 0.01737011711074432,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 27,
+          "maxX": 296,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "detail-topperly-mock-paper-stack",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.34680942945689175,
+        "edgeInkRatio": 0.026442043581761582,
+        "boundingBox": {
+          "minX": 27,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "detail-topperly-revision-cards",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2960168673474572,
+        "edgeInkRatio": 0.018407277096026773,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 313,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "detail-project-grid-stage",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.5543961574233333,
+        "edgeInkRatio": 0.011283724778232293,
+        "boundingBox": {
+          "minX": 9,
+          "minY": 0,
+          "maxX": 322,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "detail-project-grid-world-map",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.5906746938982879,
+        "edgeInkRatio": 0.012149231265455328,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "detail-project-grid-judging-podium",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.46307727480566985,
+        "edgeInkRatio": 0.02147617872130338,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 296,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "detail-aestrum-design-canvas",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.5021426385062748,
+        "edgeInkRatio": 0.015366250126993802,
+        "boundingBox": {
+          "minX": 27,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 241
+        }
+      }
+    },
+    {
+      "name": "detail-aestrum-automation-graph",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.3841317212529334,
+        "edgeInkRatio": 0.019821375211660414,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 313,
+          "maxY": 241
+        }
+      }
+    },
+    {
+      "name": "detail-aestrum-client-mockup",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.3212777934140163,
+        "edgeInkRatio": 0.023732728069127542,
+        "boundingBox": {
+          "minX": 9,
+          "minY": 0,
+          "maxX": 322,
+          "maxY": 241
+        }
+      }
+    },
+    {
+      "name": "detail-oroscan-scanner-console",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.9463064993368023,
+        "edgeInkRatio": 0.04067495080729939,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 241
+        }
+      }
+    },
+    {
+      "name": "detail-oroscan-sample-tray",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4239235792266095,
+        "edgeInkRatio": 0.018171425133126747,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 296,
+          "maxY": 241
+        }
+      }
+    },
+    {
+      "name": "detail-oroscan-hospital-monitor",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4537418076512727,
+        "edgeInkRatio": 0.0005038629492777964,
+        "boundingBox": {
+          "minX": 27,
+          "minY": 14,
+          "maxX": 323,
+          "maxY": 221
+        }
+      }
+    },
+    {
+      "name": "detail-scratch-block-stack",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.29653762129756644,
+        "edgeInkRatio": 0.000770976999186191,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 14,
+          "maxX": 313,
+          "maxY": 220
+        }
+      }
+    },
+    {
+      "name": "detail-game-dev-joystick",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.28451120539183833,
+        "edgeInkRatio": 0.0008060543638887644,
+        "boundingBox": {
+          "minX": 9,
+          "minY": 14,
+          "maxX": 322,
+          "maxY": 220
+        }
+      }
+    },
+    {
+      "name": "detail-level-platform",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.3286973530457755,
+        "edgeInkRatio": 0.0013910893002047993,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 14,
+          "maxX": 323,
+          "maxY": 220
+        }
+      }
+    },
+    {
+      "name": "detail-builder-toolbox",
+      "group": "room-details",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.4461083168216227,
+        "edgeInkRatio": 0.000512484696637531,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 14,
+          "maxX": 296,
+          "maxY": 220
+        }
+      }
+    },
+    {
+      "name": "ui-start-idle",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2871767515114566,
+        "edgeInkRatio": 0.001238390092879257,
+        "boundingBox": {
+          "minX": 51,
+          "minY": 54,
+          "maxX": 323,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "ui-start-hover",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.3045013463394808,
+        "edgeInkRatio": 0.0030449653791607577,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 54,
+          "maxX": 323,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "ui-start-pressed",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2847405368905197,
+        "edgeInkRatio": 0.017808403060539622,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 54,
+          "maxX": 311,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "ui-skip-idle",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.21942793273383124,
+        "edgeInkRatio": 0.003473026163463765,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 54,
+          "maxX": 323,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "ui-skip-hover",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.24427170654879846,
+        "edgeInkRatio": 0.001559900166389351,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 54,
+          "maxX": 271,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "ui-inventory-empty",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.16544734034445968,
+        "edgeInkRatio": 0.04544756640565024,
+        "boundingBox": {
+          "minX": 51,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "ui-inventory-filled",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.9788777117309353,
+        "edgeInkRatio": 0.04346754207268811,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "ui-inventory-active",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.9854374498337347,
+        "edgeInkRatio": 0.04336358699868125,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 322,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "ui-project-card-idle",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.2690773764161967,
+        "edgeInkRatio": 0.02723625206514043,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "ui-project-card-hover",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.26976324747243813,
+        "edgeInkRatio": 0.027779085644333536,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 271,
+          "maxY": 242
+        }
+      }
+    },
+    {
+      "name": "ui-project-card-selected",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.293082338536884,
+        "edgeInkRatio": 0.03498694516971279,
+        "boundingBox": {
+          "minX": 51,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 241
+        }
+      }
+    },
+    {
+      "name": "ui-dialogue-idle",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1527522701765126,
+        "edgeInkRatio": 0.08132253485847875,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 241
+        }
+      }
+    },
+    {
+      "name": "ui-dialogue-talking",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.16489266432975974,
+        "edgeInkRatio": 0.08348203894794011,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 311,
+          "maxY": 241
+        }
+      }
+    },
+    {
+      "name": "ui-progress-pip-01",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.13484593408835832,
+        "edgeInkRatio": 0.07396197862479902,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 241
+        }
+      }
+    },
+    {
+      "name": "ui-progress-pip-02",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.12401795735129069,
+        "edgeInkRatio": 0.08525298231180584,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 271,
+          "maxY": 241
+        }
+      }
+    },
+    {
+      "name": "ui-minimap-marker-idle",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.1499644363156023,
+        "edgeInkRatio": 0.06851867536207334,
+        "boundingBox": {
+          "minX": 51,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 188
+        }
+      }
+    },
+    {
+      "name": "ui-minimap-marker-active",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.16170045216684448,
+        "edgeInkRatio": 0.06951535621710785,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 188
+        }
+      }
+    },
+    {
+      "name": "ui-scroll-arrow-idle",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.10559441450394323,
+        "edgeInkRatio": 0.12970559845559845,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 311,
+          "maxY": 188
+        }
+      }
+    },
+    {
+      "name": "ui-scroll-arrow-active",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.11302900980541584,
+        "edgeInkRatio": 0.08045847848072817,
+        "boundingBox": {
+          "minX": 24,
+          "minY": 0,
+          "maxX": 323,
+          "maxY": 188
+        }
+      }
+    },
+    {
+      "name": "ui-contact-button",
+      "group": "ui-motion",
+      "png": true,
+      "svg": true,
+      "animatedSvg": true,
+      "metrics": {
+        "inkRatio": 0.3017832647462277,
+        "edgeInkRatio": 0.033796296296296297,
+        "boundingBox": {
+          "minX": 0,
+          "minY": 0,
+          "maxX": 270,
+          "maxY": 188
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "count": 80,
+  "style": "Original minimal doodle-pixel human avatar based on Tanishq headshot traits.",
+  "avatarTraits": [
+    "spiky dark hair",
+    "black blazer",
+    "white shirt",
+    "slim face",
+    "warm student-founder expression"
+  ],
+  "characterAnimations": [
+    "idle-4",
+    "walk-4",
+    "jump-2",
+    "point",
+    "talk",
+    "sit",
+    "sleep",
+    "laptop",
+    "notebook",
+    "idea",
+    "present",
+    "scan",
+    "celebrate",
+    "box"
+  ],
+  "assetGroups": {
+    "characterFrames": 21,
+    "skillInventory": 12,
+    "proofBadges": 10,
+    "projectProps": 12,
+    "uiControls": 8,
+    "particles": 6,
+    "roomTiles": 6,
+    "projectRooms": 5,
+    "extras": 6
+  },
+  "files": [
+    "/assets/game/portfolio-game-asset-atlas.svg",
+    "/assets/game/portfolio-avatar-sprite-sheet.svg",
+    "/assets/game/portfolio-game-assets-manifest.json",
+    "/assets/game/portfolio-game-asset-atlas-preview.png"
+  ]
+}

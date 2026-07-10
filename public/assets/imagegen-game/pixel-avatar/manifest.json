@@ -1,0 +1,760 @@
+{
+  "source": "/Users/tanishqaggarwal/.codex/generated_images/019f2d9b-2ae2-7822-9bfd-88ddd615fb6a/ig_06ba84ccd6c5797b016a4a2ab704ac8191925efac5bbb011d7.png",
+  "sourceFile": "ig_06ba84ccd6c5797b016a4a2ab704ac8191925efac5bbb011d7.png",
+  "sourceChromaSheet": "/assets/imagegen-game/pixel-avatar/source-sheets/avatar-animation-chroma.png",
+  "transparentSheet": "/assets/imagegen-game/pixel-avatar/sheets/avatar-animation-transparent-sheet.png",
+  "generatedAt": "2026-07-05T11:48:22.529Z",
+  "grid": {
+    "cols": 8,
+    "rows": 3,
+    "sourceWidth": 1774,
+    "sourceHeight": 887,
+    "sourceCellWidth": 221.75,
+    "sourceCellHeight": 295.6666666666667,
+    "frameWidth": 160,
+    "frameHeight": 245,
+    "baseline": 235
+  },
+  "actions": {
+    "idle": {
+      "label": "Idle",
+      "row": 0,
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/frames/idle-01.png",
+        "/assets/imagegen-game/pixel-avatar/frames/idle-02.png",
+        "/assets/imagegen-game/pixel-avatar/frames/idle-03.png",
+        "/assets/imagegen-game/pixel-avatar/frames/idle-04.png",
+        "/assets/imagegen-game/pixel-avatar/frames/idle-05.png",
+        "/assets/imagegen-game/pixel-avatar/frames/idle-06.png",
+        "/assets/imagegen-game/pixel-avatar/frames/idle-07.png",
+        "/assets/imagegen-game/pixel-avatar/frames/idle-08.png"
+      ]
+    },
+    "walk-right": {
+      "label": "Walk right",
+      "row": 1,
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/frames/walk-right-01.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-right-02.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-right-03.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-right-04.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-right-05.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-right-06.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-right-07.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-right-08.png"
+      ]
+    },
+    "walk-left": {
+      "label": "Walk left",
+      "row": 2,
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/frames/walk-left-01.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-left-02.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-left-03.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-left-04.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-left-05.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-left-06.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-left-07.png",
+        "/assets/imagegen-game/pixel-avatar/frames/walk-left-08.png"
+      ]
+    }
+  },
+  "frames": [
+    {
+      "name": "idle-01",
+      "action": "idle",
+      "row": 0,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/idle-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 222,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 87,
+        "minY": 62,
+        "maxX": 187,
+        "maxY": 275,
+        "width": 101,
+        "height": 214
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "idle-02",
+      "action": "idle",
+      "row": 0,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/idle-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 0,
+        "x2": 444,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 82,
+        "minY": 62,
+        "maxX": 182,
+        "maxY": 275,
+        "width": 101,
+        "height": 214
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "idle-03",
+      "action": "idle",
+      "row": 0,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/idle-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 0,
+        "x2": 665,
+        "y2": 296,
+        "width": 221,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 75,
+        "minY": 61,
+        "maxX": 175,
+        "maxY": 275,
+        "width": 101,
+        "height": 215
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "idle-04",
+      "action": "idle",
+      "row": 0,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/idle-04.png",
+      "sourceCell": {
+        "x1": 665,
+        "y1": 0,
+        "x2": 887,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 72,
+        "minY": 61,
+        "maxX": 170,
+        "maxY": 275,
+        "width": 99,
+        "height": 215
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "idle-05",
+      "action": "idle",
+      "row": 0,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/idle-05.png",
+      "sourceCell": {
+        "x1": 887,
+        "y1": 0,
+        "x2": 1109,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 60,
+        "minY": 61,
+        "maxX": 158,
+        "maxY": 275,
+        "width": 99,
+        "height": 215
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "idle-06",
+      "action": "idle",
+      "row": 0,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/idle-06.png",
+      "sourceCell": {
+        "x1": 1109,
+        "y1": 0,
+        "x2": 1331,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 50,
+        "minY": 64,
+        "maxX": 150,
+        "maxY": 275,
+        "width": 101,
+        "height": 212
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "idle-07",
+      "action": "idle",
+      "row": 0,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/idle-07.png",
+      "sourceCell": {
+        "x1": 1331,
+        "y1": 0,
+        "x2": 1552,
+        "y2": 296,
+        "width": 221,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 43,
+        "minY": 64,
+        "maxX": 143,
+        "maxY": 275,
+        "width": 101,
+        "height": 212
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "idle-08",
+      "action": "idle",
+      "row": 0,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/idle-08.png",
+      "sourceCell": {
+        "x1": 1552,
+        "y1": 0,
+        "x2": 1774,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 35,
+        "minY": 64,
+        "maxX": 134,
+        "maxY": 275,
+        "width": 100,
+        "height": 212
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-right-01",
+      "action": "walk-right",
+      "row": 1,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-right-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 296,
+        "x2": 222,
+        "y2": 591,
+        "width": 222,
+        "height": 295
+      },
+      "bounds": {
+        "minX": 82,
+        "minY": 44,
+        "maxX": 179,
+        "maxY": 241,
+        "width": 98,
+        "height": 198
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-right-02",
+      "action": "walk-right",
+      "row": 1,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-right-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 296,
+        "x2": 444,
+        "y2": 591,
+        "width": 222,
+        "height": 295
+      },
+      "bounds": {
+        "minX": 82,
+        "minY": 44,
+        "maxX": 180,
+        "maxY": 241,
+        "width": 99,
+        "height": 198
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-right-03",
+      "action": "walk-right",
+      "row": 1,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-right-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 296,
+        "x2": 665,
+        "y2": 591,
+        "width": 221,
+        "height": 295
+      },
+      "bounds": {
+        "minX": 71,
+        "minY": 44,
+        "maxX": 176,
+        "maxY": 241,
+        "width": 106,
+        "height": 198
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-right-04",
+      "action": "walk-right",
+      "row": 1,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-right-04.png",
+      "sourceCell": {
+        "x1": 665,
+        "y1": 296,
+        "x2": 887,
+        "y2": 591,
+        "width": 222,
+        "height": 295
+      },
+      "bounds": {
+        "minX": 69,
+        "minY": 44,
+        "maxX": 167,
+        "maxY": 241,
+        "width": 99,
+        "height": 198
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-right-05",
+      "action": "walk-right",
+      "row": 1,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-right-05.png",
+      "sourceCell": {
+        "x1": 887,
+        "y1": 296,
+        "x2": 1109,
+        "y2": 591,
+        "width": 222,
+        "height": 295
+      },
+      "bounds": {
+        "minX": 56,
+        "minY": 44,
+        "maxX": 156,
+        "maxY": 241,
+        "width": 101,
+        "height": 198
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-right-06",
+      "action": "walk-right",
+      "row": 1,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-right-06.png",
+      "sourceCell": {
+        "x1": 1109,
+        "y1": 296,
+        "x2": 1331,
+        "y2": 591,
+        "width": 222,
+        "height": 295
+      },
+      "bounds": {
+        "minX": 47,
+        "minY": 44,
+        "maxX": 145,
+        "maxY": 241,
+        "width": 99,
+        "height": 198
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-right-07",
+      "action": "walk-right",
+      "row": 1,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-right-07.png",
+      "sourceCell": {
+        "x1": 1331,
+        "y1": 296,
+        "x2": 1552,
+        "y2": 591,
+        "width": 221,
+        "height": 295
+      },
+      "bounds": {
+        "minX": 37,
+        "minY": 44,
+        "maxX": 140,
+        "maxY": 241,
+        "width": 104,
+        "height": 198
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-right-08",
+      "action": "walk-right",
+      "row": 1,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-right-08.png",
+      "sourceCell": {
+        "x1": 1552,
+        "y1": 296,
+        "x2": 1774,
+        "y2": 591,
+        "width": 222,
+        "height": 295
+      },
+      "bounds": {
+        "minX": 35,
+        "minY": 44,
+        "maxX": 132,
+        "maxY": 241,
+        "width": 98,
+        "height": 198
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-left-01",
+      "action": "walk-left",
+      "row": 2,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-left-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 591,
+        "x2": 222,
+        "y2": 887,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 82,
+        "minY": 8,
+        "maxX": 179,
+        "maxY": 207,
+        "width": 98,
+        "height": 200
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-left-02",
+      "action": "walk-left",
+      "row": 2,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-left-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 591,
+        "x2": 444,
+        "y2": 887,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 82,
+        "minY": 8,
+        "maxX": 183,
+        "maxY": 207,
+        "width": 102,
+        "height": 200
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-left-03",
+      "action": "walk-left",
+      "row": 2,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-left-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 591,
+        "x2": 665,
+        "y2": 887,
+        "width": 221,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 75,
+        "minY": 8,
+        "maxX": 176,
+        "maxY": 207,
+        "width": 102,
+        "height": 200
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-left-04",
+      "action": "walk-left",
+      "row": 2,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-left-04.png",
+      "sourceCell": {
+        "x1": 665,
+        "y1": 591,
+        "x2": 887,
+        "y2": 887,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 68,
+        "minY": 8,
+        "maxX": 167,
+        "maxY": 207,
+        "width": 100,
+        "height": 200
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-left-05",
+      "action": "walk-left",
+      "row": 2,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-left-05.png",
+      "sourceCell": {
+        "x1": 887,
+        "y1": 591,
+        "x2": 1109,
+        "y2": 887,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 55,
+        "minY": 8,
+        "maxX": 155,
+        "maxY": 207,
+        "width": 101,
+        "height": 200
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-left-06",
+      "action": "walk-left",
+      "row": 2,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-left-06.png",
+      "sourceCell": {
+        "x1": 1109,
+        "y1": 591,
+        "x2": 1331,
+        "y2": 887,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 44,
+        "minY": 8,
+        "maxX": 150,
+        "maxY": 207,
+        "width": 107,
+        "height": 200
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-left-07",
+      "action": "walk-left",
+      "row": 2,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-left-07.png",
+      "sourceCell": {
+        "x1": 1331,
+        "y1": 591,
+        "x2": 1552,
+        "y2": 887,
+        "width": 221,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 44,
+        "minY": 8,
+        "maxX": 143,
+        "maxY": 207,
+        "width": 100,
+        "height": 200
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "walk-left-08",
+      "action": "walk-left",
+      "row": 2,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/frames/walk-left-08.png",
+      "sourceCell": {
+        "x1": 1552,
+        "y1": 591,
+        "x2": 1774,
+        "y2": 887,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 39,
+        "minY": 8,
+        "maxX": 136,
+        "maxY": 207,
+        "width": 98,
+        "height": 200
+      },
+      "normalizedCell": {
+        "width": 160,
+        "height": 245,
+        "baseline": 235
+      },
+      "remainingGreenPixels": 0
+    }
+  ]
+}

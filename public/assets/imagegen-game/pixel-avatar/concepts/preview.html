@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pixel Avatar Concept Sheets</title>
+    <style>
+      :root {
+        color: #151515;
+        background: #f6f1e7;
+        font-family:
+          ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+          "Courier New", monospace;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 32px;
+      }
+
+      main {
+        max-width: 1320px;
+        margin: 0 auto;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+      }
+
+      p {
+        margin: 0 0 24px;
+        max-width: 760px;
+        color: #5b544a;
+        line-height: 1.5;
+      }
+
+      section {
+        margin-top: 32px;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 18px;
+      }
+
+      .sheet {
+        margin-bottom: 28px;
+        border: 2px solid #1f1d18;
+        background: #00ff00;
+        overflow: hidden;
+      }
+
+      .room {
+        border: 2px solid #1f1d18;
+        background: #d9c9a8;
+        overflow: hidden;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+        image-rendering: pixelated;
+      }
+
+      .meta {
+        margin: 8px 0 12px;
+        color: #6d655b;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Pixel Avatar Concept Sheets</h1>
+      <p>
+        Five 8x3 character sheets. The slice-safe copies are 1776 x 888, which
+        gives 222 x 296 per frame.
+      </p>
+
+      <section>
+        <h2>01 Locomotion</h2>
+        <div class="meta">Idle, walk, run</div>
+        <div class="sheet">
+          <img src="./slice-safe/character-sheet-01-locomotion-1776x888.png" alt="Locomotion sprite sheet" />
+        </div>
+
+        <h2>02 Platform Gravity</h2>
+        <div class="meta">Jump, fall, land, crouch, crawl</div>
+        <div class="sheet">
+          <img src="./slice-safe/character-sheet-02-platform-gravity-1776x888.png" alt="Platform gravity sprite sheet" />
+        </div>
+
+        <h2>03 Emotes</h2>
+        <div class="meta">Talk, react, dance, victory</div>
+        <div class="sheet">
+          <img src="./slice-safe/character-sheet-03-emotes-1776x888.png" alt="Emote sprite sheet" />
+        </div>
+
+        <h2>04 Items</h2>
+        <div class="meta">Laptop, pizza, coins</div>
+        <div class="sheet">
+          <img src="./slice-safe/character-sheet-04-items-1776x888.png" alt="Item interaction sprite sheet" />
+        </div>
+
+        <h2>05 Portal Action</h2>
+        <div class="meta">Portal, climbing, damage, trophy</div>
+        <div class="sheet">
+          <img src="./slice-safe/character-sheet-05-portal-action-1776x888.png" alt="Portal action sprite sheet" />
+        </div>
+      </section>
+
+      <section>
+        <h2>Room Background</h2>
+        <div class="meta">Side-view platform room with clear floor, ladders, shelves, desk, portal, and door</div>
+        <div class="room">
+          <img src="./background-room-platform.png" alt="Playable pixel room background" />
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" shape-rendering="crispEdges" aria-label="Coin spin 02">
+  <title>Coin spin 02</title>
+  
+    <rect x="20" y="15" width="24" height="34" fill="#17140f"/>
+    <rect x="24" y="19" width="16" height="26" fill="#ffd45a"/>
+    <rect x="33" y="23" width="4" height="8" fill="#f0a91f"/>
+    <rect x="31" y="25" width="6" height="6" fill="#ffffff"/>
+    <rect x="30" y="36" width="4" height="5" fill="#f0a91f"/>
+  
+</svg>

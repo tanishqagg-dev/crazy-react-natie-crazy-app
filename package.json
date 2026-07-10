@@ -1,0 +1,33 @@
+{
+  "name": "crazy-react-natie-crazy-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "audit:assets": "node scripts/audit-imagegen-assets.mjs",
+    "build:pixel-game-preview": "node scripts/build-pixel-avatar-game-preview.mjs",
+    "extract:pixel-avatar": "node scripts/extract-pixel-avatar-sheet.mjs",
+    "extract:sample-game-actions": "node scripts/extract-sample-game-animation-sheets.mjs",
+    "extract:user-animations": "node scripts/extract-user-animation-sheets.mjs",
+    "extract:vector-avatar": "node scripts/extract-vector-avatar-frames.mjs",
+    "generate:interaction-assets": "node scripts/generate-pixel-interaction-assets.mjs",
+    "normalize:generated-game-atlas": "node scripts/normalize-generated-game-atlas.mjs",
+    "refresh:pixel-game": "npm run extract:pixel-avatar && npm run generate:interaction-assets && npm run build:pixel-game-preview",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "oxlint": "^1.71.0",
+    "vite": "^8.1.1"
+  }
+}

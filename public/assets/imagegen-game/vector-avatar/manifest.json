@@ -1,0 +1,250 @@
+{
+  "source": "/Users/tanishqaggarwal/Downloads/ig_0029dafb13c82caa016a499d127c1c819197d866e03c1d145e (1).svg",
+  "sourceFile": "ig_0029dafb13c82caa016a499d127c1c819197d866e03c1d145e (1).svg",
+  "transparentSource": "/assets/imagegen-game/vector-avatar/source-transparent.svg",
+  "frameCount": 20,
+  "grid": {
+    "cols": 5,
+    "rows": 4,
+    "sourceWidth": 1254,
+    "sourceHeight": 1254,
+    "frameWidth": 251,
+    "frameHeight": 314
+  },
+  "frames": [
+    {
+      "name": "avatar-idle-01",
+      "index": 0,
+      "col": 0,
+      "row": 0,
+      "x1": 0,
+      "y1": 0,
+      "width": 251,
+      "height": 314,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-idle-01.svg"
+    },
+    {
+      "name": "avatar-idle-02-blink",
+      "index": 1,
+      "col": 1,
+      "row": 0,
+      "x1": 251,
+      "y1": 0,
+      "width": 251,
+      "height": 314,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-idle-02-blink.svg"
+    },
+    {
+      "name": "avatar-idle-03-breathe",
+      "index": 2,
+      "col": 2,
+      "row": 0,
+      "x1": 502,
+      "y1": 0,
+      "width": 250,
+      "height": 314,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-idle-03-breathe.svg"
+    },
+    {
+      "name": "avatar-idle-04-look",
+      "index": 3,
+      "col": 3,
+      "row": 0,
+      "x1": 752,
+      "y1": 0,
+      "width": 251,
+      "height": 314,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-idle-04-look.svg"
+    },
+    {
+      "name": "avatar-idle-05-sparkle",
+      "index": 4,
+      "col": 4,
+      "row": 0,
+      "x1": 1003,
+      "y1": 0,
+      "width": 251,
+      "height": 314,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-idle-05-sparkle.svg"
+    },
+    {
+      "name": "avatar-walk-01",
+      "index": 5,
+      "col": 0,
+      "row": 1,
+      "x1": 0,
+      "y1": 314,
+      "width": 251,
+      "height": 313,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-walk-01.svg"
+    },
+    {
+      "name": "avatar-walk-02",
+      "index": 6,
+      "col": 1,
+      "row": 1,
+      "x1": 251,
+      "y1": 314,
+      "width": 251,
+      "height": 313,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-walk-02.svg"
+    },
+    {
+      "name": "avatar-walk-03",
+      "index": 7,
+      "col": 2,
+      "row": 1,
+      "x1": 502,
+      "y1": 314,
+      "width": 250,
+      "height": 313,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-walk-03.svg"
+    },
+    {
+      "name": "avatar-walk-04",
+      "index": 8,
+      "col": 3,
+      "row": 1,
+      "x1": 752,
+      "y1": 314,
+      "width": 251,
+      "height": 313,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-walk-04.svg"
+    },
+    {
+      "name": "avatar-jump-up",
+      "index": 9,
+      "col": 4,
+      "row": 1,
+      "x1": 1003,
+      "y1": 314,
+      "width": 251,
+      "height": 313,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-jump-up.svg"
+    },
+    {
+      "name": "avatar-land",
+      "index": 10,
+      "col": 0,
+      "row": 2,
+      "x1": 0,
+      "y1": 627,
+      "width": 251,
+      "height": 314,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-land.svg"
+    },
+    {
+      "name": "avatar-point-right",
+      "index": 11,
+      "col": 1,
+      "row": 2,
+      "x1": 251,
+      "y1": 627,
+      "width": 251,
+      "height": 314,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-point-right.svg"
+    },
+    {
+      "name": "avatar-talk",
+      "index": 12,
+      "col": 2,
+      "row": 2,
+      "x1": 502,
+      "y1": 627,
+      "width": 250,
+      "height": 314,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-talk.svg"
+    },
+    {
+      "name": "avatar-sit",
+      "index": 13,
+      "col": 3,
+      "row": 2,
+      "x1": 752,
+      "y1": 627,
+      "width": 251,
+      "height": 314,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-sit.svg"
+    },
+    {
+      "name": "avatar-sleep",
+      "index": 14,
+      "col": 4,
+      "row": 2,
+      "x1": 1003,
+      "y1": 627,
+      "width": 251,
+      "height": 314,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-sleep.svg"
+    },
+    {
+      "name": "avatar-idea-cube",
+      "index": 15,
+      "col": 0,
+      "row": 3,
+      "x1": 0,
+      "y1": 941,
+      "width": 251,
+      "height": 313,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-idea-cube.svg"
+    },
+    {
+      "name": "avatar-present-map",
+      "index": 16,
+      "col": 1,
+      "row": 3,
+      "x1": 251,
+      "y1": 941,
+      "width": 251,
+      "height": 313,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-present-map.svg"
+    },
+    {
+      "name": "avatar-health-scan",
+      "index": 17,
+      "col": 2,
+      "row": 3,
+      "x1": 502,
+      "y1": 941,
+      "width": 250,
+      "height": 313,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-health-scan.svg"
+    },
+    {
+      "name": "avatar-hold-laptop",
+      "index": 18,
+      "col": 3,
+      "row": 3,
+      "x1": 752,
+      "y1": 941,
+      "width": 251,
+      "height": 313,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-hold-laptop.svg"
+    },
+    {
+      "name": "avatar-celebrate",
+      "index": 19,
+      "col": 4,
+      "row": 3,
+      "x1": 1003,
+      "y1": 941,
+      "width": 251,
+      "height": 313,
+      "svg": "/assets/imagegen-game/vector-avatar/frames/avatar-celebrate.svg"
+    }
+  ],
+  "animations": [
+    {
+      "title": "Avatar idle loop",
+      "svg": "/assets/imagegen-game/vector-avatar/animations/avatar-idle-loop.svg"
+    },
+    {
+      "title": "Avatar walk loop",
+      "svg": "/assets/imagegen-game/vector-avatar/animations/avatar-walk-loop.svg"
+    },
+    {
+      "title": "Avatar walking across",
+      "svg": "/assets/imagegen-game/vector-avatar/animations/avatar-walk-across.svg"
+    }
+  ]
+}

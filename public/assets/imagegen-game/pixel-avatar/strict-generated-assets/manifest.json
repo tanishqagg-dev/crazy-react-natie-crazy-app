@@ -1,0 +1,1985 @@
+{
+  "generatedAt": "2026-07-06T13:41:22.224Z",
+  "source": "/Users/tanishqaggarwal/.codex/generated_images/019f2d9b-2ae2-7822-9bfd-88ddd615fb6a/ig_06909257e20fea51016a4bacf691288190810304629e1cbcc7.png",
+  "sourceFile": "ig_06909257e20fea51016a4bacf691288190810304629e1cbcc7.png",
+  "columns": 8,
+  "rows": 9,
+  "cellSize": 192,
+  "count": 68,
+  "atlas": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/item-atlas-clean.png",
+  "debugAtlas": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/item-atlas-debug-grid.png",
+  "items": [
+    {
+      "id": "asset-001",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-001.png",
+      "cell": {
+        "index": 0,
+        "row": 0,
+        "col": 0,
+        "x": 0,
+        "y": 0,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 39,
+        "minY": 43,
+        "maxX": 124,
+        "maxY": 139,
+        "width": 78,
+        "height": 89,
+        "occupiedPixels": 5539,
+        "centerX": 81.5,
+        "centerY": 91
+      },
+      "packedSize": {
+        "width": 86,
+        "height": 97
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-002",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-002.png",
+      "cell": {
+        "index": 1,
+        "row": 0,
+        "col": 1,
+        "x": 192,
+        "y": 0,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 159,
+        "minY": 42,
+        "maxX": 216,
+        "maxY": 139,
+        "width": 50,
+        "height": 90,
+        "occupiedPixels": 3760,
+        "centerX": 187.5,
+        "centerY": 90.5
+      },
+      "packedSize": {
+        "width": 58,
+        "height": 98
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-003",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-003.png",
+      "cell": {
+        "index": 2,
+        "row": 0,
+        "col": 2,
+        "x": 384,
+        "y": 0,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 261,
+        "minY": 44,
+        "maxX": 321,
+        "maxY": 139,
+        "width": 53,
+        "height": 88,
+        "occupiedPixels": 3908,
+        "centerX": 291,
+        "centerY": 91.5
+      },
+      "packedSize": {
+        "width": 61,
+        "height": 96
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-004",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-004.png",
+      "cell": {
+        "index": 3,
+        "row": 0,
+        "col": 3,
+        "x": 576,
+        "y": 0,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 363,
+        "minY": 44,
+        "maxX": 413,
+        "maxY": 139,
+        "width": 43,
+        "height": 88,
+        "occupiedPixels": 3189,
+        "centerX": 388,
+        "centerY": 91.5
+      },
+      "packedSize": {
+        "width": 51,
+        "height": 96
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-005",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-005.png",
+      "cell": {
+        "index": 4,
+        "row": 0,
+        "col": 4,
+        "x": 768,
+        "y": 0,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 453,
+        "minY": 44,
+        "maxX": 511,
+        "maxY": 139,
+        "width": 51,
+        "height": 88,
+        "occupiedPixels": 3695,
+        "centerX": 482,
+        "centerY": 91.5
+      },
+      "packedSize": {
+        "width": 59,
+        "height": 96
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-006",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-006.png",
+      "cell": {
+        "index": 5,
+        "row": 0,
+        "col": 5,
+        "x": 960,
+        "y": 0,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 534,
+        "minY": 44,
+        "maxX": 619,
+        "maxY": 139,
+        "width": 78,
+        "height": 88,
+        "occupiedPixels": 5501,
+        "centerX": 576.5,
+        "centerY": 91.5
+      },
+      "packedSize": {
+        "width": 86,
+        "height": 96
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-007",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-007.png",
+      "cell": {
+        "index": 6,
+        "row": 0,
+        "col": 6,
+        "x": 1152,
+        "y": 0,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 639,
+        "minY": 43,
+        "maxX": 721,
+        "maxY": 139,
+        "width": 75,
+        "height": 89,
+        "occupiedPixels": 5319,
+        "centerX": 680,
+        "centerY": 91
+      },
+      "packedSize": {
+        "width": 83,
+        "height": 97
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-008",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-008.png",
+      "cell": {
+        "index": 7,
+        "row": 0,
+        "col": 7,
+        "x": 1344,
+        "y": 0,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 754,
+        "minY": 42,
+        "maxX": 808,
+        "maxY": 139,
+        "width": 47,
+        "height": 90,
+        "occupiedPixels": 3558,
+        "centerX": 781,
+        "centerY": 90.5
+      },
+      "packedSize": {
+        "width": 55,
+        "height": 98
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-009",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-009.png",
+      "cell": {
+        "index": 8,
+        "row": 1,
+        "col": 0,
+        "x": 0,
+        "y": 192,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 843,
+        "minY": 43,
+        "maxX": 900,
+        "maxY": 139,
+        "width": 50,
+        "height": 89,
+        "occupiedPixels": 3697,
+        "centerX": 871.5,
+        "centerY": 91
+      },
+      "packedSize": {
+        "width": 58,
+        "height": 97
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-010",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-010.png",
+      "cell": {
+        "index": 9,
+        "row": 1,
+        "col": 1,
+        "x": 192,
+        "y": 192,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 936,
+        "minY": 44,
+        "maxX": 987,
+        "maxY": 139,
+        "width": 44,
+        "height": 88,
+        "occupiedPixels": 3164,
+        "centerX": 961.5,
+        "centerY": 91.5
+      },
+      "packedSize": {
+        "width": 52,
+        "height": 96
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-011",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-011.png",
+      "cell": {
+        "index": 10,
+        "row": 1,
+        "col": 2,
+        "x": 384,
+        "y": 192,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 1024,
+        "minY": 44,
+        "maxX": 1082,
+        "maxY": 139,
+        "width": 51,
+        "height": 88,
+        "occupiedPixels": 3728,
+        "centerX": 1053,
+        "centerY": 91.5
+      },
+      "packedSize": {
+        "width": 59,
+        "height": 96
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-012",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-012.png",
+      "cell": {
+        "index": 11,
+        "row": 1,
+        "col": 3,
+        "x": 576,
+        "y": 192,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 1112,
+        "minY": 43,
+        "maxX": 1200,
+        "maxY": 139,
+        "width": 81,
+        "height": 89,
+        "occupiedPixels": 5684,
+        "centerX": 1156,
+        "centerY": 91
+      },
+      "packedSize": {
+        "width": 89,
+        "height": 97
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-013",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-013.png",
+      "cell": {
+        "index": 12,
+        "row": 1,
+        "col": 4,
+        "x": 768,
+        "y": 192,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 51,
+        "minY": 182,
+        "maxX": 120,
+        "maxY": 299,
+        "width": 62,
+        "height": 110,
+        "occupiedPixels": 3372,
+        "centerX": 85.5,
+        "centerY": 240.5
+      },
+      "packedSize": {
+        "width": 70,
+        "height": 118
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-014",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-014.png",
+      "cell": {
+        "index": 13,
+        "row": 1,
+        "col": 5,
+        "x": 960,
+        "y": 192,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 187,
+        "minY": 183,
+        "maxX": 267,
+        "maxY": 294,
+        "width": 73,
+        "height": 104,
+        "occupiedPixels": 5425,
+        "centerX": 227,
+        "centerY": 238.5
+      },
+      "packedSize": {
+        "width": 81,
+        "height": 112
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-015",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-015.png",
+      "cell": {
+        "index": 14,
+        "row": 1,
+        "col": 6,
+        "x": 1152,
+        "y": 192,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 330,
+        "minY": 183,
+        "maxX": 436,
+        "maxY": 296,
+        "width": 99,
+        "height": 106,
+        "occupiedPixels": 8074,
+        "centerX": 383,
+        "centerY": 239.5
+      },
+      "packedSize": {
+        "width": 107,
+        "height": 114
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-016",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-016.png",
+      "cell": {
+        "index": 15,
+        "row": 1,
+        "col": 7,
+        "x": 1344,
+        "y": 192,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 479,
+        "minY": 179,
+        "maxX": 596,
+        "maxY": 297,
+        "width": 110,
+        "height": 111,
+        "occupiedPixels": 7301,
+        "centerX": 537.5,
+        "centerY": 238
+      },
+      "packedSize": {
+        "width": 118,
+        "height": 119
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-017",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-017.png",
+      "cell": {
+        "index": 16,
+        "row": 2,
+        "col": 0,
+        "x": 0,
+        "y": 384,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 635,
+        "minY": 182,
+        "maxX": 741,
+        "maxY": 297,
+        "width": 99,
+        "height": 108,
+        "occupiedPixels": 7925,
+        "centerX": 688,
+        "centerY": 239.5
+      },
+      "packedSize": {
+        "width": 107,
+        "height": 116
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-018",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-018.png",
+      "cell": {
+        "index": 17,
+        "row": 2,
+        "col": 1,
+        "x": 192,
+        "y": 384,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 784,
+        "minY": 178,
+        "maxX": 905,
+        "maxY": 299,
+        "width": 114,
+        "height": 114,
+        "occupiedPixels": 3897,
+        "centerX": 844.5,
+        "centerY": 238.5
+      },
+      "packedSize": {
+        "width": 122,
+        "height": 122
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-019",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-019.png",
+      "cell": {
+        "index": 18,
+        "row": 2,
+        "col": 2,
+        "x": 384,
+        "y": 384,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 948,
+        "minY": 179,
+        "maxX": 1064,
+        "maxY": 297,
+        "width": 109,
+        "height": 111,
+        "occupiedPixels": 9361,
+        "centerX": 1006,
+        "centerY": 238
+      },
+      "packedSize": {
+        "width": 117,
+        "height": 119
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-020",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-020.png",
+      "cell": {
+        "index": 19,
+        "row": 2,
+        "col": 3,
+        "x": 576,
+        "y": 384,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 1100,
+        "minY": 183,
+        "maxX": 1209,
+        "maxY": 302,
+        "width": 102,
+        "height": 112,
+        "occupiedPixels": 8681,
+        "centerX": 1154.5,
+        "centerY": 242.5
+      },
+      "packedSize": {
+        "width": 110,
+        "height": 120
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-021",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-021.png",
+      "cell": {
+        "index": 20,
+        "row": 2,
+        "col": 4,
+        "x": 768,
+        "y": 384,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 39,
+        "minY": 339,
+        "maxX": 152,
+        "maxY": 447,
+        "width": 106,
+        "height": 101,
+        "occupiedPixels": 6106,
+        "centerX": 95.5,
+        "centerY": 393
+      },
+      "packedSize": {
+        "width": 114,
+        "height": 109
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-022",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-022.png",
+      "cell": {
+        "index": 21,
+        "row": 2,
+        "col": 5,
+        "x": 960,
+        "y": 384,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 190,
+        "minY": 335,
+        "maxX": 313,
+        "maxY": 453,
+        "width": 116,
+        "height": 111,
+        "occupiedPixels": 9149,
+        "centerX": 251.5,
+        "centerY": 394
+      },
+      "packedSize": {
+        "width": 124,
+        "height": 119
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-023",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-023.png",
+      "cell": {
+        "index": 22,
+        "row": 2,
+        "col": 6,
+        "x": 1152,
+        "y": 384,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 353,
+        "minY": 335,
+        "maxX": 457,
+        "maxY": 446,
+        "width": 97,
+        "height": 104,
+        "occupiedPixels": 4328,
+        "centerX": 405,
+        "centerY": 390.5
+      },
+      "packedSize": {
+        "width": 105,
+        "height": 112
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-024",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-024.png",
+      "cell": {
+        "index": 23,
+        "row": 2,
+        "col": 7,
+        "x": 1344,
+        "y": 384,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 493,
+        "minY": 339,
+        "maxX": 610,
+        "maxY": 446,
+        "width": 110,
+        "height": 100,
+        "occupiedPixels": 8718,
+        "centerX": 551.5,
+        "centerY": 392.5
+      },
+      "packedSize": {
+        "width": 118,
+        "height": 108
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-025",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-025.png",
+      "cell": {
+        "index": 24,
+        "row": 3,
+        "col": 0,
+        "x": 0,
+        "y": 576,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 651,
+        "minY": 332,
+        "maxX": 754,
+        "maxY": 447,
+        "width": 96,
+        "height": 108,
+        "occupiedPixels": 3960,
+        "centerX": 702.5,
+        "centerY": 389.5
+      },
+      "packedSize": {
+        "width": 104,
+        "height": 116
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-026",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-026.png",
+      "cell": {
+        "index": 25,
+        "row": 3,
+        "col": 1,
+        "x": 192,
+        "y": 576,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 804,
+        "minY": 344,
+        "maxX": 886,
+        "maxY": 440,
+        "width": 75,
+        "height": 89,
+        "occupiedPixels": 2370,
+        "centerX": 845,
+        "centerY": 392
+      },
+      "packedSize": {
+        "width": 83,
+        "height": 97
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-027",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-027.png",
+      "cell": {
+        "index": 26,
+        "row": 3,
+        "col": 2,
+        "x": 384,
+        "y": 576,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 950,
+        "minY": 344,
+        "maxX": 1052,
+        "maxY": 440,
+        "width": 95,
+        "height": 89,
+        "occupiedPixels": 5919,
+        "centerX": 1001,
+        "centerY": 392
+      },
+      "packedSize": {
+        "width": 103,
+        "height": 97
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-028",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-028.png",
+      "cell": {
+        "index": 27,
+        "row": 3,
+        "col": 3,
+        "x": 576,
+        "y": 576,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 1114,
+        "minY": 337,
+        "maxX": 1189,
+        "maxY": 448,
+        "width": 68,
+        "height": 104,
+        "occupiedPixels": 4039,
+        "centerX": 1151.5,
+        "centerY": 392.5
+      },
+      "packedSize": {
+        "width": 76,
+        "height": 112
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-029",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-029.png",
+      "cell": {
+        "index": 28,
+        "row": 3,
+        "col": 4,
+        "x": 768,
+        "y": 576,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 39,
+        "minY": 491,
+        "maxX": 148,
+        "maxY": 599,
+        "width": 102,
+        "height": 101,
+        "occupiedPixels": 10045,
+        "centerX": 93.5,
+        "centerY": 545
+      },
+      "packedSize": {
+        "width": 110,
+        "height": 109
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-030",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-030.png",
+      "cell": {
+        "index": 29,
+        "row": 3,
+        "col": 5,
+        "x": 960,
+        "y": 576,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 199,
+        "minY": 485,
+        "maxX": 290,
+        "maxY": 601,
+        "width": 84,
+        "height": 109,
+        "occupiedPixels": 7123,
+        "centerX": 244.5,
+        "centerY": 543
+      },
+      "packedSize": {
+        "width": 92,
+        "height": 117
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-031",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-031.png",
+      "cell": {
+        "index": 30,
+        "row": 3,
+        "col": 6,
+        "x": 1152,
+        "y": 576,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 344,
+        "minY": 492,
+        "maxX": 453,
+        "maxY": 599,
+        "width": 102,
+        "height": 100,
+        "occupiedPixels": 3905,
+        "centerX": 398.5,
+        "centerY": 545.5
+      },
+      "packedSize": {
+        "width": 110,
+        "height": 108
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-032",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-032.png",
+      "cell": {
+        "index": 31,
+        "row": 3,
+        "col": 7,
+        "x": 1344,
+        "y": 576,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 496,
+        "minY": 492,
+        "maxX": 602,
+        "maxY": 599,
+        "width": 99,
+        "height": 100,
+        "occupiedPixels": 9269,
+        "centerX": 549,
+        "centerY": 545.5
+      },
+      "packedSize": {
+        "width": 107,
+        "height": 108
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-033",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-033.png",
+      "cell": {
+        "index": 32,
+        "row": 4,
+        "col": 0,
+        "x": 0,
+        "y": 768,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 644,
+        "minY": 491,
+        "maxX": 752,
+        "maxY": 601,
+        "width": 101,
+        "height": 103,
+        "occupiedPixels": 8323,
+        "centerX": 698,
+        "centerY": 546
+      },
+      "packedSize": {
+        "width": 109,
+        "height": 111
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-034",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-034.png",
+      "cell": {
+        "index": 33,
+        "row": 4,
+        "col": 1,
+        "x": 192,
+        "y": 768,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 790,
+        "minY": 494,
+        "maxX": 901,
+        "maxY": 596,
+        "width": 104,
+        "height": 95,
+        "occupiedPixels": 8469,
+        "centerX": 845.5,
+        "centerY": 545
+      },
+      "packedSize": {
+        "width": 112,
+        "height": 103
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-035",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-035.png",
+      "cell": {
+        "index": 34,
+        "row": 4,
+        "col": 2,
+        "x": 384,
+        "y": 768,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 945,
+        "minY": 488,
+        "maxX": 1058,
+        "maxY": 602,
+        "width": 106,
+        "height": 107,
+        "occupiedPixels": 7391,
+        "centerX": 1001.5,
+        "centerY": 545
+      },
+      "packedSize": {
+        "width": 114,
+        "height": 115
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-036",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-036.png",
+      "cell": {
+        "index": 35,
+        "row": 4,
+        "col": 3,
+        "x": 576,
+        "y": 768,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 1104,
+        "minY": 492,
+        "maxX": 1199,
+        "maxY": 598,
+        "width": 88,
+        "height": 99,
+        "occupiedPixels": 1798,
+        "centerX": 1151.5,
+        "centerY": 545
+      },
+      "packedSize": {
+        "width": 96,
+        "height": 107
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-037",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-037.png",
+      "cell": {
+        "index": 36,
+        "row": 4,
+        "col": 4,
+        "x": 768,
+        "y": 768,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 37,
+        "minY": 643,
+        "maxX": 134,
+        "maxY": 741,
+        "width": 90,
+        "height": 91,
+        "occupiedPixels": 7670,
+        "centerX": 85.5,
+        "centerY": 692
+      },
+      "packedSize": {
+        "width": 98,
+        "height": 99
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-038",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-038.png",
+      "cell": {
+        "index": 37,
+        "row": 4,
+        "col": 5,
+        "x": 960,
+        "y": 768,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 172,
+        "minY": 647,
+        "maxX": 271,
+        "maxY": 739,
+        "width": 92,
+        "height": 85,
+        "occupiedPixels": 4443,
+        "centerX": 221.5,
+        "centerY": 693
+      },
+      "packedSize": {
+        "width": 100,
+        "height": 93
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-039",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-039.png",
+      "cell": {
+        "index": 38,
+        "row": 4,
+        "col": 6,
+        "x": 1152,
+        "y": 768,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 312,
+        "minY": 647,
+        "maxX": 412,
+        "maxY": 739,
+        "width": 93,
+        "height": 85,
+        "occupiedPixels": 4475,
+        "centerX": 362,
+        "centerY": 693
+      },
+      "packedSize": {
+        "width": 101,
+        "height": 93
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-040",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-040.png",
+      "cell": {
+        "index": 39,
+        "row": 4,
+        "col": 7,
+        "x": 1344,
+        "y": 768,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 463,
+        "minY": 642,
+        "maxX": 549,
+        "maxY": 741,
+        "width": 79,
+        "height": 92,
+        "occupiedPixels": 4276,
+        "centerX": 506,
+        "centerY": 691.5
+      },
+      "packedSize": {
+        "width": 87,
+        "height": 100
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-041",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-041.png",
+      "cell": {
+        "index": 40,
+        "row": 5,
+        "col": 0,
+        "x": 0,
+        "y": 960,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 599,
+        "minY": 644,
+        "maxX": 688,
+        "maxY": 741,
+        "width": 82,
+        "height": 90,
+        "occupiedPixels": 4189,
+        "centerX": 643.5,
+        "centerY": 692.5
+      },
+      "packedSize": {
+        "width": 90,
+        "height": 98
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-042",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-042.png",
+      "cell": {
+        "index": 41,
+        "row": 5,
+        "col": 1,
+        "x": 192,
+        "y": 960,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 721,
+        "minY": 650,
+        "maxX": 928,
+        "maxY": 746,
+        "width": 200,
+        "height": 89,
+        "occupiedPixels": 15692,
+        "centerX": 824.5,
+        "centerY": 698
+      },
+      "packedSize": {
+        "width": 148,
+        "height": 69
+      },
+      "scaled": true
+    },
+    {
+      "id": "asset-043",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-043.png",
+      "cell": {
+        "index": 42,
+        "row": 5,
+        "col": 2,
+        "x": 384,
+        "y": 960,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 965,
+        "minY": 654,
+        "maxX": 1068,
+        "maxY": 743,
+        "width": 96,
+        "height": 82,
+        "occupiedPixels": 6165,
+        "centerX": 1016.5,
+        "centerY": 698.5
+      },
+      "packedSize": {
+        "width": 104,
+        "height": 90
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-044",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-044.png",
+      "cell": {
+        "index": 43,
+        "row": 5,
+        "col": 3,
+        "x": 576,
+        "y": 960,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 1105,
+        "minY": 644,
+        "maxX": 1184,
+        "maxY": 741,
+        "width": 72,
+        "height": 90,
+        "occupiedPixels": 4517,
+        "centerX": 1144.5,
+        "centerY": 692.5
+      },
+      "packedSize": {
+        "width": 80,
+        "height": 98
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-045",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-045.png",
+      "cell": {
+        "index": 44,
+        "row": 5,
+        "col": 4,
+        "x": 768,
+        "y": 960,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 51,
+        "minY": 781,
+        "maxX": 137,
+        "maxY": 884,
+        "width": 79,
+        "height": 96,
+        "occupiedPixels": 3974,
+        "centerX": 94,
+        "centerY": 832.5
+      },
+      "packedSize": {
+        "width": 87,
+        "height": 104
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-046",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-046.png",
+      "cell": {
+        "index": 45,
+        "row": 5,
+        "col": 5,
+        "x": 960,
+        "y": 960,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 194,
+        "minY": 776,
+        "maxX": 267,
+        "maxY": 889,
+        "width": 66,
+        "height": 106,
+        "occupiedPixels": 4556,
+        "centerX": 230.5,
+        "centerY": 832.5
+      },
+      "packedSize": {
+        "width": 74,
+        "height": 114
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-047",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-047.png",
+      "cell": {
+        "index": 46,
+        "row": 5,
+        "col": 6,
+        "x": 1152,
+        "y": 960,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 339,
+        "minY": 776,
+        "maxX": 400,
+        "maxY": 892,
+        "width": 54,
+        "height": 109,
+        "occupiedPixels": 4814,
+        "centerX": 369.5,
+        "centerY": 834
+      },
+      "packedSize": {
+        "width": 62,
+        "height": 117
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-048",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-048.png",
+      "cell": {
+        "index": 47,
+        "row": 5,
+        "col": 7,
+        "x": 1344,
+        "y": 960,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 457,
+        "minY": 779,
+        "maxX": 555,
+        "maxY": 890,
+        "width": 91,
+        "height": 104,
+        "occupiedPixels": 7442,
+        "centerX": 506,
+        "centerY": 834.5
+      },
+      "packedSize": {
+        "width": 99,
+        "height": 112
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-049",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-049.png",
+      "cell": {
+        "index": 48,
+        "row": 6,
+        "col": 0,
+        "x": 0,
+        "y": 1152,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 600,
+        "minY": 790,
+        "maxX": 741,
+        "maxY": 883,
+        "width": 134,
+        "height": 86,
+        "occupiedPixels": 9047,
+        "centerX": 670.5,
+        "centerY": 836.5
+      },
+      "packedSize": {
+        "width": 142,
+        "height": 94
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-050",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-050.png",
+      "cell": {
+        "index": 49,
+        "row": 6,
+        "col": 1,
+        "x": 192,
+        "y": 1152,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 779,
+        "minY": 787,
+        "maxX": 873,
+        "maxY": 884,
+        "width": 87,
+        "height": 90,
+        "occupiedPixels": 7299,
+        "centerX": 826,
+        "centerY": 835.5
+      },
+      "packedSize": {
+        "width": 95,
+        "height": 98
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-051",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-051.png",
+      "cell": {
+        "index": 50,
+        "row": 6,
+        "col": 2,
+        "x": 384,
+        "y": 1152,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 920,
+        "minY": 772,
+        "maxX": 1035,
+        "maxY": 887,
+        "width": 108,
+        "height": 108,
+        "occupiedPixels": 8772,
+        "centerX": 977.5,
+        "centerY": 829.5
+      },
+      "packedSize": {
+        "width": 116,
+        "height": 116
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-052",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-052.png",
+      "cell": {
+        "index": 51,
+        "row": 6,
+        "col": 3,
+        "x": 576,
+        "y": 1152,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 1079,
+        "minY": 796,
+        "maxX": 1201,
+        "maxY": 876,
+        "width": 115,
+        "height": 73,
+        "occupiedPixels": 3724,
+        "centerX": 1140,
+        "centerY": 836
+      },
+      "packedSize": {
+        "width": 123,
+        "height": 81
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-053",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-053.png",
+      "cell": {
+        "index": 52,
+        "row": 6,
+        "col": 4,
+        "x": 768,
+        "y": 1152,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 33,
+        "minY": 931,
+        "maxX": 164,
+        "maxY": 1024,
+        "width": 124,
+        "height": 86,
+        "occupiedPixels": 7730,
+        "centerX": 98.5,
+        "centerY": 977.5
+      },
+      "packedSize": {
+        "width": 132,
+        "height": 94
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-054",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-054.png",
+      "cell": {
+        "index": 53,
+        "row": 6,
+        "col": 5,
+        "x": 960,
+        "y": 1152,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 202,
+        "minY": 923,
+        "maxX": 306,
+        "maxY": 1028,
+        "width": 97,
+        "height": 98,
+        "occupiedPixels": 8772,
+        "centerX": 254,
+        "centerY": 975.5
+      },
+      "packedSize": {
+        "width": 105,
+        "height": 106
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-055",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-055.png",
+      "cell": {
+        "index": 54,
+        "row": 6,
+        "col": 6,
+        "x": 1152,
+        "y": 1152,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 345,
+        "minY": 927,
+        "maxX": 448,
+        "maxY": 1030,
+        "width": 96,
+        "height": 96,
+        "occupiedPixels": 5099,
+        "centerX": 396.5,
+        "centerY": 978.5
+      },
+      "packedSize": {
+        "width": 104,
+        "height": 104
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-056",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-056.png",
+      "cell": {
+        "index": 55,
+        "row": 6,
+        "col": 7,
+        "x": 1344,
+        "y": 1152,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 488,
+        "minY": 927,
+        "maxX": 590,
+        "maxY": 1031,
+        "width": 95,
+        "height": 97,
+        "occupiedPixels": 5937,
+        "centerX": 539,
+        "centerY": 979
+      },
+      "packedSize": {
+        "width": 103,
+        "height": 105
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-057",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-057.png",
+      "cell": {
+        "index": 56,
+        "row": 7,
+        "col": 0,
+        "x": 0,
+        "y": 1344,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 631,
+        "minY": 934,
+        "maxX": 731,
+        "maxY": 1025,
+        "width": 93,
+        "height": 84,
+        "occupiedPixels": 4112,
+        "centerX": 681,
+        "centerY": 979.5
+      },
+      "packedSize": {
+        "width": 101,
+        "height": 92
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-058",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-058.png",
+      "cell": {
+        "index": 57,
+        "row": 7,
+        "col": 1,
+        "x": 192,
+        "y": 1344,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 776,
+        "minY": 928,
+        "maxX": 884,
+        "maxY": 1027,
+        "width": 101,
+        "height": 92,
+        "occupiedPixels": 8146,
+        "centerX": 830,
+        "centerY": 977.5
+      },
+      "packedSize": {
+        "width": 109,
+        "height": 100
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-059",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-059.png",
+      "cell": {
+        "index": 58,
+        "row": 7,
+        "col": 2,
+        "x": 384,
+        "y": 1344,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 926,
+        "minY": 929,
+        "maxX": 1037,
+        "maxY": 1037,
+        "width": 104,
+        "height": 101,
+        "occupiedPixels": 4631,
+        "centerX": 981.5,
+        "centerY": 983
+      },
+      "packedSize": {
+        "width": 112,
+        "height": 109
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-060",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-060.png",
+      "cell": {
+        "index": 59,
+        "row": 7,
+        "col": 3,
+        "x": 576,
+        "y": 1344,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 1076,
+        "minY": 932,
+        "maxX": 1193,
+        "maxY": 1025,
+        "width": 110,
+        "height": 86,
+        "occupiedPixels": 6537,
+        "centerX": 1134.5,
+        "centerY": 978.5
+      },
+      "packedSize": {
+        "width": 118,
+        "height": 94
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-061",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-061.png",
+      "cell": {
+        "index": 60,
+        "row": 7,
+        "col": 4,
+        "x": 768,
+        "y": 1344,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 34,
+        "minY": 1067,
+        "maxX": 144,
+        "maxY": 1187,
+        "width": 103,
+        "height": 113,
+        "occupiedPixels": 8817,
+        "centerX": 89,
+        "centerY": 1127
+      },
+      "packedSize": {
+        "width": 111,
+        "height": 121
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-062",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-062.png",
+      "cell": {
+        "index": 61,
+        "row": 7,
+        "col": 5,
+        "x": 960,
+        "y": 1344,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 199,
+        "minY": 1070,
+        "maxX": 274,
+        "maxY": 1187,
+        "width": 68,
+        "height": 110,
+        "occupiedPixels": 5523,
+        "centerX": 236.5,
+        "centerY": 1128.5
+      },
+      "packedSize": {
+        "width": 76,
+        "height": 118
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-063",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-063.png",
+      "cell": {
+        "index": 62,
+        "row": 7,
+        "col": 6,
+        "x": 1152,
+        "y": 1344,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 333,
+        "minY": 1071,
+        "maxX": 408,
+        "maxY": 1187,
+        "width": 68,
+        "height": 109,
+        "occupiedPixels": 5549,
+        "centerX": 370.5,
+        "centerY": 1129
+      },
+      "packedSize": {
+        "width": 76,
+        "height": 117
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-064",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-064.png",
+      "cell": {
+        "index": 63,
+        "row": 7,
+        "col": 7,
+        "x": 1344,
+        "y": 1344,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 473,
+        "minY": 1077,
+        "maxX": 562,
+        "maxY": 1183,
+        "width": 82,
+        "height": 99,
+        "occupiedPixels": 5233,
+        "centerX": 517.5,
+        "centerY": 1130
+      },
+      "packedSize": {
+        "width": 90,
+        "height": 107
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-065",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-065.png",
+      "cell": {
+        "index": 64,
+        "row": 8,
+        "col": 0,
+        "x": 0,
+        "y": 1536,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 603,
+        "minY": 1067,
+        "maxX": 713,
+        "maxY": 1195,
+        "width": 103,
+        "height": 121,
+        "occupiedPixels": 5610,
+        "centerX": 658,
+        "centerY": 1131
+      },
+      "packedSize": {
+        "width": 111,
+        "height": 129
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-066",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-066.png",
+      "cell": {
+        "index": 65,
+        "row": 8,
+        "col": 1,
+        "x": 192,
+        "y": 1536,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 744,
+        "minY": 1086,
+        "maxX": 880,
+        "maxY": 1178,
+        "width": 129,
+        "height": 85,
+        "occupiedPixels": 7037,
+        "centerX": 812,
+        "centerY": 1132
+      },
+      "packedSize": {
+        "width": 137,
+        "height": 93
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-067",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-067.png",
+      "cell": {
+        "index": 66,
+        "row": 8,
+        "col": 2,
+        "x": 384,
+        "y": 1536,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 913,
+        "minY": 1081,
+        "maxX": 1026,
+        "maxY": 1187,
+        "width": 106,
+        "height": 99,
+        "occupiedPixels": 1211,
+        "centerX": 969.5,
+        "centerY": 1134
+      },
+      "packedSize": {
+        "width": 114,
+        "height": 107
+      },
+      "scaled": false
+    },
+    {
+      "id": "asset-068",
+      "file": "/assets/imagegen-game/pixel-avatar/strict-generated-assets/items/asset-068.png",
+      "cell": {
+        "index": 67,
+        "row": 8,
+        "col": 3,
+        "x": 576,
+        "y": 1536,
+        "width": 192,
+        "height": 192
+      },
+      "sourceBox": {
+        "minX": 1063,
+        "minY": 1071,
+        "maxX": 1198,
+        "maxY": 1187,
+        "width": 128,
+        "height": 109,
+        "occupiedPixels": 2489,
+        "centerX": 1130.5,
+        "centerY": 1129
+      },
+      "packedSize": {
+        "width": 136,
+        "height": 117
+      },
+      "scaled": false
+    }
+  ]
+}

@@ -1,0 +1,2172 @@
+.topperly-os {
+  --os-bg: #040914;
+  --os-desktop: #07172b;
+  --os-panel: #111a29;
+  --os-panel-raised: #182436;
+  --os-titlebar: #1d2a3c;
+  --os-edge: #63768a;
+  --os-edge-bright: #91a8bf;
+  --os-ink: #f8f5e9;
+  --os-muted: #b9c8d8;
+  --os-blue: #2b8df1;
+  --os-green: #79dc72;
+  --os-purple: #a977f6;
+  --os-gold: #ffc445;
+  --os-red: #ff615d;
+  --os-shadow: #02050a;
+  --os-font: "Courier New", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  --cursor-default: url("/assets/topperly-os/cursor-small/cursor-arrow.png") 7 2, auto;
+  --cursor-pointer: url("/assets/topperly-os/cursor-small/cursor-pointer.png") 10 2, pointer;
+  --cursor-grab: url("/assets/topperly-os/cursor-small/cursor-grab.png") 16 16, grab;
+  --cursor-grabbing: url("/assets/topperly-os/cursor-small/cursor-grabbing.png") 16 16, grabbing;
+  --cursor-loading: url("/assets/topperly-os/cursor-small/cursor-loading.png") 16 16, wait;
+
+  display: grid;
+  width: 100%;
+  min-height: 100dvh;
+  place-items: center;
+  overflow: hidden;
+  padding: 8px;
+  color: var(--os-ink);
+  background: #02050b;
+  cursor: var(--cursor-default);
+  font-family: var(--os-font);
+  image-rendering: pixelated;
+  -webkit-font-smoothing: none;
+  text-rendering: optimizeSpeed;
+}
+
+.topperly-os *,
+.topperly-os *::before,
+.topperly-os *::after {
+  box-sizing: border-box;
+}
+
+.topperly-os button {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  color: inherit;
+  background: transparent;
+  cursor: var(--cursor-pointer);
+  font: inherit;
+  letter-spacing: 0;
+  image-rendering: pixelated;
+}
+
+.topperly-os button:focus-visible {
+  outline: 3px solid var(--os-gold);
+  outline-offset: 2px;
+}
+
+.topperly-os__sprite {
+  display: block;
+  image-rendering: pixelated;
+  pointer-events: none;
+  user-select: none;
+}
+
+.topperly-os__screen {
+  position: relative;
+  width: min(calc(100vw - 16px), calc((100dvh - 16px) * 1.6));
+  height: min(calc(100dvh - 16px), calc((100vw - 16px) / 1.6));
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 3px solid var(--os-shadow);
+  background: var(--os-desktop);
+  box-shadow:
+    0 0 0 3px #26384d,
+    10px 10px 0 rgba(0, 0, 0, 0.48);
+  container-type: inline-size;
+  isolation: isolate;
+  font-size: clamp(9px, 1.03cqw, 16px);
+}
+
+.topperly-os__wallpaper {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-color: var(--os-desktop);
+  background-image: url("/assets/topperly-os/generated/topperly-os-wallpaper.png");
+  background-position: center;
+  background-size: cover;
+}
+
+.topperly-os.has-grid .topperly-os__wallpaper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.18;
+  background-image:
+    linear-gradient(rgba(142, 184, 226, 0.18) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(142, 184, 226, 0.18) 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+
+.topperly-os__screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.2;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.055) 0,
+    rgba(255, 255, 255, 0.055) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+.topperly-os__menubar {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 80;
+  display: flex;
+  height: 5.2%;
+  min-height: 28px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.25%;
+  border-bottom: 3px solid var(--os-shadow);
+  background: #111b2b;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.34);
+}
+
+.topperly-os__menubar-left,
+.topperly-os__menubar-right {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+}
+
+.topperly-os__menubar-left {
+  gap: 1.15cqw;
+}
+
+.topperly-os__menubar-right {
+  gap: 0.8cqw;
+}
+
+.topperly-os__menubar-left > strong {
+  max-width: 16cqw;
+  overflow: hidden;
+  font-size: 1.05em;
+  line-height: 1;
+  text-overflow: ellipsis;
+  text-shadow: 2px 2px 0 #000;
+  white-space: nowrap;
+  animation: topperly-title-swap 160ms steps(2, end);
+}
+
+.topperly-os__menu-logo {
+  width: 2.5cqw;
+  min-width: 22px;
+  max-width: 36px;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.topperly-os__back {
+  display: inline-flex;
+  min-height: 2.1cqw;
+  align-items: center;
+  gap: 0.35cqw;
+  padding: 0.2em 0.45em 0.2em 0.25em !important;
+  border: 2px solid #4f647a !important;
+  background: #18283b !important;
+  box-shadow: 2px 2px 0 #02050a;
+  color: var(--os-ink);
+  font-size: 0.75em !important;
+  font-weight: 900 !important;
+  line-height: 1;
+  animation: topperly-back-in 320ms steps(4, end) 900ms both;
+  transition:
+    background-color 100ms steps(2, end),
+    border-color 100ms steps(2, end),
+    transform 100ms steps(2, end);
+}
+
+.topperly-os__back img {
+  width: 1.25cqw;
+  min-width: 15px;
+  max-width: 20px;
+  aspect-ratio: 1;
+  object-fit: contain;
+  transition: transform 120ms steps(3, end);
+}
+
+.topperly-os__back:hover,
+.topperly-os__back:focus-visible {
+  border-color: var(--os-blue) !important;
+  background: #224a72 !important;
+  transform: translateX(-2px);
+}
+
+.topperly-os__back:hover img,
+.topperly-os__back:focus-visible img {
+  transform: translateX(-3px);
+}
+
+.topperly-os__back:active {
+  transform: translate(1px, 1px);
+}
+
+.topperly-os__menu-item {
+  position: relative;
+}
+
+.topperly-os__menu-item > button {
+  padding: 0.45em 0.25em;
+  color: var(--os-muted);
+  font-size: 0.92em;
+  font-weight: 900;
+  text-shadow: 1px 1px 0 #000;
+}
+
+.topperly-os__menu-item > button:hover,
+.topperly-os__menu-item > button.is-open {
+  color: var(--os-ink);
+  background: var(--os-blue);
+}
+
+.topperly-os__menu-dropdown {
+  position: absolute;
+  top: calc(100% + 0.45cqw);
+  left: -0.5cqw;
+  z-index: 95;
+  display: grid;
+  width: max-content;
+  min-width: 15cqw;
+  padding: 0.45cqw;
+  border: 3px solid var(--os-edge);
+  background: #101a29;
+  box-shadow: 0.55cqw 0.55cqw 0 rgba(0, 0, 0, 0.55);
+  animation: topperly-menu-in 120ms steps(2, end);
+}
+
+.topperly-os__menu-dropdown button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2em;
+  padding: 0.65em 0.75em;
+  color: var(--os-muted);
+  font-size: 0.8em;
+  font-weight: 900;
+  text-align: left;
+}
+
+.topperly-os__menu-dropdown button:hover,
+.topperly-os__menu-dropdown button:focus-visible {
+  color: white;
+  background: var(--os-blue);
+}
+
+.topperly-os__menu-dropdown button span {
+  color: var(--os-green);
+  font-size: 0.78em;
+}
+
+.topperly-os__menubar-right img,
+.topperly-os__menubar-right button {
+  width: 1.9cqw;
+  min-width: 18px;
+  max-width: 28px;
+  aspect-ratio: 1;
+}
+
+.topperly-os__menubar-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.topperly-os__menubar-right > span:last-child {
+  font-size: 0.82em;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.topperly-os__status-pixel {
+  width: 0.65cqw;
+  min-width: 7px;
+  aspect-ratio: 1;
+  border: 2px solid #07101d;
+  background: var(--os-green);
+  box-shadow: 2px 2px 0 #000;
+  animation: topperly-status-pulse 2.4s steps(2, end) infinite;
+}
+
+.topperly-os__sidebar {
+  position: absolute;
+  left: 1.1%;
+  top: 7.2%;
+  z-index: 2;
+  display: grid;
+  width: 6%;
+  gap: 0.6cqw;
+}
+
+.topperly-os__sidebar button {
+  display: grid;
+  min-height: 6.7cqw;
+  align-content: center;
+  justify-items: center;
+  gap: 0.15cqw;
+  color: var(--os-ink);
+  font-size: 0.58em;
+  font-weight: 900;
+  text-shadow: 2px 2px 0 #000;
+  animation: topperly-app-in 260ms steps(4, end) both;
+  animation-delay: calc(920ms + var(--item-index, 0) * 45ms);
+}
+
+.topperly-os__sidebar img {
+  width: 4.25cqw;
+  max-width: 62px;
+  aspect-ratio: 1;
+  object-fit: contain;
+  filter: drop-shadow(4px 5px 0 rgba(0, 0, 0, 0.46));
+  transition: transform 150ms steps(3, end);
+}
+
+.topperly-os__sidebar button:hover img,
+.topperly-os__sidebar button.is-active img {
+  transform: translateY(-0.4cqw) scale(1.06);
+}
+
+.topperly-os__sidebar button:active img {
+  transform: translate(2px, 2px) scale(0.96);
+}
+
+.topperly-os__sidebar span {
+  max-width: 7cqw;
+  overflow: hidden;
+  padding: 0.1em 0.35em;
+  background: rgba(3, 8, 16, 0.78);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topperly-os__founder-scene {
+  position: absolute;
+  left: 0.7%;
+  bottom: 10.7%;
+  z-index: 3;
+  width: 21.3%;
+  height: 28%;
+  pointer-events: none;
+}
+
+.topperly-os__scene-plant {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 27%;
+}
+
+.topperly-os__character {
+  position: absolute;
+  left: 28%;
+  bottom: 2%;
+  width: 40%;
+  max-height: 86%;
+  object-fit: contain;
+  image-rendering: pixelated;
+  filter: drop-shadow(5px 7px 0 rgba(0, 0, 0, 0.46));
+  animation: topperly-founder-idle 1.6s steps(2, end) infinite;
+}
+
+.topperly-os__mini-laptop {
+  position: absolute;
+  right: 1%;
+  bottom: 1%;
+  width: 25%;
+  animation: topperly-laptop-live 2.8s steps(3, end) infinite;
+}
+
+.topperly-os__founder-scene span {
+  position: absolute;
+  left: 30%;
+  bottom: -0.7cqw;
+  padding: 0.2em 0.45em;
+  border: 2px solid #0a111b;
+  background: var(--os-blue);
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.45);
+  color: white;
+  font-size: 0.62em;
+  font-weight: 900;
+}
+
+.topperly-os__window {
+  position: absolute;
+  left: var(--window-x);
+  top: var(--window-y);
+  width: var(--window-w);
+  height: var(--window-h);
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 3px solid var(--os-edge);
+  background-color: var(--os-panel);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 8px 8px;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.075),
+    0.62cqw 0.62cqw 0 rgba(0, 0, 0, 0.48);
+  color: var(--os-ink);
+  animation: topperly-window-in 170ms steps(3, end);
+  transition:
+    border-color 100ms linear,
+    box-shadow 100ms linear,
+    transform 120ms steps(3, end);
+}
+
+.topperly-os__window.is-active {
+  border-color: var(--os-edge-bright);
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.11),
+    0.72cqw 0.72cqw 0 rgba(0, 0, 0, 0.58);
+}
+
+.topperly-os__window.is-dragging {
+  transform: translate(-0.32cqw, -0.32cqw);
+  border-color: var(--os-blue);
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.13),
+    1cqw 1cqw 0 rgba(0, 0, 0, 0.62);
+  animation: none;
+}
+
+.topperly-os__window.is-dragging .topperly-os__titlebar {
+  cursor: var(--cursor-grabbing);
+}
+
+.topperly-os__window.is-maximized {
+  left: 0.8% !important;
+  top: 5.9% !important;
+  width: 98.4% !important;
+  height: 81.8% !important;
+  z-index: 70 !important;
+}
+
+.topperly-os__titlebar {
+  position: relative;
+  display: grid;
+  height: clamp(25px, 2.85cqw, 38px);
+  grid-template-columns: auto minmax(0, 1fr) 2.4cqw;
+  align-items: center;
+  gap: 0.35cqw;
+  padding: 0 0.65cqw;
+  border-bottom: 3px solid var(--os-shadow);
+  background: var(--os-titlebar);
+  cursor: var(--cursor-grab);
+  touch-action: none;
+}
+
+.topperly-os__window.is-active .topperly-os__titlebar::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: var(--os-blue);
+  transform-origin: left;
+  animation: topperly-focus-trace 220ms steps(4, end);
+  pointer-events: none;
+}
+
+.topperly-os__titlebar:active {
+  cursor: var(--cursor-grabbing);
+}
+
+.topperly-os__titlebar strong {
+  overflow: hidden;
+  font-size: 0.78em;
+  font-weight: 900;
+  text-overflow: ellipsis;
+  text-shadow: 1px 1px 0 #000;
+  white-space: nowrap;
+}
+
+.topperly-os__titlebar-grip {
+  width: 100%;
+  height: 0.45cqw;
+  border-top: 2px solid #405066;
+  border-bottom: 2px solid #405066;
+  opacity: 0.8;
+}
+
+.topperly-os__controls {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.topperly-os__control {
+  position: relative;
+  display: grid;
+  width: 22px;
+  height: 24px;
+  flex: 0 0 22px;
+  place-items: center;
+}
+
+.topperly-os__control > span {
+  position: relative;
+  display: grid;
+  width: 12px;
+  height: 12px;
+  place-items: center;
+  clip-path: polygon(25% 0, 75% 0, 100% 25%, 100% 75%, 75% 100%, 25% 100%, 0 75%, 0 25%);
+  box-shadow:
+    inset 0 -2px 0 rgba(0, 0, 0, 0.28),
+    2px 2px 0 #02050a;
+  transition: transform 100ms steps(2, end);
+}
+
+.topperly-os__control > span::after {
+  color: rgba(10, 15, 22, 0.82);
+  font-size: 8px;
+  font-weight: 900;
+  line-height: 1;
+  opacity: 0;
+}
+
+.topperly-os__control--close > span {
+  background: var(--os-red);
+}
+
+.topperly-os__control--close > span::after {
+  content: "x";
+}
+
+.topperly-os__control--minimize > span {
+  background: var(--os-gold);
+}
+
+.topperly-os__control--minimize > span::after {
+  content: "-";
+  transform: translateY(-1px);
+}
+
+.topperly-os__control--maximize > span {
+  background: var(--os-green);
+}
+
+.topperly-os__control--maximize > span::after {
+  content: "+";
+}
+
+.topperly-os__control:hover > span,
+.topperly-os__control:focus-visible > span {
+  transform: scale(1.18);
+}
+
+.topperly-os__control:hover > span::after,
+.topperly-os__control:focus-visible > span::after {
+  opacity: 1;
+}
+
+.topperly-os__control:active > span {
+  transform: translate(1px, 1px) scale(0.96);
+}
+
+.topperly-os__window-body {
+  height: calc(100% - clamp(25px, 2.85cqw, 38px));
+  min-height: 0;
+  overflow: hidden;
+}
+
+.topperly-os__main-window {
+  display: grid;
+  height: 100%;
+  grid-template-rows: 34% 66%;
+}
+
+.topperly-os__hero {
+  position: relative;
+  display: grid;
+  min-height: 0;
+  grid-template-columns: minmax(0, 1fr) 29%;
+  align-content: center;
+  gap: 0.9cqw;
+  padding: 1.2cqw 1.6cqw;
+  border-bottom: 3px solid #48596c;
+  background: #111d2f;
+}
+
+.topperly-os__hero-title {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.9cqw;
+}
+
+.topperly-os__hero-title > img {
+  width: 4.8cqw;
+  max-width: 76px;
+}
+
+.topperly-os__hero-title div {
+  min-width: 0;
+}
+
+.topperly-os__hero-title span {
+  color: var(--os-blue);
+  font-size: 0.58em;
+  font-weight: 900;
+}
+
+.topperly-os .topperly-os__hero h1 {
+  margin: 0.18em 0 0;
+  color: var(--os-ink);
+  font-size: clamp(24px, 3.4cqw, 52px);
+  line-height: 0.9;
+  letter-spacing: 0;
+  text-wrap: balance;
+  text-shadow:
+    3px 0 0 #000,
+    0 3px 0 #000,
+    3px 3px 0 #000;
+}
+
+.topperly-os__hero > p {
+  grid-column: 1;
+  max-width: 46ch;
+  margin: 0;
+  color: var(--os-muted);
+  font-size: 0.72em;
+  font-weight: 900;
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+
+.topperly-os__hero-machine {
+  position: absolute;
+  right: 1.2cqw;
+  bottom: 0.6cqw;
+  width: 13cqw;
+  max-width: 190px;
+  max-height: 90%;
+  object-fit: contain;
+  filter: drop-shadow(5px 6px 0 rgba(0, 0, 0, 0.42));
+  animation: topperly-machine-live 3.2s steps(3, end) infinite;
+}
+
+.topperly-os__story-browser {
+  display: grid;
+  min-height: 0;
+  grid-template-columns: 31% minmax(0, 1fr);
+}
+
+.topperly-os__story-nav {
+  display: grid;
+  min-height: 0;
+  grid-template-rows: repeat(5, minmax(0, 1fr));
+  border-right: 3px solid #48596c;
+  background: #0d1624;
+}
+
+.topperly-os__story-nav button {
+  --story-accent: var(--os-blue);
+  position: relative;
+  display: grid;
+  min-height: 0;
+  grid-template-columns: 2.2cqw minmax(0, 1fr) 0.55cqw;
+  align-items: center;
+  gap: 0.55cqw;
+  padding: 0.4cqw 0.65cqw;
+  border-bottom: 2px solid #344356;
+  color: var(--os-muted);
+  text-align: left;
+  animation: topperly-file-in 220ms steps(3, end) both;
+  animation-delay: calc(960ms + var(--item-index, 0) * 40ms);
+  transition:
+    background-color 100ms steps(2, end),
+    color 100ms steps(2, end),
+    transform 100ms steps(2, end);
+}
+
+.topperly-os__story-nav button:last-child {
+  border-bottom: 0;
+}
+
+.topperly-os__story-nav button:hover,
+.topperly-os__story-nav button.is-active {
+  color: white;
+  background: #1a2a3e;
+  transform: translateX(0.2cqw);
+}
+
+.topperly-os__story-nav button.is-green,
+.topperly-os__story-detail.is-green {
+  --story-accent: var(--os-green);
+}
+
+.topperly-os__story-nav button.is-blue,
+.topperly-os__story-detail.is-blue {
+  --story-accent: var(--os-blue);
+}
+
+.topperly-os__story-nav button.is-purple,
+.topperly-os__story-detail.is-purple {
+  --story-accent: var(--os-purple);
+}
+
+.topperly-os__story-nav button.is-gold,
+.topperly-os__story-detail.is-gold {
+  --story-accent: var(--os-gold);
+}
+
+.topperly-os__story-nav img {
+  width: 2.2cqw;
+  max-height: 2.2cqw;
+  object-fit: contain;
+}
+
+.topperly-os__story-nav span {
+  overflow: hidden;
+  font-size: 0.68em;
+  font-weight: 900;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topperly-os__story-label--short {
+  display: none;
+}
+
+.topperly-os__story-nav i {
+  width: 0.48cqw;
+  aspect-ratio: 1;
+  background: #3b4d62;
+}
+
+.topperly-os__story-nav button.is-visited i,
+.topperly-os__story-nav button.is-active i {
+  background: var(--story-accent);
+  box-shadow: 0 0 0 2px #0b1421;
+  animation: topperly-proof-pip 180ms steps(3, end);
+}
+
+.topperly-os__story-detail {
+  --story-accent: var(--os-blue);
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  padding: 0.9cqw 1.1cqw;
+  background: #131e2d;
+  animation: topperly-file-swap 240ms steps(4, end);
+}
+
+.topperly-os__story-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.8cqw;
+}
+
+.topperly-os__story-heading > div {
+  min-width: 0;
+}
+
+.topperly-os__story-heading span,
+.topperly-os__feature-content > div > span {
+  color: var(--story-accent);
+  font-size: 0.55em;
+  font-weight: 900;
+}
+
+.topperly-os__story-heading h2 {
+  margin: 0.3em 0 0;
+  color: var(--os-ink);
+  font-size: 1.25em;
+  line-height: 1;
+  text-wrap: balance;
+}
+
+.topperly-os__story-heading img {
+  width: 3.5cqw;
+  max-width: 58px;
+  max-height: 3.5cqw;
+  object-fit: contain;
+  animation: topperly-file-icon 260ms steps(4, end);
+}
+
+.topperly-os__story-detail > p {
+  max-width: 58ch;
+  margin: 0.65em 0;
+  color: var(--os-muted);
+  font-size: 0.72em;
+  font-weight: 900;
+  line-height: 1.35;
+}
+
+.topperly-os__story-detail ul,
+.topperly-os__feature-content ul {
+  display: grid;
+  gap: 0.42em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.topperly-os__story-detail li,
+.topperly-os__feature-content li {
+  position: relative;
+  padding-left: 1.2em;
+  color: var(--os-ink);
+  font-size: 0.65em;
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.topperly-os__story-detail li::before,
+.topperly-os__feature-content li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.38em;
+  width: 0.55em;
+  height: 0.55em;
+  background: var(--story-accent, var(--os-blue));
+  box-shadow: 1px 1px 0 #000;
+}
+
+.topperly-os__story-detail blockquote {
+  margin: 0.7em 0 0;
+  padding: 0.58em 0.72em;
+  border: 2px solid var(--story-accent);
+  background: #0d1623;
+  color: var(--os-muted);
+  font-size: 0.62em;
+  font-weight: 900;
+  line-height: 1.28;
+}
+
+.topperly-os__toppu-helper {
+  display: grid;
+  height: 100%;
+  min-height: 0;
+  grid-template-rows: minmax(56px, 32%) auto 1fr;
+  gap: 0.55cqw;
+  padding: 0.75cqw;
+  background: #111b2a;
+}
+
+.topperly-os__robot {
+  width: min(86%, 8.5cqw);
+  height: 100%;
+  margin: 0 auto;
+  object-fit: contain;
+  animation: topperly-robot-idle 1.2s steps(2, end) infinite;
+}
+
+.topperly-os__speech {
+  position: relative;
+  min-height: 0;
+  overflow: auto;
+  padding: 0.7em;
+  border: 3px solid #10151d;
+  background: #f5f7f7;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.45);
+  color: #101a29;
+  font-size: 0.68em;
+  font-weight: 900;
+  line-height: 1.3;
+  transform-origin: 18% 0;
+  animation: topperly-speech-reply 220ms steps(4, end);
+}
+
+.topperly-os__assistant-actions {
+  display: grid;
+  min-height: 0;
+  align-content: stretch;
+  gap: 0.38cqw;
+}
+
+.topperly-os__assistant-actions button {
+  display: grid;
+  min-height: 0;
+  grid-template-columns: 1.65cqw minmax(0, 1fr);
+  align-items: center;
+  gap: 0.45cqw;
+  padding: 0.35em 0.55em;
+  border: 2px solid #08101c;
+  background: #245f9f;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.42);
+  color: white;
+  font-size: 0.66em;
+  font-weight: 900;
+  text-align: left;
+}
+
+.topperly-os__assistant-actions button:first-child {
+  background: #7541af;
+}
+
+.topperly-os__assistant-actions button:last-child {
+  background: #367b4d;
+}
+
+.topperly-os__assistant-actions button:hover {
+  filter: brightness(1.18);
+  transform: translateY(-2px);
+}
+
+.topperly-os__assistant-actions button:hover img {
+  animation: topperly-command-icon 260ms steps(3, end);
+}
+
+.topperly-os__assistant-actions button:active {
+  transform: translate(2px, 2px);
+}
+
+.topperly-os__assistant-actions img {
+  width: 1.65cqw;
+  max-height: 1.65cqw;
+  object-fit: contain;
+}
+
+.topperly-os__loop-map {
+  display: grid;
+  height: 100%;
+  min-height: 0;
+  align-content: start;
+  gap: 0.45cqw;
+  padding: 0.75cqw;
+  overflow: auto;
+  background: #101a28;
+}
+
+.topperly-os__loop-map > p {
+  margin: 0 0 0.2em;
+  color: var(--os-muted);
+  font-size: 0.68em;
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.topperly-os__loop-map > button {
+  display: grid;
+  grid-template-columns: 3.1cqw minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.55cqw;
+  min-height: 4.2cqw;
+  padding: 0.4cqw;
+  border: 2px solid #52667a;
+  background: #172537;
+  text-align: left;
+  animation: topperly-route-in 260ms steps(4, end) both;
+  animation-delay: calc(980ms + var(--item-index, 0) * 55ms);
+}
+
+.topperly-os__loop-map > button:hover {
+  border-color: var(--os-blue);
+  background: #1d3048;
+  transform: translateX(-0.25cqw);
+}
+
+.topperly-os__loop-map > button img {
+  width: 3.1cqw;
+  max-height: 3.1cqw;
+  object-fit: contain;
+}
+
+.topperly-os__loop-map > button span {
+  display: grid;
+  min-width: 0;
+  gap: 0.1em;
+}
+
+.topperly-os__loop-map > button strong {
+  overflow: hidden;
+  font-size: 0.75em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topperly-os__loop-map > button small {
+  color: var(--os-muted);
+  font-size: 0.58em;
+  font-weight: 900;
+}
+
+.topperly-os__loop-map > button i {
+  color: var(--os-gold);
+  font-size: 1.4em;
+  font-style: normal;
+  transition: transform 120ms steps(3, end);
+}
+
+.topperly-os__loop-map > button:hover i,
+.topperly-os__loop-map > button:focus-visible i {
+  transform: translateX(0.3cqw);
+}
+
+.topperly-os__loop-result {
+  display: flex;
+  align-items: center;
+  gap: 0.6cqw;
+  padding: 0.5cqw;
+  border: 2px solid var(--os-gold);
+  background: #171c25;
+}
+
+.topperly-os__loop-result img {
+  width: 2.5cqw;
+  max-height: 2.5cqw;
+  object-fit: contain;
+}
+
+.topperly-os__loop-result span {
+  display: grid;
+  gap: 0.18em;
+  min-width: 0;
+}
+
+.topperly-os__loop-result strong {
+  color: var(--os-ink);
+  font-size: 0.62em;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.topperly-os__loop-result small {
+  color: var(--os-muted);
+  font-size: 0.5em;
+  font-weight: 900;
+  line-height: 1.22;
+}
+
+.topperly-os__dashboard-grid {
+  display: grid;
+  height: 100%;
+  min-height: 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.55cqw;
+  padding: 0.6cqw;
+  background: #0e1725;
+}
+
+.topperly-os__dashboard-grid article {
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+  grid-template-columns: 2.7cqw minmax(0, 1fr);
+  grid-template-rows: 1fr;
+  align-items: center;
+  gap: 0 0.4cqw;
+  padding: 0.4cqw;
+  border: 2px solid #485a6d;
+  background: #152132;
+  overflow: hidden;
+  animation: topperly-console-in 260ms steps(4, end) both;
+  animation-delay: calc(960ms + var(--item-index, 0) * 55ms);
+  transition:
+    border-color 120ms steps(2, end),
+    background-color 120ms steps(2, end),
+    transform 120ms steps(2, end);
+}
+
+.topperly-os__dashboard-grid article:hover {
+  border-color: var(--os-blue);
+  background: #1b2a3e;
+  transform: translateY(-2px);
+}
+
+.topperly-os__dashboard-grid article:hover > img {
+  animation: topperly-console-icon 280ms steps(4, end);
+}
+
+.topperly-os__dashboard-grid article > img {
+  width: 2.7cqw;
+  max-height: 2.7cqw;
+  object-fit: contain;
+}
+
+.topperly-os__dashboard-grid article > div {
+  display: grid;
+  min-width: 0;
+  align-content: center;
+  gap: 0.12em;
+}
+
+.topperly-os__dashboard-grid article > div > span {
+  overflow: hidden;
+  color: var(--os-muted);
+  font-size: 0.52em;
+  font-weight: 900;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topperly-os__dashboard-grid article > div > strong {
+  overflow: hidden;
+  font-size: 0.82em;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topperly-os__dashboard-grid article > div > em {
+  overflow: hidden;
+  color: var(--os-muted);
+  font-size: 0.46em;
+  font-style: normal;
+  font-weight: 900;
+  text-overflow: ellipsis;
+  white-space: normal;
+}
+
+.topperly-os__actions {
+  display: grid;
+  height: 100%;
+  min-height: 0;
+  align-content: center;
+  gap: 0.55cqw;
+  padding: 0.75cqw;
+  overflow: auto;
+  background: #101927;
+}
+
+.topperly-os__proof-status {
+  display: grid;
+  grid-template-columns: 3.1cqw minmax(0, 1fr);
+  align-items: center;
+  gap: 0.55cqw;
+  min-width: 0;
+}
+
+.topperly-os__proof-status img {
+  width: 3.1cqw;
+  max-height: 3.1cqw;
+  object-fit: contain;
+}
+
+.topperly-os__proof-status.is-complete {
+  animation: topperly-proof-complete 420ms steps(5, end);
+}
+
+.topperly-os__proof-status.is-complete img {
+  animation: topperly-trophy-reveal 520ms steps(6, end);
+}
+
+.topperly-os__proof-status div {
+  display: grid;
+  min-width: 0;
+  gap: 0.2em;
+}
+
+.topperly-os__proof-status strong {
+  color: var(--os-gold);
+  font-size: 0.7em;
+}
+
+.topperly-os__proof-status span {
+  color: var(--os-muted);
+  font-size: 0.56em;
+  line-height: 1.25;
+}
+
+.topperly-os__actions > button,
+.topperly-os__feature-content > button {
+  display: flex;
+  min-height: 3.1cqw;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65cqw;
+  padding: 0.45em 0.7em;
+  border: 2px solid #06101d;
+  background: #147ce0;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.08),
+    4px 4px 0 rgba(0, 0, 0, 0.42);
+  color: white;
+  font-size: 0.68em;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.topperly-os__actions > button:hover,
+.topperly-os__feature-content > button:hover {
+  filter: brightness(1.18);
+  transform: translateY(-2px);
+}
+
+.topperly-os__actions > button:hover img,
+.topperly-os__feature-content > button:hover img {
+  transform: translateX(0.25cqw);
+}
+
+.topperly-os__actions > button:active,
+.topperly-os__feature-content > button:active {
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.42);
+  transform: translate(2px, 2px);
+}
+
+.topperly-os__actions > button img {
+  width: 1.65cqw;
+  max-height: 1.65cqw;
+  object-fit: contain;
+}
+
+.topperly-os__actions .topperly-os__exit-site {
+  background: #263448;
+}
+
+.topperly-os__feature-window {
+  --story-accent: var(--os-blue);
+}
+
+.topperly-os__feature-window.is-green {
+  --story-accent: var(--os-green);
+}
+
+.topperly-os__feature-window.is-blue {
+  --story-accent: var(--os-blue);
+}
+
+.topperly-os__feature-window.is-gold {
+  --story-accent: var(--os-gold);
+}
+
+.topperly-os__feature-window.is-purple {
+  --story-accent: var(--os-purple);
+}
+
+.topperly-os__feature-content {
+  display: grid;
+  height: 100%;
+  min-height: 0;
+  grid-template-columns: 28% minmax(0, 1fr);
+  align-content: center;
+  gap: 1.2cqw;
+  padding: 2cqw;
+  overflow: auto;
+  background: #111c2c;
+}
+
+.topperly-os__feature-content > img {
+  width: 100%;
+  max-height: 15cqw;
+  grid-row: 1 / 3;
+  object-fit: contain;
+  filter: drop-shadow(6px 7px 0 rgba(0, 0, 0, 0.42));
+}
+
+.topperly-os__feature-content h2 {
+  margin: 0.25em 0 0.45em;
+  color: var(--os-ink);
+  font-size: 1.8em;
+  line-height: 1;
+}
+
+.topperly-os__feature-content p {
+  max-width: 52ch;
+  margin: 0;
+  color: var(--os-muted);
+  font-size: 0.86em;
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+.topperly-os__feature-content ul {
+  grid-column: 2;
+}
+
+.topperly-os__feature-content li {
+  font-size: 0.78em;
+}
+
+.topperly-os__feature-content > button {
+  min-height: 3.3cqw;
+  grid-column: 2;
+  justify-self: start;
+  margin-top: 0.4cqw;
+}
+
+.topperly-os__dock {
+  position: absolute;
+  left: 22.5%;
+  bottom: 1%;
+  z-index: 76;
+  display: grid;
+  width: 55%;
+  height: 9.1%;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  align-items: center;
+  gap: 0.35cqw;
+  padding: 0.45cqw 0.8cqw;
+  border: 3px solid var(--os-edge);
+  background: #111a29;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.08),
+    0.55cqw 0.55cqw 0 rgba(0, 0, 0, 0.52);
+}
+
+.topperly-os__dock button {
+  position: relative;
+  display: grid;
+  height: 100%;
+  place-items: center;
+  padding-bottom: 0.8cqw;
+  animation: topperly-dock-in 260ms steps(4, end) both;
+  animation-delay: calc(940ms + var(--item-index, 0) * 35ms);
+}
+
+.topperly-os__dock button > img {
+  width: min(4.2cqw, 78%);
+  max-height: 4.2cqw;
+  object-fit: contain;
+  filter: drop-shadow(4px 5px 0 rgba(0, 0, 0, 0.45));
+  transition: transform 150ms steps(3, end);
+}
+
+.topperly-os__dock button:hover > img,
+.topperly-os__dock button.is-active > img {
+  transform: translateY(-0.6cqw) scale(1.08);
+}
+
+.topperly-os__dock button.is-bouncing > img {
+  animation: topperly-dock-bounce 400ms steps(4, end);
+}
+
+.topperly-os__dock button > i {
+  position: absolute;
+  bottom: 0.25cqw;
+  width: 0.55cqw;
+  min-width: 6px;
+  aspect-ratio: 1;
+  border: 2px solid #07101d;
+  background: transparent;
+}
+
+.topperly-os__dock button.is-open > i {
+  background: var(--os-gold);
+}
+
+.topperly-os__dock button.is-active > i {
+  background: var(--os-blue);
+  animation: topperly-dock-indicator 1.6s steps(2, end) infinite;
+}
+
+.topperly-os__dock button.is-minimized > i {
+  border-color: var(--os-gold);
+  background: transparent;
+}
+
+.topperly-os__dock-tooltip {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.55cqw);
+  z-index: 99;
+  width: max-content;
+  max-width: 12cqw;
+  padding: 0.45em 0.6em;
+  border: 2px solid var(--os-edge-bright);
+  background: #101a28;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.46);
+  color: var(--os-ink);
+  font-size: 0.64em;
+  font-weight: 900;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 0.4cqw);
+  transition:
+    opacity 100ms linear,
+    transform 100ms linear;
+}
+
+.topperly-os__dock button:hover .topperly-os__dock-tooltip,
+.topperly-os__dock button:focus-visible .topperly-os__dock-tooltip {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.topperly-os__burst {
+  position: absolute;
+  z-index: 100;
+  width: 3.6cqw;
+  max-width: 58px;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  animation: topperly-burst 440ms steps(5, end) forwards;
+  pointer-events: none;
+}
+
+.topperly-os__toast {
+  position: absolute;
+  right: 1.2%;
+  top: 6.6%;
+  z-index: 96;
+  display: flex;
+  max-width: 29cqw;
+  align-items: center;
+  gap: 0.65cqw;
+  padding: 0.65cqw 0.8cqw;
+  border: 3px solid var(--os-edge-bright);
+  background: #132136;
+  box-shadow: 0.45cqw 0.45cqw 0 rgba(0, 0, 0, 0.5);
+  animation: topperly-toast-in 180ms steps(3, end);
+}
+
+.topperly-os__toast img {
+  width: 2.5cqw;
+  max-width: 38px;
+}
+
+.topperly-os__toast span {
+  color: var(--os-ink);
+  font-size: 0.7em;
+  font-weight: 900;
+}
+
+.topperly-os__boot {
+  position: absolute;
+  inset: 0;
+  z-index: 110;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 1cqw;
+  background: #030813;
+  cursor: var(--cursor-loading);
+  animation: topperly-boot-out 220ms steps(3, end) 850ms both;
+}
+
+.topperly-os__boot > img {
+  width: 6.4cqw;
+  min-width: 64px;
+  max-width: 98px;
+  animation: topperly-boot-pop 400ms steps(4, end);
+}
+
+.topperly-os__boot strong {
+  font-size: 1.7em;
+  text-shadow: 3px 3px 0 #000;
+}
+
+.topperly-os__boot span {
+  color: var(--os-blue);
+  font-size: 0.72em;
+  font-weight: 900;
+}
+
+.topperly-os__boot > i {
+  width: 15cqw;
+  height: 0.8cqw;
+  min-height: 8px;
+  border: 2px solid var(--os-edge);
+  background: #0b1421;
+  overflow: hidden;
+}
+
+.topperly-os__boot > i b {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--os-blue);
+  transform-origin: left;
+  animation: topperly-boot-progress 800ms steps(8, end);
+}
+
+.topperly-os.is-exiting .topperly-os__screen {
+  animation: topperly-exit 220ms steps(4, end) forwards;
+}
+
+.topperly-os.is-motion-off *,
+.topperly-os.is-motion-off *::before,
+.topperly-os.is-motion-off *::after {
+  animation-duration: 1ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 1ms !important;
+}
+
+@keyframes topperly-window-in {
+  from {
+    opacity: 0;
+    transform: translate(0.7cqw, 0.7cqw) scale(0.985);
+  }
+}
+
+@keyframes topperly-back-in {
+  from {
+    opacity: 0;
+    transform: translateX(0.7cqw);
+  }
+}
+
+@keyframes topperly-title-swap {
+  from {
+    opacity: 0.35;
+    transform: translateY(0.25cqw);
+  }
+}
+
+@keyframes topperly-status-pulse {
+  50% {
+    filter: brightness(1.45);
+    transform: scale(1.18);
+  }
+}
+
+@keyframes topperly-app-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.8cqw);
+  }
+}
+
+@keyframes topperly-focus-trace {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+}
+
+@keyframes topperly-file-in {
+  from {
+    opacity: 0;
+    transform: translateX(-0.6cqw);
+  }
+}
+
+@keyframes topperly-file-swap {
+  from {
+    opacity: 0.35;
+    transform: translateX(0.55cqw);
+  }
+}
+
+@keyframes topperly-file-icon {
+  40% {
+    transform: translateY(-0.35cqw) rotate(-3deg);
+  }
+}
+
+@keyframes topperly-proof-pip {
+  45% {
+    transform: scale(1.55);
+  }
+}
+
+@keyframes topperly-speech-reply {
+  from {
+    opacity: 0.35;
+    transform: scale(0.97) translateY(0.3cqw);
+  }
+}
+
+@keyframes topperly-command-icon {
+  45% {
+    transform: translateX(0.28cqw) rotate(4deg);
+  }
+}
+
+@keyframes topperly-route-in {
+  from {
+    opacity: 0;
+    transform: translateX(0.8cqw);
+  }
+}
+
+@keyframes topperly-console-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.55cqw);
+  }
+}
+
+@keyframes topperly-console-icon {
+  45% {
+    transform: translateY(-0.25cqw) scale(1.08);
+  }
+}
+
+@keyframes topperly-proof-complete {
+  45% {
+    filter: brightness(1.28);
+    transform: translateY(-0.25cqw);
+  }
+}
+
+@keyframes topperly-trophy-reveal {
+  35% {
+    transform: translateY(-0.5cqw) scale(1.16);
+  }
+  70% {
+    transform: translateY(0) scale(0.96);
+  }
+}
+
+@keyframes topperly-dock-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.7cqw);
+  }
+}
+
+@keyframes topperly-dock-indicator {
+  50% {
+    filter: brightness(1.55);
+    transform: scale(1.2);
+  }
+}
+
+@keyframes topperly-laptop-live {
+  50% {
+    filter: brightness(1.22) drop-shadow(0 0 0.25cqw rgba(43, 141, 241, 0.65));
+  }
+}
+
+@keyframes topperly-machine-live {
+  50% {
+    filter:
+      brightness(1.08)
+      drop-shadow(5px 6px 0 rgba(0, 0, 0, 0.42));
+  }
+}
+
+@keyframes topperly-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.4cqw);
+  }
+}
+
+@keyframes topperly-founder-idle {
+  50% {
+    transform: translateY(-0.18cqw);
+  }
+}
+
+@keyframes topperly-robot-idle {
+  50% {
+    transform: translateY(-0.2cqw);
+  }
+}
+
+@keyframes topperly-dock-bounce {
+  25% {
+    transform: translateY(-0.75cqw);
+  }
+  50% {
+    transform: translateY(-0.2cqw);
+  }
+  75% {
+    transform: translateY(-0.48cqw);
+  }
+}
+
+@keyframes topperly-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(1.2cqw);
+  }
+}
+
+@keyframes topperly-boot-pop {
+  from {
+    transform: scale(0.2);
+  }
+}
+
+@keyframes topperly-boot-progress {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes topperly-boot-out {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+@keyframes topperly-burst {
+  to {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.8);
+  }
+}
+
+@keyframes topperly-exit {
+  to {
+    opacity: 0;
+    transform: scale(0.965);
+    filter: brightness(0.18);
+  }
+}
+
+@media (max-width: 760px), (max-aspect-ratio: 4 / 5) {
+  .topperly-os {
+    padding: 4px;
+  }
+
+  .topperly-os__screen {
+    width: calc(100vw - 8px);
+    height: calc(100dvh - 8px);
+    font-size: 13px;
+  }
+
+  .topperly-os__menubar {
+    height: 44px;
+    padding: 0 10px;
+  }
+
+  .topperly-os__menu-item,
+  .topperly-os__sidebar,
+  .topperly-os__founder-scene,
+  .topperly-os__status-pixel,
+  .topperly-os__menubar-right > img {
+    display: none;
+  }
+
+  .topperly-os__menubar-left {
+    gap: 8px;
+  }
+
+  .topperly-os__menu-logo {
+    width: 28px;
+  }
+
+  .topperly-os__back {
+    width: auto;
+    min-width: 58px;
+    min-height: 32px;
+    justify-content: center;
+    gap: 4px;
+    padding: 2px 6px 2px 3px !important;
+    font-size: 10px !important;
+  }
+
+  .topperly-os__back img {
+    width: 19px;
+    min-width: 19px;
+  }
+
+  .topperly-os__back span {
+    display: inline;
+  }
+
+  .topperly-os__menubar-left > strong {
+    max-width: 27vw;
+    font-size: 14px;
+  }
+
+  .topperly-os__menubar-right {
+    gap: 9px;
+  }
+
+  .topperly-os__menubar-right button {
+    width: 26px;
+  }
+
+  .topperly-os__menubar-right > span:last-child {
+    font-size: 11px;
+  }
+
+  .topperly-os__window,
+  .topperly-os__window.is-maximized {
+    display: none;
+    left: 6px !important;
+    top: 50px !important;
+    width: calc(100% - 12px) !important;
+    height: calc(100% - 126px) !important;
+    box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.55);
+  }
+
+  .topperly-os__window.is-active {
+    display: block;
+    z-index: 70 !important;
+  }
+
+  .topperly-os__titlebar {
+    height: 40px;
+    grid-template-columns: auto minmax(0, 1fr) 30px;
+    gap: 8px;
+    padding: 0 8px;
+  }
+
+  .topperly-os__titlebar strong {
+    font-size: 11px;
+  }
+
+  .topperly-os__titlebar-grip {
+    height: 7px;
+  }
+
+  .topperly-os__controls {
+    gap: 2px;
+  }
+
+  .topperly-os__control {
+    width: 30px;
+    height: 34px;
+    flex-basis: 30px;
+  }
+
+  .topperly-os__control > span {
+    width: 14px;
+    height: 14px;
+  }
+
+  .topperly-os__window-body {
+    height: calc(100% - 40px);
+    overflow: auto;
+  }
+
+  .topperly-os__main-window {
+    grid-template-rows: minmax(122px, 26%) 1fr;
+  }
+
+  .topperly-os__hero {
+    grid-template-columns: 1fr 92px;
+    gap: 8px;
+    padding: 14px;
+  }
+
+  .topperly-os__hero-title {
+    gap: 9px;
+  }
+
+  .topperly-os__hero-title > img {
+    width: 45px;
+  }
+
+  .topperly-os .topperly-os__hero h1 {
+    font-size: 30px;
+  }
+
+  .topperly-os__hero > p {
+    font-size: 10px;
+  }
+
+  .topperly-os__hero-machine {
+    right: 8px;
+    bottom: 8px;
+    width: 95px;
+  }
+
+  .topperly-os__story-browser {
+    grid-template-columns: 1fr;
+    grid-template-rows: 72px minmax(0, 1fr);
+  }
+
+  .topperly-os__story-nav {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-rows: 1fr;
+    border-right: 0;
+    border-bottom: 3px solid #48596c;
+  }
+
+  .topperly-os__story-nav button {
+    grid-template-columns: 1fr;
+    grid-template-rows: 32px 12px;
+    justify-items: center;
+    gap: 1px;
+    padding: 4px 2px;
+    border-right: 2px solid #344356;
+    border-bottom: 0;
+  }
+
+  .topperly-os__story-nav img {
+    width: 28px;
+    max-height: 28px;
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .topperly-os__story-nav span {
+    font-size: 7px;
+    line-height: 1.08;
+    white-space: normal;
+  }
+
+  .topperly-os__story-label--full {
+    display: none;
+  }
+
+  .topperly-os__story-label--short {
+    display: block;
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 9px !important;
+    white-space: nowrap !important;
+  }
+
+  .topperly-os__story-nav i {
+    position: absolute;
+    right: 4px;
+    bottom: 4px;
+    width: 7px;
+    height: 7px;
+  }
+
+  .topperly-os__story-detail {
+    padding: 14px;
+  }
+
+  .topperly-os__story-heading img {
+    width: 52px;
+    max-height: 52px;
+  }
+
+  .topperly-os__story-heading h2 {
+    font-size: 18px;
+  }
+
+  .topperly-os__story-detail > p,
+  .topperly-os__story-detail li,
+  .topperly-os__story-detail blockquote {
+    font-size: 11px;
+  }
+
+  .topperly-os__toppu-helper {
+    grid-template-rows: 170px auto 1fr;
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .topperly-os__robot {
+    width: 160px;
+  }
+
+  .topperly-os__speech {
+    padding: 12px;
+    font-size: 12px;
+  }
+
+  .topperly-os__assistant-actions {
+    grid-template-rows: repeat(3, 48px);
+    align-content: start;
+    gap: 8px;
+  }
+
+  .topperly-os__assistant-actions button {
+    grid-template-columns: 34px 1fr;
+    min-height: 48px;
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  .topperly-os__assistant-actions img {
+    width: 30px;
+    max-height: 30px;
+  }
+
+  .topperly-os__loop-map {
+    gap: 8px;
+    padding: 14px;
+  }
+
+  .topperly-os__loop-map > p,
+  .topperly-os__loop-result strong {
+    font-size: 11px;
+  }
+
+  .topperly-os__loop-result small {
+    font-size: 9px;
+  }
+
+  .topperly-os__loop-map > button {
+    grid-template-columns: 52px 1fr auto;
+    min-height: 70px;
+    gap: 10px;
+    padding: 8px;
+  }
+
+  .topperly-os__loop-map > button img {
+    width: 52px;
+    max-height: 52px;
+  }
+
+  .topperly-os__loop-map > button strong {
+    font-size: 12px;
+  }
+
+  .topperly-os__loop-map > button small {
+    font-size: 10px;
+  }
+
+  .topperly-os__loop-result {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .topperly-os__loop-result img {
+    width: 42px;
+    max-height: 42px;
+  }
+
+  .topperly-os__dashboard-grid {
+    height: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .topperly-os__dashboard-grid article {
+    min-height: 100px;
+    grid-template-columns: 42px 1fr;
+    padding: 9px;
+  }
+
+  .topperly-os__dashboard-grid article > img {
+    width: 42px;
+    max-height: 42px;
+  }
+
+  .topperly-os__dashboard-grid article > div > span {
+    font-size: 10px;
+  }
+
+  .topperly-os__dashboard-grid article > div > strong {
+    font-size: 16px;
+  }
+
+  .topperly-os__dashboard-grid article > div > em {
+    font-size: 9px;
+  }
+
+  .topperly-os__actions {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .topperly-os__proof-status {
+    grid-template-columns: 54px 1fr;
+    gap: 10px;
+  }
+
+  .topperly-os__proof-status img {
+    width: 54px;
+    max-height: 54px;
+  }
+
+  .topperly-os__proof-status strong {
+    font-size: 13px;
+  }
+
+  .topperly-os__proof-status span {
+    font-size: 10px;
+  }
+
+  .topperly-os__actions > button,
+  .topperly-os__feature-content > button {
+    min-height: 48px;
+    font-size: 12px;
+  }
+
+  .topperly-os__actions > button img {
+    width: 28px;
+    max-height: 28px;
+  }
+
+  .topperly-os__feature-content {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 18px;
+  }
+
+  .topperly-os__feature-content > img {
+    width: 150px;
+    max-height: 150px;
+    grid-row: auto;
+    justify-self: center;
+  }
+
+  .topperly-os__feature-content h2 {
+    font-size: 24px;
+  }
+
+  .topperly-os__feature-content p,
+  .topperly-os__feature-content li {
+    font-size: 12px;
+  }
+
+  .topperly-os__feature-content ul,
+  .topperly-os__feature-content > button {
+    grid-column: 1;
+  }
+
+  .topperly-os__dock {
+    left: 5px;
+    bottom: 5px;
+    width: calc(100% - 10px);
+    height: 64px;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 54px;
+    gap: 4px;
+    padding: 5px 8px;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .topperly-os__dock button {
+    padding-bottom: 10px;
+  }
+
+  .topperly-os__dock button > img {
+    width: 42px;
+    max-height: 42px;
+  }
+
+  .topperly-os__dock button > i {
+    bottom: 1px;
+    width: 7px;
+  }
+
+  .topperly-os__dock-tooltip {
+    display: none;
+  }
+
+  .topperly-os__toast {
+    right: 9px;
+    top: 51px;
+    max-width: calc(100% - 18px);
+    gap: 8px;
+    padding: 9px 11px;
+  }
+
+  .topperly-os__toast img {
+    width: 32px;
+  }
+
+  .topperly-os__toast span {
+    font-size: 11px;
+  }
+}
+
+@media (pointer: coarse) {
+  .topperly-os,
+  .topperly-os *,
+  .topperly-os *::before,
+  .topperly-os *::after {
+    cursor: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topperly-os *,
+  .topperly-os *::before,
+  .topperly-os *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 1ms !important;
+  }
+
+  .topperly-os__boot {
+    display: none;
+  }
+}

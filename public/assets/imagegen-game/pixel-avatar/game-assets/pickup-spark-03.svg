@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" shape-rendering="crispEdges" aria-label="Pickup spark 03">
+  <title>Pickup spark 03</title>
+  
+    <rect x="30" y="30" width="5" height="5" fill="#ffd45a"/>
+    <rect x="30" y="17" width="4" height="8" fill="#ffd45a"/>
+    <rect x="30" y="48" width="4" height="8" fill="#ffd45a"/>
+    <rect x="17" y="31" width="8" height="4" fill="#ffd45a"/>
+    <rect x="48" y="31" width="8" height="4" fill="#ffd45a"/>
+    <rect x="17" y="16" width="4" height="4" fill="#63b7ff"/>
+    <rect x="45" y="15" width="4" height="4" fill="#82d68f"/>
+    <rect x="16" y="46" width="4" height="4" fill="#ff8a4a"/>
+    <rect x="46" y="46" width="4" height="4" fill="#ef5d54"/>
+  
+</svg>

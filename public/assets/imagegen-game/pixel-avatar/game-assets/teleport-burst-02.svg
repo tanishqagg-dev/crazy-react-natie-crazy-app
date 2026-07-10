@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" shape-rendering="crispEdges" aria-label="Teleport burst 02">
+  <title>Teleport burst 02</title>
+  
+    <rect x="22" y="27" width="20" height="4" fill="#63b7ff"/>
+    <rect x="22" y="33" width="20" height="4" fill="#63b7ff"/>
+    <rect x="27" y="22" width="4" height="20" fill="#63b7ff"/>
+    <rect x="33" y="22" width="4" height="20" fill="#63b7ff"/>
+    <rect x="30" y="30" width="5" height="5" fill="#ffffff"/>
+    <rect x="15" y="17" width="4" height="4" fill="#ffd45a"/>
+    <rect x="46" y="18" width="4" height="4" fill="#ffd45a"/>
+    <rect x="16" y="43" width="4" height="4" fill="#63b7ff"/>
+    <rect x="47" y="42" width="4" height="4" fill="#63b7ff"/>
+  
+</svg>

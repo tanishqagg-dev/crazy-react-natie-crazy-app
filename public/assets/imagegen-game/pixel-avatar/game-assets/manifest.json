@@ -1,0 +1,987 @@
+{
+  "count": 71,
+  "generatedAt": "2026-07-05T11:48:22.722Z",
+  "root": "/assets/imagegen-game/pixel-avatar/game-assets",
+  "groups": {
+    "animated-coins": 8,
+    "animated-portals": 8,
+    "animated-props": 12,
+    "effects": 18,
+    "collectibles": 4,
+    "food": 2,
+    "props": 8,
+    "proof": 3,
+    "rooms": 3,
+    "ui": 5
+  },
+  "animations": {
+    "coin-spin": [
+      "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-01.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-02.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-03.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-04.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-05.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-06.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-07.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-08.svg"
+    ],
+    "portal-idle": [
+      "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-01.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-02.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-03.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-04.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-05.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-06.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-07.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-08.svg"
+    ],
+    "laptop-open": [
+      "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-01.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-02.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-03.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-04.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-05.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-06.svg"
+    ],
+    "pizza-eat": [
+      "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-01.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-02.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-03.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-04.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-05.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-06.svg"
+    ],
+    "pickup-spark": [
+      "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-01.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-02.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-03.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-04.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-05.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-06.svg"
+    ],
+    "jump-dust": [
+      "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-01.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-02.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-03.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-04.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-05.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-06.svg"
+    ],
+    "teleport-burst": [
+      "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-01.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-02.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-03.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-04.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-05.svg",
+      "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-06.svg"
+    ]
+  },
+  "assets": [
+    {
+      "slug": "coin-spin-01",
+      "group": "animated-coins",
+      "title": "Coin spin 01",
+      "file": "coin-spin-01.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-01.svg",
+      "tags": [
+        "collectible",
+        "coin"
+      ],
+      "animation": "coin-spin",
+      "frame": 1
+    },
+    {
+      "slug": "portal-idle-01",
+      "group": "animated-portals",
+      "title": "Portal idle 01",
+      "file": "portal-idle-01.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-01.svg",
+      "tags": [
+        "portal",
+        "teleporter"
+      ],
+      "animation": "portal-idle",
+      "frame": 1
+    },
+    {
+      "slug": "coin-spin-02",
+      "group": "animated-coins",
+      "title": "Coin spin 02",
+      "file": "coin-spin-02.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-02.svg",
+      "tags": [
+        "collectible",
+        "coin"
+      ],
+      "animation": "coin-spin",
+      "frame": 2
+    },
+    {
+      "slug": "portal-idle-02",
+      "group": "animated-portals",
+      "title": "Portal idle 02",
+      "file": "portal-idle-02.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-02.svg",
+      "tags": [
+        "portal",
+        "teleporter"
+      ],
+      "animation": "portal-idle",
+      "frame": 2
+    },
+    {
+      "slug": "coin-spin-03",
+      "group": "animated-coins",
+      "title": "Coin spin 03",
+      "file": "coin-spin-03.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-03.svg",
+      "tags": [
+        "collectible",
+        "coin"
+      ],
+      "animation": "coin-spin",
+      "frame": 3
+    },
+    {
+      "slug": "portal-idle-03",
+      "group": "animated-portals",
+      "title": "Portal idle 03",
+      "file": "portal-idle-03.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-03.svg",
+      "tags": [
+        "portal",
+        "teleporter"
+      ],
+      "animation": "portal-idle",
+      "frame": 3
+    },
+    {
+      "slug": "coin-spin-04",
+      "group": "animated-coins",
+      "title": "Coin spin 04",
+      "file": "coin-spin-04.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-04.svg",
+      "tags": [
+        "collectible",
+        "coin"
+      ],
+      "animation": "coin-spin",
+      "frame": 4
+    },
+    {
+      "slug": "portal-idle-04",
+      "group": "animated-portals",
+      "title": "Portal idle 04",
+      "file": "portal-idle-04.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-04.svg",
+      "tags": [
+        "portal",
+        "teleporter"
+      ],
+      "animation": "portal-idle",
+      "frame": 4
+    },
+    {
+      "slug": "coin-spin-05",
+      "group": "animated-coins",
+      "title": "Coin spin 05",
+      "file": "coin-spin-05.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-05.svg",
+      "tags": [
+        "collectible",
+        "coin"
+      ],
+      "animation": "coin-spin",
+      "frame": 5
+    },
+    {
+      "slug": "portal-idle-05",
+      "group": "animated-portals",
+      "title": "Portal idle 05",
+      "file": "portal-idle-05.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-05.svg",
+      "tags": [
+        "portal",
+        "teleporter"
+      ],
+      "animation": "portal-idle",
+      "frame": 5
+    },
+    {
+      "slug": "coin-spin-06",
+      "group": "animated-coins",
+      "title": "Coin spin 06",
+      "file": "coin-spin-06.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-06.svg",
+      "tags": [
+        "collectible",
+        "coin"
+      ],
+      "animation": "coin-spin",
+      "frame": 6
+    },
+    {
+      "slug": "portal-idle-06",
+      "group": "animated-portals",
+      "title": "Portal idle 06",
+      "file": "portal-idle-06.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-06.svg",
+      "tags": [
+        "portal",
+        "teleporter"
+      ],
+      "animation": "portal-idle",
+      "frame": 6
+    },
+    {
+      "slug": "coin-spin-07",
+      "group": "animated-coins",
+      "title": "Coin spin 07",
+      "file": "coin-spin-07.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-07.svg",
+      "tags": [
+        "collectible",
+        "coin"
+      ],
+      "animation": "coin-spin",
+      "frame": 7
+    },
+    {
+      "slug": "portal-idle-07",
+      "group": "animated-portals",
+      "title": "Portal idle 07",
+      "file": "portal-idle-07.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-07.svg",
+      "tags": [
+        "portal",
+        "teleporter"
+      ],
+      "animation": "portal-idle",
+      "frame": 7
+    },
+    {
+      "slug": "coin-spin-08",
+      "group": "animated-coins",
+      "title": "Coin spin 08",
+      "file": "coin-spin-08.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/coin-spin-08.svg",
+      "tags": [
+        "collectible",
+        "coin"
+      ],
+      "animation": "coin-spin",
+      "frame": 8
+    },
+    {
+      "slug": "portal-idle-08",
+      "group": "animated-portals",
+      "title": "Portal idle 08",
+      "file": "portal-idle-08.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/portal-idle-08.svg",
+      "tags": [
+        "portal",
+        "teleporter"
+      ],
+      "animation": "portal-idle",
+      "frame": 8
+    },
+    {
+      "slug": "laptop-open-01",
+      "group": "animated-props",
+      "title": "Laptop open 01",
+      "file": "laptop-open-01.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-01.svg",
+      "tags": [
+        "laptop",
+        "interaction"
+      ],
+      "animation": "laptop-open",
+      "frame": 1
+    },
+    {
+      "slug": "pizza-eat-01",
+      "group": "animated-props",
+      "title": "Pizza eat 01",
+      "file": "pizza-eat-01.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-01.svg",
+      "tags": [
+        "pizza",
+        "interaction"
+      ],
+      "animation": "pizza-eat",
+      "frame": 1
+    },
+    {
+      "slug": "pickup-spark-01",
+      "group": "effects",
+      "title": "Pickup spark 01",
+      "file": "pickup-spark-01.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-01.svg",
+      "tags": [
+        "effect",
+        "collectible"
+      ],
+      "animation": "pickup-spark",
+      "frame": 1
+    },
+    {
+      "slug": "jump-dust-01",
+      "group": "effects",
+      "title": "Jump dust 01",
+      "file": "jump-dust-01.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-01.svg",
+      "tags": [
+        "effect",
+        "jump"
+      ],
+      "animation": "jump-dust",
+      "frame": 1
+    },
+    {
+      "slug": "teleport-burst-01",
+      "group": "effects",
+      "title": "Teleport burst 01",
+      "file": "teleport-burst-01.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-01.svg",
+      "tags": [
+        "effect",
+        "portal"
+      ],
+      "animation": "teleport-burst",
+      "frame": 1
+    },
+    {
+      "slug": "laptop-open-02",
+      "group": "animated-props",
+      "title": "Laptop open 02",
+      "file": "laptop-open-02.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-02.svg",
+      "tags": [
+        "laptop",
+        "interaction"
+      ],
+      "animation": "laptop-open",
+      "frame": 2
+    },
+    {
+      "slug": "pizza-eat-02",
+      "group": "animated-props",
+      "title": "Pizza eat 02",
+      "file": "pizza-eat-02.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-02.svg",
+      "tags": [
+        "pizza",
+        "interaction"
+      ],
+      "animation": "pizza-eat",
+      "frame": 2
+    },
+    {
+      "slug": "pickup-spark-02",
+      "group": "effects",
+      "title": "Pickup spark 02",
+      "file": "pickup-spark-02.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-02.svg",
+      "tags": [
+        "effect",
+        "collectible"
+      ],
+      "animation": "pickup-spark",
+      "frame": 2
+    },
+    {
+      "slug": "jump-dust-02",
+      "group": "effects",
+      "title": "Jump dust 02",
+      "file": "jump-dust-02.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-02.svg",
+      "tags": [
+        "effect",
+        "jump"
+      ],
+      "animation": "jump-dust",
+      "frame": 2
+    },
+    {
+      "slug": "teleport-burst-02",
+      "group": "effects",
+      "title": "Teleport burst 02",
+      "file": "teleport-burst-02.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-02.svg",
+      "tags": [
+        "effect",
+        "portal"
+      ],
+      "animation": "teleport-burst",
+      "frame": 2
+    },
+    {
+      "slug": "laptop-open-03",
+      "group": "animated-props",
+      "title": "Laptop open 03",
+      "file": "laptop-open-03.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-03.svg",
+      "tags": [
+        "laptop",
+        "interaction"
+      ],
+      "animation": "laptop-open",
+      "frame": 3
+    },
+    {
+      "slug": "pizza-eat-03",
+      "group": "animated-props",
+      "title": "Pizza eat 03",
+      "file": "pizza-eat-03.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-03.svg",
+      "tags": [
+        "pizza",
+        "interaction"
+      ],
+      "animation": "pizza-eat",
+      "frame": 3
+    },
+    {
+      "slug": "pickup-spark-03",
+      "group": "effects",
+      "title": "Pickup spark 03",
+      "file": "pickup-spark-03.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-03.svg",
+      "tags": [
+        "effect",
+        "collectible"
+      ],
+      "animation": "pickup-spark",
+      "frame": 3
+    },
+    {
+      "slug": "jump-dust-03",
+      "group": "effects",
+      "title": "Jump dust 03",
+      "file": "jump-dust-03.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-03.svg",
+      "tags": [
+        "effect",
+        "jump"
+      ],
+      "animation": "jump-dust",
+      "frame": 3
+    },
+    {
+      "slug": "teleport-burst-03",
+      "group": "effects",
+      "title": "Teleport burst 03",
+      "file": "teleport-burst-03.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-03.svg",
+      "tags": [
+        "effect",
+        "portal"
+      ],
+      "animation": "teleport-burst",
+      "frame": 3
+    },
+    {
+      "slug": "laptop-open-04",
+      "group": "animated-props",
+      "title": "Laptop open 04",
+      "file": "laptop-open-04.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-04.svg",
+      "tags": [
+        "laptop",
+        "interaction"
+      ],
+      "animation": "laptop-open",
+      "frame": 4
+    },
+    {
+      "slug": "pizza-eat-04",
+      "group": "animated-props",
+      "title": "Pizza eat 04",
+      "file": "pizza-eat-04.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-04.svg",
+      "tags": [
+        "pizza",
+        "interaction"
+      ],
+      "animation": "pizza-eat",
+      "frame": 4
+    },
+    {
+      "slug": "pickup-spark-04",
+      "group": "effects",
+      "title": "Pickup spark 04",
+      "file": "pickup-spark-04.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-04.svg",
+      "tags": [
+        "effect",
+        "collectible"
+      ],
+      "animation": "pickup-spark",
+      "frame": 4
+    },
+    {
+      "slug": "jump-dust-04",
+      "group": "effects",
+      "title": "Jump dust 04",
+      "file": "jump-dust-04.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-04.svg",
+      "tags": [
+        "effect",
+        "jump"
+      ],
+      "animation": "jump-dust",
+      "frame": 4
+    },
+    {
+      "slug": "teleport-burst-04",
+      "group": "effects",
+      "title": "Teleport burst 04",
+      "file": "teleport-burst-04.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-04.svg",
+      "tags": [
+        "effect",
+        "portal"
+      ],
+      "animation": "teleport-burst",
+      "frame": 4
+    },
+    {
+      "slug": "laptop-open-05",
+      "group": "animated-props",
+      "title": "Laptop open 05",
+      "file": "laptop-open-05.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-05.svg",
+      "tags": [
+        "laptop",
+        "interaction"
+      ],
+      "animation": "laptop-open",
+      "frame": 5
+    },
+    {
+      "slug": "pizza-eat-05",
+      "group": "animated-props",
+      "title": "Pizza eat 05",
+      "file": "pizza-eat-05.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-05.svg",
+      "tags": [
+        "pizza",
+        "interaction"
+      ],
+      "animation": "pizza-eat",
+      "frame": 5
+    },
+    {
+      "slug": "pickup-spark-05",
+      "group": "effects",
+      "title": "Pickup spark 05",
+      "file": "pickup-spark-05.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-05.svg",
+      "tags": [
+        "effect",
+        "collectible"
+      ],
+      "animation": "pickup-spark",
+      "frame": 5
+    },
+    {
+      "slug": "jump-dust-05",
+      "group": "effects",
+      "title": "Jump dust 05",
+      "file": "jump-dust-05.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-05.svg",
+      "tags": [
+        "effect",
+        "jump"
+      ],
+      "animation": "jump-dust",
+      "frame": 5
+    },
+    {
+      "slug": "teleport-burst-05",
+      "group": "effects",
+      "title": "Teleport burst 05",
+      "file": "teleport-burst-05.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-05.svg",
+      "tags": [
+        "effect",
+        "portal"
+      ],
+      "animation": "teleport-burst",
+      "frame": 5
+    },
+    {
+      "slug": "laptop-open-06",
+      "group": "animated-props",
+      "title": "Laptop open 06",
+      "file": "laptop-open-06.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/laptop-open-06.svg",
+      "tags": [
+        "laptop",
+        "interaction"
+      ],
+      "animation": "laptop-open",
+      "frame": 6
+    },
+    {
+      "slug": "pizza-eat-06",
+      "group": "animated-props",
+      "title": "Pizza eat 06",
+      "file": "pizza-eat-06.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pizza-eat-06.svg",
+      "tags": [
+        "pizza",
+        "interaction"
+      ],
+      "animation": "pizza-eat",
+      "frame": 6
+    },
+    {
+      "slug": "pickup-spark-06",
+      "group": "effects",
+      "title": "Pickup spark 06",
+      "file": "pickup-spark-06.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pickup-spark-06.svg",
+      "tags": [
+        "effect",
+        "collectible"
+      ],
+      "animation": "pickup-spark",
+      "frame": 6
+    },
+    {
+      "slug": "jump-dust-06",
+      "group": "effects",
+      "title": "Jump dust 06",
+      "file": "jump-dust-06.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/jump-dust-06.svg",
+      "tags": [
+        "effect",
+        "jump"
+      ],
+      "animation": "jump-dust",
+      "frame": 6
+    },
+    {
+      "slug": "teleport-burst-06",
+      "group": "effects",
+      "title": "Teleport burst 06",
+      "file": "teleport-burst-06.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/teleport-burst-06.svg",
+      "tags": [
+        "effect",
+        "portal"
+      ],
+      "animation": "teleport-burst",
+      "frame": 6
+    },
+    {
+      "slug": "coin-gold",
+      "group": "collectibles",
+      "title": "Gold coin",
+      "file": "coin-gold.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/coin-gold.svg",
+      "tags": [
+        "collectible",
+        "coin"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "coin-blue",
+      "group": "collectibles",
+      "title": "Blue coin",
+      "file": "coin-blue.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/coin-blue.svg",
+      "tags": [
+        "collectible",
+        "coin"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "gem-green",
+      "group": "collectibles",
+      "title": "Green gem",
+      "file": "gem-green.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/gem-green.svg",
+      "tags": [
+        "collectible"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "gold-key",
+      "group": "collectibles",
+      "title": "Gold key",
+      "file": "gold-key.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/gold-key.svg",
+      "tags": [
+        "key"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "pizza-slice",
+      "group": "food",
+      "title": "Pizza slice",
+      "file": "pizza-slice.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pizza-slice.svg",
+      "tags": [
+        "pizza",
+        "food"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "pizza-box",
+      "group": "food",
+      "title": "Pizza box",
+      "file": "pizza-box.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/pizza-box.svg",
+      "tags": [
+        "pizza"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "laptop-closed",
+      "group": "props",
+      "title": "Closed laptop",
+      "file": "laptop-closed.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/laptop-closed.svg",
+      "tags": [
+        "laptop"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "notebook-open",
+      "group": "props",
+      "title": "Open notebook",
+      "file": "notebook-open.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/notebook-open.svg",
+      "tags": [
+        "notebook"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "book-stack",
+      "group": "props",
+      "title": "Book stack",
+      "file": "book-stack.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/book-stack.svg",
+      "tags": [
+        "book"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "desk-laptop",
+      "group": "props",
+      "title": "Desk laptop",
+      "file": "desk-laptop.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/desk-laptop.svg",
+      "tags": [
+        "desk",
+        "laptop"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "plant-small",
+      "group": "props",
+      "title": "Small plant",
+      "file": "plant-small.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/plant-small.svg",
+      "tags": [
+        "plant"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "whiteboard-map",
+      "group": "props",
+      "title": "Whiteboard map",
+      "file": "whiteboard-map.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/whiteboard-map.svg",
+      "tags": [
+        "board"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "health-scanner",
+      "group": "props",
+      "title": "Health scanner",
+      "file": "health-scanner.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/health-scanner.svg",
+      "tags": [
+        "scanner",
+        "health"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "microscope",
+      "group": "props",
+      "title": "Microscope",
+      "file": "microscope.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/microscope.svg",
+      "tags": [
+        "lab"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "trophy-gold",
+      "group": "proof",
+      "title": "Gold trophy",
+      "file": "trophy-gold.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/trophy-gold.svg",
+      "tags": [
+        "trophy"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "star-badge",
+      "group": "proof",
+      "title": "Star badge",
+      "file": "star-badge.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/star-badge.svg",
+      "tags": [
+        "badge"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "proof-certificate",
+      "group": "proof",
+      "title": "Certificate",
+      "file": "proof-certificate.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/proof-certificate.svg",
+      "tags": [
+        "certificate"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "stage-banner",
+      "group": "rooms",
+      "title": "Stage banner",
+      "file": "stage-banner.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/stage-banner.svg",
+      "tags": [
+        "stage"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "wood-door",
+      "group": "rooms",
+      "title": "Wood door",
+      "file": "wood-door.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/wood-door.svg",
+      "tags": [
+        "door"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "ladder",
+      "group": "rooms",
+      "title": "Ladder",
+      "file": "ladder.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/ladder.svg",
+      "tags": [
+        "ladder"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "map-scroll",
+      "group": "ui",
+      "title": "Map scroll",
+      "file": "map-scroll.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/map-scroll.svg",
+      "tags": [
+        "map"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "speech-bubble",
+      "group": "ui",
+      "title": "Speech bubble",
+      "file": "speech-bubble.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/speech-bubble.svg",
+      "tags": [
+        "ui"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "action-key-e",
+      "group": "ui",
+      "title": "Action key E",
+      "file": "action-key-e.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/action-key-e.svg",
+      "tags": [
+        "ui",
+        "key"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "jump-key-space",
+      "group": "ui",
+      "title": "Jump key space",
+      "file": "jump-key-space.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/jump-key-space.svg",
+      "tags": [
+        "ui",
+        "key"
+      ],
+      "animation": null,
+      "frame": null
+    },
+    {
+      "slug": "inventory-bag",
+      "group": "ui",
+      "title": "Inventory bag",
+      "file": "inventory-bag.svg",
+      "path": "/assets/imagegen-game/pixel-avatar/game-assets/inventory-bag.svg",
+      "tags": [
+        "inventory"
+      ],
+      "animation": null,
+      "frame": null
+    }
+  ],
+  "atlas": "/assets/imagegen-game/pixel-avatar/game-assets/pixel-interaction-asset-atlas.svg"
+}

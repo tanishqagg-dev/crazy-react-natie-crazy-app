@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Strict Generated Asset Grid</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #fff7e8;
+        color: #1e1b16;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      main { width: min(1180px, calc(100vw - 28px)); margin: 24px auto 48px; }
+      h1 { margin: 0 0 10px; font-size: 24px; letter-spacing: 0; }
+      p { margin: 0 0 18px; max-width: 820px; line-height: 1.55; }
+      .panel { border: 3px solid #1e1b16; background: #fffaf0; padding: 14px; margin-top: 18px; }
+      .panel strong { display: block; margin-bottom: 10px; font-size: 15px; }
+      img { display: block; max-width: 100%; height: auto; image-rendering: pixelated; }
+      .meta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 10px; font-size: 13px; }
+      .meta span { border: 2px solid #1e1b16; padding: 6px 8px; background: #f6ead4; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Strict generated asset grid</h1>
+      <p>The original generated sheet was irregular. This version is programmatically cut, keyed, centered, and packed into identical 192x192 cells.</p>
+      <div class="meta">
+        <span>68 assets</span>
+        <span>8 columns</span>
+        <span>9 rows</span>
+        <span>192px cells</span>
+      </div>
+      <section class="panel">
+        <strong>Verified grid sheet</strong>
+        <img src="./item-atlas-debug-grid.png" alt="Strict generated asset grid with visible cell guides" />
+      </section>
+      <section class="panel">
+        <strong>Clean transparent atlas</strong>
+        <img src="./item-atlas-clean.png" alt="Strict generated asset atlas without visible grid" />
+      </section>
+    </main>
+  </body>
+</html>

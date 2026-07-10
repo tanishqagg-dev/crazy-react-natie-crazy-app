@@ -1,0 +1,1910 @@
+{
+  "generatedAt": "2026-07-06T06:20:41.536Z",
+  "frameCount": 10,
+  "actions": {
+    "walk": {
+      "label": "Walk",
+      "source": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/source/walk.png",
+      "compiledSheet": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/compiled/walk.png",
+      "fps": 10,
+      "frameWidth": 256,
+      "frameHeight": 347,
+      "groupsDetected": 10,
+      "usedFallback": false,
+      "frames": [
+        {
+          "name": "walk-01",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/walk/walk-01.png",
+          "sourceSlot": {
+            "x1": 33,
+            "x2": 246,
+            "center": 139,
+            "usedFallback": false,
+            "width": 213,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 41,
+            "minY": 222,
+            "maxX": 167,
+            "maxY": 496,
+            "width": 127,
+            "height": 275
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 347,
+            "baseline": 311,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "walk-02",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/walk/walk-02.png",
+          "sourceSlot": {
+            "x1": 245,
+            "x2": 459,
+            "center": 351.5,
+            "usedFallback": false,
+            "width": 214,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 44,
+            "minY": 222,
+            "maxX": 169,
+            "maxY": 496,
+            "width": 126,
+            "height": 275
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 347,
+            "baseline": 311,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "walk-03",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/walk/walk-03.png",
+          "sourceSlot": {
+            "x1": 458,
+            "x2": 673,
+            "center": 565,
+            "usedFallback": false,
+            "width": 215,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 46,
+            "minY": 222,
+            "maxX": 172,
+            "maxY": 496,
+            "width": 127,
+            "height": 275
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 347,
+            "baseline": 311,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "walk-04",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/walk/walk-04.png",
+          "sourceSlot": {
+            "x1": 672,
+            "x2": 888,
+            "center": 779.5,
+            "usedFallback": false,
+            "width": 216,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 39,
+            "minY": 222,
+            "maxX": 175,
+            "maxY": 496,
+            "width": 137,
+            "height": 275
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 347,
+            "baseline": 311,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "walk-05",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/walk/walk-05.png",
+          "sourceSlot": {
+            "x1": 887,
+            "x2": 1109,
+            "center": 996,
+            "usedFallback": false,
+            "width": 222,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 45,
+            "minY": 222,
+            "maxX": 173,
+            "maxY": 496,
+            "width": 129,
+            "height": 275
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 347,
+            "baseline": 311,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "walk-06",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/walk/walk-06.png",
+          "sourceSlot": {
+            "x1": 1108,
+            "x2": 1325,
+            "center": 1220.5,
+            "usedFallback": false,
+            "width": 217,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 47,
+            "minY": 222,
+            "maxX": 179,
+            "maxY": 496,
+            "width": 133,
+            "height": 275
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 347,
+            "baseline": 311,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "walk-07",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/walk/walk-07.png",
+          "sourceSlot": {
+            "x1": 1324,
+            "x2": 1530,
+            "center": 1428.5,
+            "usedFallback": false,
+            "width": 206,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 43,
+            "minY": 225,
+            "maxX": 164,
+            "maxY": 496,
+            "width": 122,
+            "height": 272
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 347,
+            "baseline": 311,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "walk-08",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/walk/walk-08.png",
+          "sourceSlot": {
+            "x1": 1529,
+            "x2": 1734,
+            "center": 1630,
+            "usedFallback": false,
+            "width": 205,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 37,
+            "minY": 222,
+            "maxX": 166,
+            "maxY": 496,
+            "width": 130,
+            "height": 275
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 347,
+            "baseline": 311,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "walk-09",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/walk/walk-09.png",
+          "sourceSlot": {
+            "x1": 1734,
+            "x2": 1937,
+            "center": 1838,
+            "usedFallback": false,
+            "width": 203,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 41,
+            "minY": 225,
+            "maxX": 173,
+            "maxY": 496,
+            "width": 133,
+            "height": 272
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 347,
+            "baseline": 311,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "walk-10",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/walk/walk-10.png",
+          "sourceSlot": {
+            "x1": 1936,
+            "x2": 2141,
+            "center": 2035.5,
+            "usedFallback": false,
+            "width": 205,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 36,
+            "minY": 222,
+            "maxX": 163,
+            "maxY": 496,
+            "width": 128,
+            "height": 275
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 347,
+            "baseline": 311,
+            "preserveVerticalMotion": false
+          }
+        }
+      ]
+    },
+    "jump": {
+      "label": "Jump",
+      "source": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/source/jump.png",
+      "compiledSheet": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/compiled/jump.png",
+      "fps": 9,
+      "frameWidth": 263,
+      "frameHeight": 538,
+      "groupsDetected": 10,
+      "usedFallback": false,
+      "frames": [
+        {
+          "name": "jump-01",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/jump/jump-01.png",
+          "sourceSlot": {
+            "x1": 29,
+            "x2": 253,
+            "center": 136,
+            "usedFallback": false,
+            "width": 224,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 20,
+            "minY": 415,
+            "maxX": 195,
+            "maxY": 621,
+            "width": 176,
+            "height": 207
+          },
+          "normalizedCell": {
+            "width": 263,
+            "height": 538,
+            "baseline": 502,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "jump-02",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/jump/jump-02.png",
+          "sourceSlot": {
+            "x1": 252,
+            "x2": 484,
+            "center": 369,
+            "usedFallback": false,
+            "width": 232,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 21,
+            "minY": 350,
+            "maxX": 219,
+            "maxY": 603,
+            "width": 199,
+            "height": 254
+          },
+          "normalizedCell": {
+            "width": 263,
+            "height": 538,
+            "baseline": 502,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "jump-03",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/jump/jump-03.png",
+          "sourceSlot": {
+            "x1": 483,
+            "x2": 706,
+            "center": 598,
+            "usedFallback": false,
+            "width": 223,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 36,
+            "minY": 273,
+            "maxX": 199,
+            "maxY": 551,
+            "width": 164,
+            "height": 279
+          },
+          "normalizedCell": {
+            "width": 263,
+            "height": 538,
+            "baseline": 502,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "jump-04",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/jump/jump-04.png",
+          "sourceSlot": {
+            "x1": 706,
+            "x2": 925,
+            "center": 814,
+            "usedFallback": false,
+            "width": 219,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 35,
+            "minY": 207,
+            "maxX": 182,
+            "maxY": 483,
+            "width": 148,
+            "height": 277
+          },
+          "normalizedCell": {
+            "width": 263,
+            "height": 538,
+            "baseline": 502,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "jump-05",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/jump/jump-05.png",
+          "sourceSlot": {
+            "x1": 924,
+            "x2": 1145,
+            "center": 1034.5,
+            "usedFallback": false,
+            "width": 221,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 32,
+            "minY": 156,
+            "maxX": 190,
+            "maxY": 407,
+            "width": 159,
+            "height": 252
+          },
+          "normalizedCell": {
+            "width": 263,
+            "height": 538,
+            "baseline": 502,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "jump-06",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/jump/jump-06.png",
+          "sourceSlot": {
+            "x1": 1144,
+            "x2": 1363,
+            "center": 1255,
+            "usedFallback": false,
+            "width": 219,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 29,
+            "minY": 226,
+            "maxX": 193,
+            "maxY": 488,
+            "width": 165,
+            "height": 263
+          },
+          "normalizedCell": {
+            "width": 263,
+            "height": 538,
+            "baseline": 502,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "jump-07",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/jump/jump-07.png",
+          "sourceSlot": {
+            "x1": 1362,
+            "x2": 1566,
+            "center": 1470,
+            "usedFallback": false,
+            "width": 204,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 29,
+            "minY": 301,
+            "maxX": 187,
+            "maxY": 564,
+            "width": 159,
+            "height": 264
+          },
+          "normalizedCell": {
+            "width": 263,
+            "height": 538,
+            "baseline": 502,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "jump-08",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/jump/jump-08.png",
+          "sourceSlot": {
+            "x1": 1565,
+            "x2": 1762,
+            "center": 1660.5,
+            "usedFallback": false,
+            "width": 197,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 26,
+            "minY": 436,
+            "maxX": 170,
+            "maxY": 621,
+            "width": 145,
+            "height": 186
+          },
+          "normalizedCell": {
+            "width": 263,
+            "height": 538,
+            "baseline": 502,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "jump-09",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/jump/jump-09.png",
+          "sourceSlot": {
+            "x1": 1761,
+            "x2": 1963,
+            "center": 1862.5,
+            "usedFallback": false,
+            "width": 202,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 27,
+            "minY": 339,
+            "maxX": 176,
+            "maxY": 621,
+            "width": 150,
+            "height": 283
+          },
+          "normalizedCell": {
+            "width": 263,
+            "height": 538,
+            "baseline": 502,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "jump-10",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/jump/jump-10.png",
+          "sourceSlot": {
+            "x1": 1962,
+            "x2": 2169,
+            "center": 2062,
+            "usedFallback": false,
+            "width": 207,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 38,
+            "minY": 346,
+            "maxX": 164,
+            "maxY": 621,
+            "width": 127,
+            "height": 276
+          },
+          "normalizedCell": {
+            "width": 263,
+            "height": 538,
+            "baseline": 502,
+            "preserveVerticalMotion": true
+          }
+        }
+      ]
+    },
+    "run": {
+      "label": "Run",
+      "source": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/source/run.png",
+      "compiledSheet": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/compiled/run.png",
+      "fps": 13,
+      "frameWidth": 256,
+      "frameHeight": 308,
+      "groupsDetected": 10,
+      "usedFallback": false,
+      "frames": [
+        {
+          "name": "run-01",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/run/run-01.png",
+          "sourceSlot": {
+            "x1": 30,
+            "x2": 242,
+            "center": 135,
+            "usedFallback": false,
+            "width": 212,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 23,
+            "minY": 237,
+            "maxX": 191,
+            "maxY": 469,
+            "width": 169,
+            "height": 233
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 308,
+            "baseline": 272,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "run-02",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/run/run-02.png",
+          "sourceSlot": {
+            "x1": 241,
+            "x2": 458,
+            "center": 347.5,
+            "usedFallback": false,
+            "width": 217,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 18,
+            "minY": 237,
+            "maxX": 199,
+            "maxY": 455,
+            "width": 182,
+            "height": 219
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 308,
+            "baseline": 272,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "run-03",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/run/run-03.png",
+          "sourceSlot": {
+            "x1": 458,
+            "x2": 676,
+            "center": 568.5,
+            "usedFallback": false,
+            "width": 218,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 30,
+            "minY": 237,
+            "maxX": 194,
+            "maxY": 469,
+            "width": 165,
+            "height": 233
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 308,
+            "baseline": 272,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "run-04",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/run/run-04.png",
+          "sourceSlot": {
+            "x1": 675,
+            "x2": 888,
+            "center": 782.5,
+            "usedFallback": false,
+            "width": 213,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 24,
+            "minY": 237,
+            "maxX": 193,
+            "maxY": 451,
+            "width": 170,
+            "height": 215
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 308,
+            "baseline": 272,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "run-05",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/run/run-05.png",
+          "sourceSlot": {
+            "x1": 887,
+            "x2": 1097,
+            "center": 992,
+            "usedFallback": false,
+            "width": 210,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 19,
+            "minY": 237,
+            "maxX": 196,
+            "maxY": 461,
+            "width": 178,
+            "height": 225
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 308,
+            "baseline": 272,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "run-06",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/run/run-06.png",
+          "sourceSlot": {
+            "x1": 1096,
+            "x2": 1305,
+            "center": 1201.5,
+            "usedFallback": false,
+            "width": 209,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 27,
+            "minY": 237,
+            "maxX": 190,
+            "maxY": 469,
+            "width": 164,
+            "height": 233
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 308,
+            "baseline": 272,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "run-07",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/run/run-07.png",
+          "sourceSlot": {
+            "x1": 1304,
+            "x2": 1508,
+            "center": 1407,
+            "usedFallback": false,
+            "width": 204,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 20,
+            "minY": 237,
+            "maxX": 188,
+            "maxY": 462,
+            "width": 169,
+            "height": 226
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 308,
+            "baseline": 272,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "run-08",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/run/run-08.png",
+          "sourceSlot": {
+            "x1": 1507,
+            "x2": 1717,
+            "center": 1607.5,
+            "usedFallback": false,
+            "width": 210,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 21,
+            "minY": 244,
+            "maxX": 186,
+            "maxY": 471,
+            "width": 166,
+            "height": 228
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 308,
+            "baseline": 272,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "run-09",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/run/run-09.png",
+          "sourceSlot": {
+            "x1": 1716,
+            "x2": 1925,
+            "center": 1825,
+            "usedFallback": false,
+            "width": 209,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 33,
+            "minY": 240,
+            "maxX": 188,
+            "maxY": 475,
+            "width": 156,
+            "height": 236
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 308,
+            "baseline": 272,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "run-10",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/run/run-10.png",
+          "sourceSlot": {
+            "x1": 1924,
+            "x2": 2130,
+            "center": 2024.5,
+            "usedFallback": false,
+            "width": 206,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 18,
+            "minY": 243,
+            "maxX": 187,
+            "maxY": 461,
+            "width": 170,
+            "height": 219
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 308,
+            "baseline": 272,
+            "preserveVerticalMotion": false
+          }
+        }
+      ]
+    },
+    "idle-click": {
+      "label": "Idle + click reaction",
+      "source": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/source/idle-click.png",
+      "compiledSheet": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/compiled/idle-click.png",
+      "fps": 7,
+      "frameWidth": 256,
+      "frameHeight": 360,
+      "groupsDetected": 10,
+      "usedFallback": false,
+      "frames": [
+        {
+          "name": "idle-click-01",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/idle-click/idle-click-01.png",
+          "sourceSlot": {
+            "x1": 12,
+            "x2": 227,
+            "center": 119,
+            "usedFallback": false,
+            "width": 215,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 46,
+            "minY": 232,
+            "maxX": 169,
+            "maxY": 495,
+            "width": 124,
+            "height": 264
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 360,
+            "baseline": 324,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "idle-click-02",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/idle-click/idle-click-02.png",
+          "sourceSlot": {
+            "x1": 227,
+            "x2": 446,
+            "center": 335,
+            "usedFallback": false,
+            "width": 219,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 47,
+            "minY": 230,
+            "maxX": 186,
+            "maxY": 495,
+            "width": 140,
+            "height": 266
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 360,
+            "baseline": 324,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "idle-click-03",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/idle-click/idle-click-03.png",
+          "sourceSlot": {
+            "x1": 446,
+            "x2": 665,
+            "center": 557,
+            "usedFallback": false,
+            "width": 219,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 48,
+            "minY": 230,
+            "maxX": 184,
+            "maxY": 495,
+            "width": 137,
+            "height": 266
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 360,
+            "baseline": 324,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "idle-click-04",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/idle-click/idle-click-04.png",
+          "sourceSlot": {
+            "x1": 664,
+            "x2": 885,
+            "center": 771.5,
+            "usedFallback": false,
+            "width": 221,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 46,
+            "minY": 219,
+            "maxX": 185,
+            "maxY": 495,
+            "width": 140,
+            "height": 277
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 360,
+            "baseline": 324,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "idle-click-05",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/idle-click/idle-click-05.png",
+          "sourceSlot": {
+            "x1": 884,
+            "x2": 1106,
+            "center": 998,
+            "usedFallback": false,
+            "width": 222,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 54,
+            "minY": 238,
+            "maxX": 206,
+            "maxY": 495,
+            "width": 153,
+            "height": 258
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 360,
+            "baseline": 324,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "idle-click-06",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/idle-click/idle-click-06.png",
+          "sourceSlot": {
+            "x1": 1105,
+            "x2": 1319,
+            "center": 1212.5,
+            "usedFallback": false,
+            "width": 214,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 40,
+            "minY": 223,
+            "maxX": 185,
+            "maxY": 495,
+            "width": 146,
+            "height": 273
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 360,
+            "baseline": 324,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "idle-click-07",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/idle-click/idle-click-07.png",
+          "sourceSlot": {
+            "x1": 1318,
+            "x2": 1531,
+            "center": 1424,
+            "usedFallback": false,
+            "width": 213,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 45,
+            "minY": 232,
+            "maxX": 183,
+            "maxY": 495,
+            "width": 139,
+            "height": 264
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 360,
+            "baseline": 324,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "idle-click-08",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/idle-click/idle-click-08.png",
+          "sourceSlot": {
+            "x1": 1531,
+            "x2": 1739,
+            "center": 1638,
+            "usedFallback": false,
+            "width": 208,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 27,
+            "minY": 239,
+            "maxX": 202,
+            "maxY": 495,
+            "width": 176,
+            "height": 257
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 360,
+            "baseline": 324,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "idle-click-09",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/idle-click/idle-click-09.png",
+          "sourceSlot": {
+            "x1": 1739,
+            "x2": 1937,
+            "center": 1840,
+            "usedFallback": false,
+            "width": 198,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 21,
+            "minY": 208,
+            "maxX": 195,
+            "maxY": 495,
+            "width": 175,
+            "height": 288
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 360,
+            "baseline": 324,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "idle-click-10",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/idle-click/idle-click-10.png",
+          "sourceSlot": {
+            "x1": 1936,
+            "x2": 2139,
+            "center": 2032.5,
+            "usedFallback": false,
+            "width": 203,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 36,
+            "minY": 231,
+            "maxX": 159,
+            "maxY": 495,
+            "width": 124,
+            "height": 265
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 360,
+            "baseline": 324,
+            "preserveVerticalMotion": false
+          }
+        }
+      ]
+    },
+    "sitting-secret": {
+      "label": "Sitting secret",
+      "source": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/source/sitting-secret.png",
+      "compiledSheet": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/compiled/sitting-secret.png",
+      "fps": 6,
+      "frameWidth": 256,
+      "frameHeight": 335,
+      "groupsDetected": 10,
+      "usedFallback": false,
+      "frames": [
+        {
+          "name": "sitting-secret-01",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/sitting-secret/sitting-secret-01.png",
+          "sourceSlot": {
+            "x1": 9,
+            "x2": 230,
+            "center": 117.5,
+            "usedFallback": false,
+            "width": 221,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 20,
+            "minY": 245,
+            "maxX": 190,
+            "maxY": 478,
+            "width": 171,
+            "height": 234
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 335,
+            "baseline": 299,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "sitting-secret-02",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/sitting-secret/sitting-secret-02.png",
+          "sourceSlot": {
+            "x1": 229,
+            "x2": 460,
+            "center": 341.5,
+            "usedFallback": false,
+            "width": 231,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 37,
+            "minY": 240,
+            "maxX": 188,
+            "maxY": 481,
+            "width": 152,
+            "height": 242
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 335,
+            "baseline": 299,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "sitting-secret-03",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/sitting-secret/sitting-secret-03.png",
+          "sourceSlot": {
+            "x1": 459,
+            "x2": 693,
+            "center": 577.5,
+            "usedFallback": false,
+            "width": 234,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 33,
+            "minY": 240,
+            "maxX": 204,
+            "maxY": 481,
+            "width": 172,
+            "height": 242
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 335,
+            "baseline": 299,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "sitting-secret-04",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/sitting-secret/sitting-secret-04.png",
+          "sourceSlot": {
+            "x1": 692,
+            "x2": 915,
+            "center": 808,
+            "usedFallback": false,
+            "width": 223,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 28,
+            "minY": 246,
+            "maxX": 203,
+            "maxY": 481,
+            "width": 176,
+            "height": 236
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 335,
+            "baseline": 299,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "sitting-secret-05",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/sitting-secret/sitting-secret-05.png",
+          "sourceSlot": {
+            "x1": 914,
+            "x2": 1125,
+            "center": 1020.5,
+            "usedFallback": false,
+            "width": 211,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 34,
+            "minY": 240,
+            "maxX": 181,
+            "maxY": 481,
+            "width": 148,
+            "height": 242
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 335,
+            "baseline": 299,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "sitting-secret-06",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/sitting-secret/sitting-secret-06.png",
+          "sourceSlot": {
+            "x1": 1124,
+            "x2": 1333,
+            "center": 1228.5,
+            "usedFallback": false,
+            "width": 209,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 29,
+            "minY": 237,
+            "maxX": 179,
+            "maxY": 481,
+            "width": 151,
+            "height": 245
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 335,
+            "baseline": 299,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "sitting-secret-07",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/sitting-secret/sitting-secret-07.png",
+          "sourceSlot": {
+            "x1": 1332,
+            "x2": 1541,
+            "center": 1436.5,
+            "usedFallback": false,
+            "width": 209,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 29,
+            "minY": 250,
+            "maxX": 180,
+            "maxY": 481,
+            "width": 152,
+            "height": 232
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 335,
+            "baseline": 299,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "sitting-secret-08",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/sitting-secret/sitting-secret-08.png",
+          "sourceSlot": {
+            "x1": 1540,
+            "x2": 1753,
+            "center": 1644.5,
+            "usedFallback": false,
+            "width": 213,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 30,
+            "minY": 248,
+            "maxX": 179,
+            "maxY": 481,
+            "width": 150,
+            "height": 234
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 335,
+            "baseline": 299,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "sitting-secret-09",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/sitting-secret/sitting-secret-09.png",
+          "sourceSlot": {
+            "x1": 1753,
+            "x2": 1964,
+            "center": 1861.5,
+            "usedFallback": false,
+            "width": 211,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 22,
+            "minY": 219,
+            "maxX": 209,
+            "maxY": 481,
+            "width": 188,
+            "height": 263
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 335,
+            "baseline": 299,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "sitting-secret-10",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/sitting-secret/sitting-secret-10.png",
+          "sourceSlot": {
+            "x1": 1963,
+            "x2": 2172,
+            "center": 2066,
+            "usedFallback": false,
+            "width": 209,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 28,
+            "minY": 240,
+            "maxX": 178,
+            "maxY": 481,
+            "width": 151,
+            "height": 242
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 335,
+            "baseline": 299,
+            "preserveVerticalMotion": false
+          }
+        }
+      ]
+    },
+    "fall": {
+      "label": "Fall",
+      "source": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/source/fall.png",
+      "compiledSheet": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/compiled/fall.png",
+      "fps": 9,
+      "frameWidth": 269,
+      "frameHeight": 389,
+      "groupsDetected": 10,
+      "usedFallback": false,
+      "frames": [
+        {
+          "name": "fall-01",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/fall/fall-01.png",
+          "sourceSlot": {
+            "x1": 8,
+            "x2": 228,
+            "center": 116,
+            "usedFallback": false,
+            "width": 220,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 34,
+            "minY": 216,
+            "maxX": 184,
+            "maxY": 476,
+            "width": 151,
+            "height": 261
+          },
+          "normalizedCell": {
+            "width": 269,
+            "height": 389,
+            "baseline": 353,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "fall-02",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/fall/fall-02.png",
+          "sourceSlot": {
+            "x1": 227,
+            "x2": 450,
+            "center": 338.5,
+            "usedFallback": false,
+            "width": 223,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 35,
+            "minY": 210,
+            "maxX": 188,
+            "maxY": 467,
+            "width": 154,
+            "height": 258
+          },
+          "normalizedCell": {
+            "width": 269,
+            "height": 389,
+            "baseline": 353,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "fall-03",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/fall/fall-03.png",
+          "sourceSlot": {
+            "x1": 450,
+            "x2": 675,
+            "center": 561.5,
+            "usedFallback": false,
+            "width": 225,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 27,
+            "minY": 223,
+            "maxX": 195,
+            "maxY": 435,
+            "width": 169,
+            "height": 213
+          },
+          "normalizedCell": {
+            "width": 269,
+            "height": 389,
+            "baseline": 353,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "fall-04",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/fall/fall-04.png",
+          "sourceSlot": {
+            "x1": 674,
+            "x2": 901,
+            "center": 787.5,
+            "usedFallback": false,
+            "width": 227,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 41,
+            "minY": 252,
+            "maxX": 189,
+            "maxY": 461,
+            "width": 149,
+            "height": 210
+          },
+          "normalizedCell": {
+            "width": 269,
+            "height": 389,
+            "baseline": 353,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "fall-05",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/fall/fall-05.png",
+          "sourceSlot": {
+            "x1": 901,
+            "x2": 1126,
+            "center": 1014.5,
+            "usedFallback": false,
+            "width": 225,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 12,
+            "minY": 252,
+            "maxX": 216,
+            "maxY": 493,
+            "width": 205,
+            "height": 242
+          },
+          "normalizedCell": {
+            "width": 269,
+            "height": 389,
+            "baseline": 353,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "fall-06",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/fall/fall-06.png",
+          "sourceSlot": {
+            "x1": 1125,
+            "x2": 1346,
+            "center": 1236.5,
+            "usedFallback": false,
+            "width": 221,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 33,
+            "minY": 269,
+            "maxX": 195,
+            "maxY": 515,
+            "width": 163,
+            "height": 247
+          },
+          "normalizedCell": {
+            "width": 269,
+            "height": 389,
+            "baseline": 353,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "fall-07",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/fall/fall-07.png",
+          "sourceSlot": {
+            "x1": 1345,
+            "x2": 1558,
+            "center": 1455,
+            "usedFallback": false,
+            "width": 213,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 24,
+            "minY": 314,
+            "maxX": 199,
+            "maxY": 526,
+            "width": 176,
+            "height": 213
+          },
+          "normalizedCell": {
+            "width": 269,
+            "height": 389,
+            "baseline": 353,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "fall-08",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/fall/fall-08.png",
+          "sourceSlot": {
+            "x1": 1557,
+            "x2": 1760,
+            "center": 1659.5,
+            "usedFallback": false,
+            "width": 203,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 31,
+            "minY": 354,
+            "maxX": 177,
+            "maxY": 526,
+            "width": 147,
+            "height": 173
+          },
+          "normalizedCell": {
+            "width": 269,
+            "height": 389,
+            "baseline": 353,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "fall-09",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/fall/fall-09.png",
+          "sourceSlot": {
+            "x1": 1760,
+            "x2": 1955,
+            "center": 1860.5,
+            "usedFallback": false,
+            "width": 195,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 30,
+            "minY": 394,
+            "maxX": 176,
+            "maxY": 526,
+            "width": 147,
+            "height": 133
+          },
+          "normalizedCell": {
+            "width": 269,
+            "height": 389,
+            "baseline": 353,
+            "preserveVerticalMotion": true
+          }
+        },
+        {
+          "name": "fall-10",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/fall/fall-10.png",
+          "sourceSlot": {
+            "x1": 1955,
+            "x2": 2157,
+            "center": 2049.5,
+            "usedFallback": false,
+            "width": 202,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 19,
+            "minY": 314,
+            "maxX": 167,
+            "maxY": 526,
+            "width": 149,
+            "height": 213
+          },
+          "normalizedCell": {
+            "width": 269,
+            "height": 389,
+            "baseline": 353,
+            "preserveVerticalMotion": true
+          }
+        }
+      ]
+    },
+    "climb-back": {
+      "label": "Back-view climb",
+      "source": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/source/climb-back.png",
+      "compiledSheet": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/compiled/climb-back.png",
+      "fps": 8,
+      "frameWidth": 256,
+      "frameHeight": 371,
+      "groupsDetected": 10,
+      "usedFallback": false,
+      "frames": [
+        {
+          "name": "climb-back-01",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/climb-back/climb-back-01.png",
+          "sourceSlot": {
+            "x1": 14,
+            "x2": 227,
+            "center": 120,
+            "usedFallback": false,
+            "width": 213,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 45,
+            "minY": 207,
+            "maxX": 166,
+            "maxY": 479,
+            "width": 122,
+            "height": 273
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 371,
+            "baseline": 335,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "climb-back-02",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/climb-back/climb-back-02.png",
+          "sourceSlot": {
+            "x1": 227,
+            "x2": 441,
+            "center": 334,
+            "usedFallback": false,
+            "width": 214,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 43,
+            "minY": 221,
+            "maxX": 169,
+            "maxY": 505,
+            "width": 127,
+            "height": 285
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 371,
+            "baseline": 335,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "climb-back-03",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/climb-back/climb-back-03.png",
+          "sourceSlot": {
+            "x1": 440,
+            "x2": 652,
+            "center": 547.5,
+            "usedFallback": false,
+            "width": 212,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 44,
+            "minY": 211,
+            "maxX": 168,
+            "maxY": 499,
+            "width": 125,
+            "height": 289
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 371,
+            "baseline": 335,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "climb-back-04",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/climb-back/climb-back-04.png",
+          "sourceSlot": {
+            "x1": 652,
+            "x2": 866,
+            "center": 756.5,
+            "usedFallback": false,
+            "width": 214,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 44,
+            "minY": 227,
+            "maxX": 166,
+            "maxY": 505,
+            "width": 123,
+            "height": 279
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 371,
+            "baseline": 335,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "climb-back-05",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/climb-back/climb-back-05.png",
+          "sourceSlot": {
+            "x1": 865,
+            "x2": 1077,
+            "center": 974,
+            "usedFallback": false,
+            "width": 212,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 47,
+            "minY": 212,
+            "maxX": 171,
+            "maxY": 489,
+            "width": 125,
+            "height": 278
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 371,
+            "baseline": 335,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "climb-back-06",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/climb-back/climb-back-06.png",
+          "sourceSlot": {
+            "x1": 1076,
+            "x2": 1290,
+            "center": 1179.5,
+            "usedFallback": false,
+            "width": 214,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 43,
+            "minY": 202,
+            "maxX": 164,
+            "maxY": 492,
+            "width": 122,
+            "height": 291
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 371,
+            "baseline": 335,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "climb-back-07",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/climb-back/climb-back-07.png",
+          "sourceSlot": {
+            "x1": 1289,
+            "x2": 1504,
+            "center": 1399,
+            "usedFallback": false,
+            "width": 215,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 48,
+            "minY": 224,
+            "maxX": 172,
+            "maxY": 499,
+            "width": 125,
+            "height": 276
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 371,
+            "baseline": 335,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "climb-back-08",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/climb-back/climb-back-08.png",
+          "sourceSlot": {
+            "x1": 1503,
+            "x2": 1714,
+            "center": 1608,
+            "usedFallback": false,
+            "width": 211,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 43,
+            "minY": 212,
+            "maxX": 167,
+            "maxY": 499,
+            "width": 125,
+            "height": 288
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 371,
+            "baseline": 335,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "climb-back-09",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/climb-back/climb-back-09.png",
+          "sourceSlot": {
+            "x1": 1714,
+            "x2": 1921,
+            "center": 1820,
+            "usedFallback": false,
+            "width": 207,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 47,
+            "minY": 217,
+            "maxX": 167,
+            "maxY": 499,
+            "width": 121,
+            "height": 283
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 371,
+            "baseline": 335,
+            "preserveVerticalMotion": false
+          }
+        },
+        {
+          "name": "climb-back-10",
+          "png": "/assets/imagegen-game/pixel-avatar/user-animation-sheets/frames/climb-back/climb-back-10.png",
+          "sourceSlot": {
+            "x1": 1920,
+            "x2": 2127,
+            "center": 2020.5,
+            "usedFallback": false,
+            "width": 207,
+            "height": 724
+          },
+          "bounds": {
+            "minX": 41,
+            "minY": 207,
+            "maxX": 158,
+            "maxY": 505,
+            "width": 118,
+            "height": 299
+          },
+          "normalizedCell": {
+            "width": 256,
+            "height": 371,
+            "baseline": 335,
+            "preserveVerticalMotion": false
+          }
+        }
+      ]
+    }
+  }
+}

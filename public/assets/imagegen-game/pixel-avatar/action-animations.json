@@ -1,0 +1,3851 @@
+{
+  "generatedAt": "2026-07-05T13:26:07.939Z",
+  "sourceSheets": [
+    {
+      "key": "locomotion",
+      "source": "/Users/tanishqaggarwal/Documents/crazy-react-natie-crazy-app/public/assets/imagegen-game/pixel-avatar/concepts/slice-safe/character-sheet-01-locomotion-1776x888.png",
+      "width": 1776,
+      "height": 888,
+      "cellWidth": 222,
+      "cellHeight": 296
+    },
+    {
+      "key": "platform-gravity",
+      "source": "/Users/tanishqaggarwal/Documents/crazy-react-natie-crazy-app/public/assets/imagegen-game/pixel-avatar/concepts/slice-safe/character-sheet-02-platform-gravity-1776x888.png",
+      "width": 1776,
+      "height": 888,
+      "cellWidth": 222,
+      "cellHeight": 296
+    },
+    {
+      "key": "emotes",
+      "source": "/Users/tanishqaggarwal/Documents/crazy-react-natie-crazy-app/public/assets/imagegen-game/pixel-avatar/concepts/slice-safe/character-sheet-03-emotes-1776x888.png",
+      "width": 1776,
+      "height": 888,
+      "cellWidth": 222,
+      "cellHeight": 296
+    },
+    {
+      "key": "items",
+      "source": "/Users/tanishqaggarwal/Documents/crazy-react-natie-crazy-app/public/assets/imagegen-game/pixel-avatar/concepts/slice-safe/character-sheet-04-items-1776x888.png",
+      "width": 1776,
+      "height": 888,
+      "cellWidth": 222,
+      "cellHeight": 296
+    },
+    {
+      "key": "portal-action",
+      "source": "/Users/tanishqaggarwal/Documents/crazy-react-natie-crazy-app/public/assets/imagegen-game/pixel-avatar/concepts/slice-safe/character-sheet-05-portal-action-1776x888.png",
+      "width": 1776,
+      "height": 888,
+      "cellWidth": 222,
+      "cellHeight": 296
+    }
+  ],
+  "grid": {
+    "cols": 8,
+    "rows": 3,
+    "frameWidth": 250,
+    "frameHeight": 296,
+    "baseline": 286
+  },
+  "actions": {
+    "new-idle": {
+      "label": "New idle",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-08.png"
+      ]
+    },
+    "new-walk-right": {
+      "label": "New walk right",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-08.png"
+      ]
+    },
+    "new-run-right": {
+      "label": "New run right",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-08.png"
+      ]
+    },
+    "jump-up": {
+      "label": "Jump up",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-08.png"
+      ]
+    },
+    "fall-land": {
+      "label": "Fall and land",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-08.png"
+      ]
+    },
+    "crouch-crawl": {
+      "label": "Crouch and crawl",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-08.png"
+      ]
+    },
+    "talk": {
+      "label": "Talk and explain",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-08.png"
+      ]
+    },
+    "reaction": {
+      "label": "Goofy reactions",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-08.png"
+      ]
+    },
+    "victory": {
+      "label": "Victory and dance",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-08.png"
+      ]
+    },
+    "laptop-action": {
+      "label": "Laptop action",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-08.png"
+      ]
+    },
+    "pizza-action": {
+      "label": "Pizza action",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-08.png"
+      ]
+    },
+    "coin-action": {
+      "label": "Coin action",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-08.png"
+      ]
+    },
+    "portal-action": {
+      "label": "Portal action",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-08.png"
+      ]
+    },
+    "climb-action": {
+      "label": "Climb action",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-08.png"
+      ]
+    },
+    "proof-action": {
+      "label": "Proof and recovery action",
+      "frames": [
+        "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-01.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-02.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-03.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-04.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-05.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-06.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-07.png",
+        "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-08.png"
+      ]
+    }
+  },
+  "frames": [
+    {
+      "name": "new-idle-01",
+      "sheet": "locomotion",
+      "action": "new-idle",
+      "row": 0,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 222,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 83,
+        "minY": 60,
+        "maxX": 186,
+        "maxY": 281,
+        "width": 104,
+        "height": 222
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-idle-02",
+      "sheet": "locomotion",
+      "action": "new-idle",
+      "row": 0,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 0,
+        "x2": 444,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 82,
+        "minY": 60,
+        "maxX": 185,
+        "maxY": 281,
+        "width": 104,
+        "height": 222
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-idle-03",
+      "sheet": "locomotion",
+      "action": "new-idle",
+      "row": 0,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 0,
+        "x2": 666,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 76,
+        "minY": 60,
+        "maxX": 179,
+        "maxY": 281,
+        "width": 104,
+        "height": 222
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-idle-04",
+      "sheet": "locomotion",
+      "action": "new-idle",
+      "row": 0,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 0,
+        "x2": 888,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 73,
+        "minY": 60,
+        "maxX": 176,
+        "maxY": 282,
+        "width": 104,
+        "height": 223
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-idle-05",
+      "sheet": "locomotion",
+      "action": "new-idle",
+      "row": 0,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 0,
+        "x2": 1110,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 59,
+        "minY": 60,
+        "maxX": 162,
+        "maxY": 282,
+        "width": 104,
+        "height": 223
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-idle-06",
+      "sheet": "locomotion",
+      "action": "new-idle",
+      "row": 0,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 0,
+        "x2": 1332,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 42,
+        "minY": 60,
+        "maxX": 164,
+        "maxY": 281,
+        "width": 123,
+        "height": 222
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-idle-07",
+      "sheet": "locomotion",
+      "action": "new-idle",
+      "row": 0,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 0,
+        "x2": 1554,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 43,
+        "minY": 60,
+        "maxX": 146,
+        "maxY": 281,
+        "width": 104,
+        "height": 222
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-idle-08",
+      "sheet": "locomotion",
+      "action": "new-idle",
+      "row": 0,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-idle/new-idle-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 0,
+        "x2": 1776,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 30,
+        "minY": 68,
+        "maxX": 139,
+        "maxY": 281,
+        "width": 110,
+        "height": 214
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-walk-right-01",
+      "sheet": "locomotion",
+      "action": "new-walk-right",
+      "row": 1,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 296,
+        "x2": 222,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 91,
+        "minY": 34,
+        "maxX": 181,
+        "maxY": 295,
+        "width": 91,
+        "height": 262
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-walk-right-02",
+      "sheet": "locomotion",
+      "action": "new-walk-right",
+      "row": 1,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 296,
+        "x2": 444,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 81,
+        "minY": 34,
+        "maxX": 191,
+        "maxY": 240,
+        "width": 111,
+        "height": 207
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-walk-right-03",
+      "sheet": "locomotion",
+      "action": "new-walk-right",
+      "row": 1,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 296,
+        "x2": 666,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 75,
+        "minY": 34,
+        "maxX": 179,
+        "maxY": 240,
+        "width": 105,
+        "height": 207
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-walk-right-04",
+      "sheet": "locomotion",
+      "action": "new-walk-right",
+      "row": 1,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 296,
+        "x2": 888,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 79,
+        "minY": 34,
+        "maxX": 172,
+        "maxY": 240,
+        "width": 94,
+        "height": 207
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-walk-right-05",
+      "sheet": "locomotion",
+      "action": "new-walk-right",
+      "row": 1,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 296,
+        "x2": 1110,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 65,
+        "minY": 34,
+        "maxX": 163,
+        "maxY": 240,
+        "width": 99,
+        "height": 207
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-walk-right-06",
+      "sheet": "locomotion",
+      "action": "new-walk-right",
+      "row": 1,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 296,
+        "x2": 1332,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 56,
+        "minY": 34,
+        "maxX": 157,
+        "maxY": 240,
+        "width": 102,
+        "height": 207
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-walk-right-07",
+      "sheet": "locomotion",
+      "action": "new-walk-right",
+      "row": 1,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 296,
+        "x2": 1554,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 51,
+        "minY": 34,
+        "maxX": 151,
+        "maxY": 240,
+        "width": 101,
+        "height": 207
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-walk-right-08",
+      "sheet": "locomotion",
+      "action": "new-walk-right",
+      "row": 1,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-walk-right/new-walk-right-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 296,
+        "x2": 1776,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 36,
+        "minY": 33,
+        "maxX": 126,
+        "maxY": 240,
+        "width": 91,
+        "height": 208
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-run-right-01",
+      "sheet": "locomotion",
+      "action": "new-run-right",
+      "row": 2,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 592,
+        "x2": 222,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 78,
+        "minY": 0,
+        "maxX": 221,
+        "maxY": 205,
+        "width": 144,
+        "height": 206
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-run-right-02",
+      "sheet": "locomotion",
+      "action": "new-run-right",
+      "row": 2,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 592,
+        "x2": 444,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 3,
+        "maxX": 221,
+        "maxY": 213,
+        "width": 222,
+        "height": 211
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-run-right-03",
+      "sheet": "locomotion",
+      "action": "new-run-right",
+      "row": 2,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 592,
+        "x2": 666,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 3,
+        "maxX": 221,
+        "maxY": 212,
+        "width": 222,
+        "height": 210
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-run-right-04",
+      "sheet": "locomotion",
+      "action": "new-run-right",
+      "row": 2,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 592,
+        "x2": 888,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 3,
+        "maxX": 221,
+        "maxY": 212,
+        "width": 222,
+        "height": 210
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-run-right-05",
+      "sheet": "locomotion",
+      "action": "new-run-right",
+      "row": 2,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 592,
+        "x2": 1110,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 3,
+        "maxX": 221,
+        "maxY": 212,
+        "width": 222,
+        "height": 210
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-run-right-06",
+      "sheet": "locomotion",
+      "action": "new-run-right",
+      "row": 2,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 592,
+        "x2": 1332,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 5,
+        "maxX": 218,
+        "maxY": 213,
+        "width": 219,
+        "height": 209
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-run-right-07",
+      "sheet": "locomotion",
+      "action": "new-run-right",
+      "row": 2,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 592,
+        "x2": 1554,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 3,
+        "maxX": 192,
+        "maxY": 213,
+        "width": 193,
+        "height": 211
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "new-run-right-08",
+      "sheet": "locomotion",
+      "action": "new-run-right",
+      "row": 2,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/new-run-right/new-run-right-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 592,
+        "x2": 1776,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 34,
+        "minY": 3,
+        "maxX": 194,
+        "maxY": 213,
+        "width": 161,
+        "height": 211
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "jump-up-01",
+      "sheet": "platform-gravity",
+      "action": "jump-up",
+      "row": 0,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 222,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 96,
+        "minY": 129,
+        "maxX": 221,
+        "maxY": 264,
+        "width": 126,
+        "height": 136
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "jump-up-02",
+      "sheet": "platform-gravity",
+      "action": "jump-up",
+      "row": 0,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 0,
+        "x2": 444,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 116,
+        "maxX": 221,
+        "maxY": 264,
+        "width": 222,
+        "height": 149
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "jump-up-03",
+      "sheet": "platform-gravity",
+      "action": "jump-up",
+      "row": 0,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 0,
+        "x2": 666,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 60,
+        "maxX": 216,
+        "maxY": 254,
+        "width": 217,
+        "height": 195
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "jump-up-04",
+      "sheet": "platform-gravity",
+      "action": "jump-up",
+      "row": 0,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 0,
+        "x2": 888,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 74,
+        "minY": 64,
+        "maxX": 200,
+        "maxY": 229,
+        "width": 127,
+        "height": 166
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "jump-up-05",
+      "sheet": "platform-gravity",
+      "action": "jump-up",
+      "row": 0,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 0,
+        "x2": 1110,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 72,
+        "minY": 47,
+        "maxX": 176,
+        "maxY": 235,
+        "width": 105,
+        "height": 189
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "jump-up-06",
+      "sheet": "platform-gravity",
+      "action": "jump-up",
+      "row": 0,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 0,
+        "x2": 1332,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 36,
+        "minY": 54,
+        "maxX": 172,
+        "maxY": 242,
+        "width": 137,
+        "height": 189
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "jump-up-07",
+      "sheet": "platform-gravity",
+      "action": "jump-up",
+      "row": 0,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 0,
+        "x2": 1554,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 31,
+        "minY": 64,
+        "maxX": 137,
+        "maxY": 238,
+        "width": 107,
+        "height": 175
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "jump-up-08",
+      "sheet": "platform-gravity",
+      "action": "jump-up",
+      "row": 0,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/jump-up/jump-up-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 0,
+        "x2": 1776,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 3,
+        "minY": 41,
+        "maxX": 118,
+        "maxY": 258,
+        "width": 116,
+        "height": 218
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "fall-land-01",
+      "sheet": "platform-gravity",
+      "action": "fall-land",
+      "row": 1,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 296,
+        "x2": 222,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 84,
+        "minY": 53,
+        "maxX": 221,
+        "maxY": 222,
+        "width": 138,
+        "height": 170
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "fall-land-02",
+      "sheet": "platform-gravity",
+      "action": "fall-land",
+      "row": 1,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 296,
+        "x2": 444,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 59,
+        "maxX": 221,
+        "maxY": 215,
+        "width": 222,
+        "height": 157
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "fall-land-03",
+      "sheet": "platform-gravity",
+      "action": "fall-land",
+      "row": 1,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 296,
+        "x2": 666,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 45,
+        "maxX": 202,
+        "maxY": 228,
+        "width": 203,
+        "height": 184
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "fall-land-04",
+      "sheet": "platform-gravity",
+      "action": "fall-land",
+      "row": 1,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 296,
+        "x2": 888,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 68,
+        "minY": 51,
+        "maxX": 164,
+        "maxY": 237,
+        "width": 97,
+        "height": 187
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "fall-land-05",
+      "sheet": "platform-gravity",
+      "action": "fall-land",
+      "row": 1,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 296,
+        "x2": 1110,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 20,
+        "minY": 77,
+        "maxX": 169,
+        "maxY": 239,
+        "width": 150,
+        "height": 163
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "fall-land-06",
+      "sheet": "platform-gravity",
+      "action": "fall-land",
+      "row": 1,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 296,
+        "x2": 1332,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 34,
+        "minY": 105,
+        "maxX": 149,
+        "maxY": 239,
+        "width": 116,
+        "height": 135
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "fall-land-07",
+      "sheet": "platform-gravity",
+      "action": "fall-land",
+      "row": 1,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 296,
+        "x2": 1554,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 2,
+        "minY": 91,
+        "maxX": 154,
+        "maxY": 239,
+        "width": 153,
+        "height": 149
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "fall-land-08",
+      "sheet": "platform-gravity",
+      "action": "fall-land",
+      "row": 1,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/fall-land/fall-land-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 296,
+        "x2": 1776,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 13,
+        "minY": 63,
+        "maxX": 108,
+        "maxY": 239,
+        "width": 96,
+        "height": 177
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "crouch-crawl-01",
+      "sheet": "platform-gravity",
+      "action": "crouch-crawl",
+      "row": 2,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 592,
+        "x2": 222,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 96,
+        "minY": 65,
+        "maxX": 198,
+        "maxY": 206,
+        "width": 103,
+        "height": 142
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "crouch-crawl-02",
+      "sheet": "platform-gravity",
+      "action": "crouch-crawl",
+      "row": 2,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 592,
+        "x2": 444,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 50,
+        "minY": 76,
+        "maxX": 221,
+        "maxY": 206,
+        "width": 172,
+        "height": 131
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "crouch-crawl-03",
+      "sheet": "platform-gravity",
+      "action": "crouch-crawl",
+      "row": 2,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 592,
+        "x2": 666,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 102,
+        "maxX": 221,
+        "maxY": 206,
+        "width": 222,
+        "height": 105
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "crouch-crawl-04",
+      "sheet": "platform-gravity",
+      "action": "crouch-crawl",
+      "row": 2,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 592,
+        "x2": 888,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 79,
+        "maxX": 213,
+        "maxY": 225,
+        "width": 214,
+        "height": 147
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "crouch-crawl-05",
+      "sheet": "platform-gravity",
+      "action": "crouch-crawl",
+      "row": 2,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 592,
+        "x2": 1110,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 38,
+        "minY": 8,
+        "maxX": 193,
+        "maxY": 200,
+        "width": 156,
+        "height": 193
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "crouch-crawl-06",
+      "sheet": "platform-gravity",
+      "action": "crouch-crawl",
+      "row": 2,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 592,
+        "x2": 1332,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 20,
+        "minY": 25,
+        "maxX": 158,
+        "maxY": 213,
+        "width": 139,
+        "height": 189
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "crouch-crawl-07",
+      "sheet": "platform-gravity",
+      "action": "crouch-crawl",
+      "row": 2,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 592,
+        "x2": 1554,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 12,
+        "minY": 17,
+        "maxX": 153,
+        "maxY": 213,
+        "width": 142,
+        "height": 197
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "crouch-crawl-08",
+      "sheet": "platform-gravity",
+      "action": "crouch-crawl",
+      "row": 2,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/crouch-crawl/crouch-crawl-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 592,
+        "x2": 1776,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 9,
+        "minY": 23,
+        "maxX": 104,
+        "maxY": 213,
+        "width": 96,
+        "height": 191
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "talk-01",
+      "sheet": "emotes",
+      "action": "talk",
+      "row": 0,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 222,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 70,
+        "minY": 62,
+        "maxX": 208,
+        "maxY": 288,
+        "width": 139,
+        "height": 227
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "talk-02",
+      "sheet": "emotes",
+      "action": "talk",
+      "row": 0,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 0,
+        "x2": 444,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 66,
+        "minY": 57,
+        "maxX": 209,
+        "maxY": 288,
+        "width": 144,
+        "height": 232
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "talk-03",
+      "sheet": "emotes",
+      "action": "talk",
+      "row": 0,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 0,
+        "x2": 666,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 49,
+        "minY": 61,
+        "maxX": 221,
+        "maxY": 288,
+        "width": 173,
+        "height": 228
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "talk-04",
+      "sheet": "emotes",
+      "action": "talk",
+      "row": 0,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 0,
+        "x2": 888,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 62,
+        "maxX": 215,
+        "maxY": 288,
+        "width": 216,
+        "height": 227
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "talk-05",
+      "sheet": "emotes",
+      "action": "talk",
+      "row": 0,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 0,
+        "x2": 1110,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 73,
+        "minY": 58,
+        "maxX": 210,
+        "maxY": 288,
+        "width": 138,
+        "height": 231
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "talk-06",
+      "sheet": "emotes",
+      "action": "talk",
+      "row": 0,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 0,
+        "x2": 1332,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 70,
+        "minY": 62,
+        "maxX": 174,
+        "maxY": 288,
+        "width": 105,
+        "height": 227
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "talk-07",
+      "sheet": "emotes",
+      "action": "talk",
+      "row": 0,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 0,
+        "x2": 1554,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 63,
+        "minY": 62,
+        "maxX": 204,
+        "maxY": 288,
+        "width": 142,
+        "height": 227
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "talk-08",
+      "sheet": "emotes",
+      "action": "talk",
+      "row": 0,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/talk/talk-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 0,
+        "x2": 1776,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 41,
+        "minY": 65,
+        "maxX": 194,
+        "maxY": 288,
+        "width": 154,
+        "height": 224
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "reaction-01",
+      "sheet": "emotes",
+      "action": "reaction",
+      "row": 1,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 296,
+        "x2": 222,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 69,
+        "minY": 53,
+        "maxX": 191,
+        "maxY": 262,
+        "width": 123,
+        "height": 210
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "reaction-02",
+      "sheet": "emotes",
+      "action": "reaction",
+      "row": 1,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 296,
+        "x2": 444,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 48,
+        "minY": 51,
+        "maxX": 192,
+        "maxY": 262,
+        "width": 145,
+        "height": 212
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "reaction-03",
+      "sheet": "emotes",
+      "action": "reaction",
+      "row": 1,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 296,
+        "x2": 666,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 69,
+        "minY": 51,
+        "maxX": 177,
+        "maxY": 262,
+        "width": 109,
+        "height": 212
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "reaction-04",
+      "sheet": "emotes",
+      "action": "reaction",
+      "row": 1,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 296,
+        "x2": 888,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 66,
+        "minY": 48,
+        "maxX": 190,
+        "maxY": 262,
+        "width": 125,
+        "height": 215
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "reaction-05",
+      "sheet": "emotes",
+      "action": "reaction",
+      "row": 1,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 296,
+        "x2": 1110,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 47,
+        "minY": 47,
+        "maxX": 212,
+        "maxY": 262,
+        "width": 166,
+        "height": 216
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "reaction-06",
+      "sheet": "emotes",
+      "action": "reaction",
+      "row": 1,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 296,
+        "x2": 1332,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 54,
+        "minY": 34,
+        "maxX": 198,
+        "maxY": 262,
+        "width": 145,
+        "height": 229
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "reaction-07",
+      "sheet": "emotes",
+      "action": "reaction",
+      "row": 1,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 296,
+        "x2": 1554,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 65,
+        "minY": 58,
+        "maxX": 171,
+        "maxY": 262,
+        "width": 107,
+        "height": 205
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "reaction-08",
+      "sheet": "emotes",
+      "action": "reaction",
+      "row": 1,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/reaction/reaction-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 296,
+        "x2": 1776,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 50,
+        "minY": 51,
+        "maxX": 185,
+        "maxY": 262,
+        "width": 136,
+        "height": 212
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "victory-01",
+      "sheet": "emotes",
+      "action": "victory",
+      "row": 2,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 592,
+        "x2": 222,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 61,
+        "minY": 13,
+        "maxX": 219,
+        "maxY": 234,
+        "width": 159,
+        "height": 222
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "victory-02",
+      "sheet": "emotes",
+      "action": "victory",
+      "row": 2,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 592,
+        "x2": 444,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 63,
+        "minY": 18,
+        "maxX": 200,
+        "maxY": 234,
+        "width": 138,
+        "height": 217
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "victory-03",
+      "sheet": "emotes",
+      "action": "victory",
+      "row": 2,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 592,
+        "x2": 666,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 62,
+        "minY": 15,
+        "maxX": 204,
+        "maxY": 233,
+        "width": 143,
+        "height": 219
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "victory-04",
+      "sheet": "emotes",
+      "action": "victory",
+      "row": 2,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 592,
+        "x2": 888,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 68,
+        "minY": 10,
+        "maxX": 217,
+        "maxY": 233,
+        "width": 150,
+        "height": 224
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "victory-05",
+      "sheet": "emotes",
+      "action": "victory",
+      "row": 2,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 592,
+        "x2": 1110,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 44,
+        "minY": 10,
+        "maxX": 221,
+        "maxY": 233,
+        "width": 178,
+        "height": 224
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "victory-06",
+      "sheet": "emotes",
+      "action": "victory",
+      "row": 2,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 592,
+        "x2": 1332,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 30,
+        "maxX": 181,
+        "maxY": 233,
+        "width": 182,
+        "height": 204
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "victory-07",
+      "sheet": "emotes",
+      "action": "victory",
+      "row": 2,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 592,
+        "x2": 1554,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 48,
+        "minY": 25,
+        "maxX": 180,
+        "maxY": 233,
+        "width": 133,
+        "height": 209
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "victory-08",
+      "sheet": "emotes",
+      "action": "victory",
+      "row": 2,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/victory/victory-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 592,
+        "x2": 1776,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 50,
+        "minY": 14,
+        "maxX": 185,
+        "maxY": 233,
+        "width": 136,
+        "height": 220
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "laptop-action-01",
+      "sheet": "items",
+      "action": "laptop-action",
+      "row": 0,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 222,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 82,
+        "minY": 61,
+        "maxX": 196,
+        "maxY": 274,
+        "width": 115,
+        "height": 214
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "laptop-action-02",
+      "sheet": "items",
+      "action": "laptop-action",
+      "row": 0,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 0,
+        "x2": 444,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 66,
+        "minY": 80,
+        "maxX": 221,
+        "maxY": 267,
+        "width": 156,
+        "height": 188
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "laptop-action-03",
+      "sheet": "items",
+      "action": "laptop-action",
+      "row": 0,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 0,
+        "x2": 666,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 84,
+        "maxX": 221,
+        "maxY": 271,
+        "width": 222,
+        "height": 188
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "laptop-action-04",
+      "sheet": "items",
+      "action": "laptop-action",
+      "row": 0,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 0,
+        "x2": 888,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 80,
+        "maxX": 221,
+        "maxY": 271,
+        "width": 222,
+        "height": 192
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "laptop-action-05",
+      "sheet": "items",
+      "action": "laptop-action",
+      "row": 0,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 0,
+        "x2": 1110,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 46,
+        "maxX": 221,
+        "maxY": 271,
+        "width": 222,
+        "height": 226
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "laptop-action-06",
+      "sheet": "items",
+      "action": "laptop-action",
+      "row": 0,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 0,
+        "x2": 1332,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 42,
+        "maxX": 221,
+        "maxY": 271,
+        "width": 222,
+        "height": 230
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "laptop-action-07",
+      "sheet": "items",
+      "action": "laptop-action",
+      "row": 0,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 0,
+        "x2": 1554,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 61,
+        "maxX": 203,
+        "maxY": 275,
+        "width": 204,
+        "height": 215
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "laptop-action-08",
+      "sheet": "items",
+      "action": "laptop-action",
+      "row": 0,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/laptop-action/laptop-action-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 0,
+        "x2": 1776,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 64,
+        "minY": 61,
+        "maxX": 162,
+        "maxY": 274,
+        "width": 99,
+        "height": 214
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "pizza-action-01",
+      "sheet": "items",
+      "action": "pizza-action",
+      "row": 1,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 296,
+        "x2": 222,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 95,
+        "minY": 45,
+        "maxX": 221,
+        "maxY": 253,
+        "width": 127,
+        "height": 209
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "pizza-action-02",
+      "sheet": "items",
+      "action": "pizza-action",
+      "row": 1,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 296,
+        "x2": 444,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 75,
+        "maxX": 221,
+        "maxY": 252,
+        "width": 222,
+        "height": 178
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "pizza-action-03",
+      "sheet": "items",
+      "action": "pizza-action",
+      "row": 1,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 296,
+        "x2": 666,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 59,
+        "maxX": 221,
+        "maxY": 252,
+        "width": 222,
+        "height": 194
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "pizza-action-04",
+      "sheet": "items",
+      "action": "pizza-action",
+      "row": 1,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 296,
+        "x2": 888,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 48,
+        "maxX": 221,
+        "maxY": 249,
+        "width": 222,
+        "height": 202
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "pizza-action-05",
+      "sheet": "items",
+      "action": "pizza-action",
+      "row": 1,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 296,
+        "x2": 1110,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 95,
+        "minY": 45,
+        "maxX": 210,
+        "maxY": 253,
+        "width": 116,
+        "height": 209
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "pizza-action-06",
+      "sheet": "items",
+      "action": "pizza-action",
+      "row": 1,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 296,
+        "x2": 1332,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 67,
+        "minY": 45,
+        "maxX": 221,
+        "maxY": 253,
+        "width": 155,
+        "height": 209
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "pizza-action-07",
+      "sheet": "items",
+      "action": "pizza-action",
+      "row": 1,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 296,
+        "x2": 1554,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 49,
+        "maxX": 204,
+        "maxY": 253,
+        "width": 205,
+        "height": 205
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "pizza-action-08",
+      "sheet": "items",
+      "action": "pizza-action",
+      "row": 1,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/pizza-action/pizza-action-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 296,
+        "x2": 1776,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 49,
+        "minY": 45,
+        "maxX": 172,
+        "maxY": 253,
+        "width": 124,
+        "height": 209
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "coin-action-01",
+      "sheet": "items",
+      "action": "coin-action",
+      "row": 2,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 592,
+        "x2": 222,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 79,
+        "minY": 16,
+        "maxX": 221,
+        "maxY": 225,
+        "width": 143,
+        "height": 210
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "coin-action-02",
+      "sheet": "items",
+      "action": "coin-action",
+      "row": 2,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 592,
+        "x2": 444,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 24,
+        "maxX": 221,
+        "maxY": 224,
+        "width": 222,
+        "height": 201
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "coin-action-03",
+      "sheet": "items",
+      "action": "coin-action",
+      "row": 2,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 592,
+        "x2": 666,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 17,
+        "maxX": 210,
+        "maxY": 226,
+        "width": 211,
+        "height": 210
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "coin-action-04",
+      "sheet": "items",
+      "action": "coin-action",
+      "row": 2,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 592,
+        "x2": 888,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 36,
+        "minY": 17,
+        "maxX": 221,
+        "maxY": 226,
+        "width": 186,
+        "height": 210
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "coin-action-05",
+      "sheet": "items",
+      "action": "coin-action",
+      "row": 2,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 592,
+        "x2": 1110,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 25,
+        "maxX": 186,
+        "maxY": 227,
+        "width": 187,
+        "height": 203
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "coin-action-06",
+      "sheet": "items",
+      "action": "coin-action",
+      "row": 2,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 592,
+        "x2": 1332,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 40,
+        "minY": 8,
+        "maxX": 193,
+        "maxY": 226,
+        "width": 154,
+        "height": 219
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "coin-action-07",
+      "sheet": "items",
+      "action": "coin-action",
+      "row": 2,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 592,
+        "x2": 1554,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 54,
+        "minY": 28,
+        "maxX": 194,
+        "maxY": 227,
+        "width": 141,
+        "height": 200
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "coin-action-08",
+      "sheet": "items",
+      "action": "coin-action",
+      "row": 2,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/coin-action/coin-action-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 592,
+        "x2": 1776,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 58,
+        "minY": 20,
+        "maxX": 156,
+        "maxY": 227,
+        "width": 99,
+        "height": 208
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "portal-action-01",
+      "sheet": "portal-action",
+      "action": "portal-action",
+      "row": 0,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 222,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 81,
+        "minY": 71,
+        "maxX": 203,
+        "maxY": 265,
+        "width": 123,
+        "height": 195
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "portal-action-02",
+      "sheet": "portal-action",
+      "action": "portal-action",
+      "row": 0,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 0,
+        "x2": 444,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 75,
+        "minY": 94,
+        "maxX": 212,
+        "maxY": 265,
+        "width": 138,
+        "height": 172
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "portal-action-03",
+      "sheet": "portal-action",
+      "action": "portal-action",
+      "row": 0,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 0,
+        "x2": 666,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 49,
+        "minY": 84,
+        "maxX": 221,
+        "maxY": 265,
+        "width": 173,
+        "height": 182
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "portal-action-04",
+      "sheet": "portal-action",
+      "action": "portal-action",
+      "row": 0,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 0,
+        "x2": 888,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 45,
+        "maxX": 217,
+        "maxY": 265,
+        "width": 218,
+        "height": 221
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "portal-action-05",
+      "sheet": "portal-action",
+      "action": "portal-action",
+      "row": 0,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 0,
+        "x2": 1110,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 56,
+        "minY": 81,
+        "maxX": 167,
+        "maxY": 265,
+        "width": 112,
+        "height": 185
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "portal-action-06",
+      "sheet": "portal-action",
+      "action": "portal-action",
+      "row": 0,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 0,
+        "x2": 1332,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 49,
+        "minY": 63,
+        "maxX": 165,
+        "maxY": 266,
+        "width": 117,
+        "height": 204
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "portal-action-07",
+      "sheet": "portal-action",
+      "action": "portal-action",
+      "row": 0,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 0,
+        "x2": 1554,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 47,
+        "minY": 63,
+        "maxX": 156,
+        "maxY": 272,
+        "width": 110,
+        "height": 210
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "portal-action-08",
+      "sheet": "portal-action",
+      "action": "portal-action",
+      "row": 0,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/portal-action/portal-action-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 0,
+        "x2": 1776,
+        "y2": 296,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 23,
+        "minY": 71,
+        "maxX": 148,
+        "maxY": 265,
+        "width": 126,
+        "height": 195
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "climb-action-01",
+      "sheet": "portal-action",
+      "action": "climb-action",
+      "row": 1,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 296,
+        "x2": 222,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 71,
+        "minY": 50,
+        "maxX": 195,
+        "maxY": 258,
+        "width": 125,
+        "height": 209
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "climb-action-02",
+      "sheet": "portal-action",
+      "action": "climb-action",
+      "row": 1,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 296,
+        "x2": 444,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 65,
+        "minY": 50,
+        "maxX": 188,
+        "maxY": 240,
+        "width": 124,
+        "height": 191
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "climb-action-03",
+      "sheet": "portal-action",
+      "action": "climb-action",
+      "row": 1,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 296,
+        "x2": 666,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 56,
+        "minY": 28,
+        "maxX": 185,
+        "maxY": 235,
+        "width": 130,
+        "height": 208
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "climb-action-04",
+      "sheet": "portal-action",
+      "action": "climb-action",
+      "row": 1,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 296,
+        "x2": 888,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 38,
+        "minY": 24,
+        "maxX": 183,
+        "maxY": 212,
+        "width": 146,
+        "height": 189
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "climb-action-05",
+      "sheet": "portal-action",
+      "action": "climb-action",
+      "row": 1,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 296,
+        "x2": 1110,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 26,
+        "minY": 50,
+        "maxX": 201,
+        "maxY": 225,
+        "width": 176,
+        "height": 176
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "climb-action-06",
+      "sheet": "portal-action",
+      "action": "climb-action",
+      "row": 1,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 296,
+        "x2": 1332,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 33,
+        "minY": 48,
+        "maxX": 191,
+        "maxY": 222,
+        "width": 159,
+        "height": 175
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "climb-action-07",
+      "sheet": "portal-action",
+      "action": "climb-action",
+      "row": 1,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 296,
+        "x2": 1554,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 22,
+        "minY": 32,
+        "maxX": 221,
+        "maxY": 295,
+        "width": 200,
+        "height": 264
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "climb-action-08",
+      "sheet": "portal-action",
+      "action": "climb-action",
+      "row": 1,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/climb-action/climb-action-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 296,
+        "x2": 1776,
+        "y2": 592,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 0,
+        "minY": 86,
+        "maxX": 126,
+        "maxY": 240,
+        "width": 127,
+        "height": 155
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "proof-action-01",
+      "sheet": "portal-action",
+      "action": "proof-action",
+      "row": 2,
+      "col": 0,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-01.png",
+      "sourceCell": {
+        "x1": 0,
+        "y1": 592,
+        "x2": 222,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 67,
+        "minY": 22,
+        "maxX": 207,
+        "maxY": 207,
+        "width": 141,
+        "height": 186
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "proof-action-02",
+      "sheet": "portal-action",
+      "action": "proof-action",
+      "row": 2,
+      "col": 1,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-02.png",
+      "sourceCell": {
+        "x1": 222,
+        "y1": 592,
+        "x2": 444,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 63,
+        "minY": 4,
+        "maxX": 201,
+        "maxY": 211,
+        "width": 139,
+        "height": 208
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "proof-action-03",
+      "sheet": "portal-action",
+      "action": "proof-action",
+      "row": 2,
+      "col": 2,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-03.png",
+      "sourceCell": {
+        "x1": 444,
+        "y1": 592,
+        "x2": 666,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 54,
+        "minY": 22,
+        "maxX": 189,
+        "maxY": 211,
+        "width": 136,
+        "height": 190
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "proof-action-04",
+      "sheet": "portal-action",
+      "action": "proof-action",
+      "row": 2,
+      "col": 3,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-04.png",
+      "sourceCell": {
+        "x1": 666,
+        "y1": 592,
+        "x2": 888,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 40,
+        "minY": 11,
+        "maxX": 195,
+        "maxY": 204,
+        "width": 156,
+        "height": 194
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "proof-action-05",
+      "sheet": "portal-action",
+      "action": "proof-action",
+      "row": 2,
+      "col": 4,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-05.png",
+      "sourceCell": {
+        "x1": 888,
+        "y1": 592,
+        "x2": 1110,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 54,
+        "minY": 18,
+        "maxX": 171,
+        "maxY": 207,
+        "width": 118,
+        "height": 190
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "proof-action-06",
+      "sheet": "portal-action",
+      "action": "proof-action",
+      "row": 2,
+      "col": 5,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-06.png",
+      "sourceCell": {
+        "x1": 1110,
+        "y1": 592,
+        "x2": 1332,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 42,
+        "minY": 8,
+        "maxX": 186,
+        "maxY": 207,
+        "width": 145,
+        "height": 200
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "proof-action-07",
+      "sheet": "portal-action",
+      "action": "proof-action",
+      "row": 2,
+      "col": 6,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-07.png",
+      "sourceCell": {
+        "x1": 1332,
+        "y1": 592,
+        "x2": 1554,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 19,
+        "minY": 0,
+        "maxX": 165,
+        "maxY": 189,
+        "width": 147,
+        "height": 190
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    },
+    {
+      "name": "proof-action-08",
+      "sheet": "portal-action",
+      "action": "proof-action",
+      "row": 2,
+      "col": 7,
+      "png": "/assets/imagegen-game/pixel-avatar/action-frames/proof-action/proof-action-08.png",
+      "sourceCell": {
+        "x1": 1554,
+        "y1": 592,
+        "x2": 1776,
+        "y2": 888,
+        "width": 222,
+        "height": 296
+      },
+      "bounds": {
+        "minX": 26,
+        "minY": 15,
+        "maxX": 120,
+        "maxY": 207,
+        "width": 95,
+        "height": 193
+      },
+      "normalizedCell": {
+        "width": 250,
+        "height": 296,
+        "baseline": 286
+      },
+      "remainingGreenPixels": 0
+    }
+  ]
+}
