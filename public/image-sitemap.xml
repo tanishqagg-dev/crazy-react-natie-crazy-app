@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://tanishq.work/</loc>
+    <image:image>
+      <image:loc>https://tanishq.work/assets/seo/tanishq-aggarwal-portfolio-16x9.jpg</image:loc>
+      <image:title>Tanishq Aggarwal, student founder and product builder</image:title>
+      <image:caption>Official portfolio portrait of Tanishq Aggarwal in Delhi, India.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanishq.work/about/tanishq-aggarwal/</loc>
+    <image:image>
+      <image:loc>https://tanishq.work/assets/seo/tanishq-aggarwal-product-builder-4x3.jpg</image:loc>
+      <image:title>Official portrait of Tanishq Aggarwal</image:title>
+      <image:caption>Tanishq Aggarwal is a Class 12 student founder and product builder in Delhi.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanishq.work/projects/topperly/</loc>
+    <image:image>
+      <image:loc>https://tanishq.work/assets/seo/topperly-case-study.jpg</image:loc>
+      <image:title>Pixel-art Topperly OS workspace representing Tanishq Aggarwal’s student learning product</image:title>
+      <image:caption>The portfolio translates Topperly into a playable operating system. It is an interpretive product scene, not a screenshot of the production application.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanishq.work/projects/project-grid/</loc>
+    <image:image>
+      <image:loc>https://tanishq.work/assets/seo/project-grid-case-study.jpg</image:loc>
+      <image:title>Pixel-art Project GRID planning room with a challenge wall, judging table, stage, and program controls</image:title>
+      <image:caption>The Project GRID portfolio environment turns program architecture into a backstage control room: define the problem, route builders, judge work, then open the stage.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanishq.work/projects/aestrum/</loc>
+    <image:image>
+      <image:loc>https://tanishq.work/assets/seo/aestrum-case-study.jpg</image:loc>
+      <image:title>Aestrum spatial product interface study by Tanishq Aggarwal</image:title>
+      <image:caption>An exploratory interface study used to test hierarchy, spatial composition, and product storytelling. The screens are design research, not production analytics.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tanishq.work/assets/seo/aestrum-interface-study.jpg</image:loc>
+      <image:title>Dark Aestrum portfolio timeline and responsive interface study</image:title>
+      <image:caption>A second visual direction exploring a darker system, timeline navigation, and responsive storytelling.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanishq.work/projects/oroscan/</loc>
+    <image:image>
+      <image:loc>https://tanishq.work/assets/seo/oroscan-case-study.jpg</image:loc>
+      <image:title>Pixel-art Oroscan health lab representing Tanishq Aggarwal’s early oral-screening prototype work</image:title>
+      <image:caption>A portfolio illustration of the Oroscan project space. It communicates the health-tech context without presenting the artwork as a clinical device.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanishq.work/notes/designing-topperly-from-inside-the-student-workflow/</loc>
+    <image:image>
+      <image:loc>https://tanishq.work/assets/seo/topperly-by-tanishq-aggarwal.jpg</image:loc>
+      <image:title>Designing Topperly from inside the student workflow</image:title>
+      <image:caption>Designing Topperly from inside the student workflow, written by Tanishq Aggarwal.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanishq.work/notes/what-project-grid-taught-me-about-student-programs/</loc>
+    <image:image>
+      <image:loc>https://tanishq.work/assets/seo/project-grid-by-tanishq-aggarwal.jpg</image:loc>
+      <image:title>What Project GRID taught me about student builder programs</image:title>
+      <image:caption>What Project GRID taught me about student builder programs, written by Tanishq Aggarwal.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanishq.work/notes/why-game-mechanics-influence-my-product-design/</loc>
+    <image:image>
+      <image:loc>https://tanishq.work/assets/seo/aestrum-by-tanishq-aggarwal.jpg</image:loc>
+      <image:title>Why game mechanics influence my product design</image:title>
+      <image:caption>Why game mechanics influence my product design, written by Tanishq Aggarwal.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tanishq.work/notes/turning-founder-chaos-into-systems/</loc>
+    <image:image>
+      <image:loc>https://tanishq.work/assets/seo/tanishq-aggarwal-open-graph.jpg</image:loc>
+      <image:title>Turning founder chaos into systems</image:title>
+      <image:caption>Turning founder chaos into systems, written by Tanishq Aggarwal.</image:caption>
+    </image:image>
+  </url>
+</urlset>

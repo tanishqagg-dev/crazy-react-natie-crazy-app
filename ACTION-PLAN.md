@@ -1,42 +1,40 @@
-# SEO Action Plan: tanishq.work
+# SEO Delivery Status: tanishq.work
 
-## P0: Keep indexability healthy
+Implementation date: 2026-07-11
 
-- [x] Fix custom-domain TLS provisioning.
-- [x] Add `robots.txt` with a sitemap declaration.
-- [x] Add `sitemap.xml` for the canonical homepage.
-- [x] Add canonical, robots, social metadata, and absolute image URLs.
-- [x] Add a Netlify SPA fallback so `/game` does not 404.
-- [x] Add a crawler-readable profile fallback for non-JavaScript agents.
-- [ ] Add `https://tanishq.work/sitemap.xml` to Google Search Console and request indexing for the homepage.
+## Shipped in the repository
 
-## P1: Build pages that can rank
+- [x] Prerendered canonical homepage and definitive Tanishq Aggarwal profile.
+- [x] Dedicated Topperly, Project GRID, Aestrum, and Oroscan case-study URLs.
+- [x] Four first-person build notes and an RSS feed.
+- [x] Central entity, project, note, and evidence registries.
+- [x] Stable `https://tanishq.work/#tanishq-aggarwal` Person entity.
+- [x] Route-specific titles, descriptions, canonicals, Open Graph data, and JSON-LD.
+- [x] Responsive 1:1, 4:3, and 16:9 portrait families in AVIF, WebP, and JPEG.
+- [x] Dedicated 1200 x 630 social images and compressed case-study media.
+- [x] XMP attribution and digital-source metadata on generated SEO images.
+- [x] Main sitemap, image sitemap, `robots.txt`, `llms.txt`, RSS, and IndexNow key.
+- [x] `/game/` preserved as a lazy-loaded, `noindex, follow` experience.
+- [x] Debug and game asset trees excluded from search indexing through Netlify headers.
+- [x] Static 404 page, trailing-slash redirects, security headers, and optional privacy analytics hook.
+- [x] Automated lint, build, prerender, schema, route, image, and sitemap checks.
 
-- [ ] Create `/projects/topperly/` with a unique title, problem, role, product decisions, proof links, and screenshots.
-- [ ] Create `/projects/project-grid/` with a clear explanation of the program, Aurora path, your role, and public references.
-- [ ] Create `/projects/aestrum/` with the design-system and product-interface story.
-- [ ] Create `/projects/oroscan/` with careful health-tech language and no unsupported medical claims.
-- [ ] Link every project page from the homepage and the interactive game station.
-- [ ] Give each project page one search intent instead of repeating the homepage copy.
+## Verified locally
 
-## P1: Improve entity authority
+- Lighthouse: 100 Performance, 100 Accessibility, 100 Best Practices, 100 SEO.
+- FCP: 1.4 s.
+- LCP: 1.7 s.
+- CLS: 0.
+- Total Blocking Time: 0 ms.
+- Desktop and mobile browser QA passed for the homepage, profile, Project GRID case study, a build note, and the pixel game.
 
-- [ ] Add `tanishq.work` to the LinkedIn profile and relevant public project profiles.
-- [ ] Publish one build note per project that explains a real decision, tradeoff, or result.
-- [ ] Ask official collaborators to link to the relevant project page when appropriate.
-- [ ] Keep name, role, project names, and descriptions identical across public profiles.
+## Requires account ownership after deploy
 
-## P2: Improve speed and shareability
+- [ ] Verify the `tanishq.work` Domain property in Google Search Console.
+- [ ] Submit the main and image sitemaps in Search Console.
+- [ ] Import the property into Bing Webmaster Tools.
+- [ ] Create the Plausible property and set `VITE_PLAUSIBLE_DOMAIN=tanishq.work` in Netlify.
+- [ ] Add the matching canonical case-study links to official LinkedIn, GitHub, Devpost, YouTube, and project profiles.
+- [ ] Review real query and image-impression data after 28 days.
 
-- [ ] Export headshot, banner, and room background as WebP/AVIF derivatives.
-- [ ] Create a 1200 x 630 social preview image; the current banner is 1584 x 396 and is too wide for standard link cards.
-- [ ] Add responsive image sizes and lazy loading for non-hero project art.
-- [ ] Consider loading the Three.js GRID chunk only after the visitor opens the GRID station.
-- [ ] Add a small security-header policy: `X-Content-Type-Options`, `Referrer-Policy`, and a carefully tested CSP.
-
-## Measurement loop
-
-- [ ] Connect Google Search Console.
-- [ ] Track branded queries, project queries, clicks, impressions, and CTR monthly.
-- [ ] Run PageSpeed Insights after quota access is available.
-- [ ] Re-audit after project pages ship and compare index coverage, query impressions, and backlinks.
+Google controls rankings, selected thumbnails, knowledge panels, and AI Overviews. The implementation maximizes eligibility and entity consistency but does not guarantee those search features.

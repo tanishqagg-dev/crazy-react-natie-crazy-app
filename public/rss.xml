@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Build Notes by Tanishq Aggarwal</title>
+    <link>https://tanishq.work/notes/</link>
+    <description>First-person notes about education products, student innovation programs, interface design, and founder systems.</description>
+    <language>en-IN</language>
+    <lastBuildDate>Sat, 11 Jul 2026 06:30:00 GMT</lastBuildDate>
+    <atom:link href="https://tanishq.work/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Designing Topperly from inside the student workflow</title>
+      <link>https://tanishq.work/notes/designing-topperly-from-inside-the-student-workflow/</link>
+      <guid isPermaLink="true">https://tanishq.work/notes/designing-topperly-from-inside-the-student-workflow/</guid>
+      <pubDate>Sat, 11 Jul 2026 06:30:00 GMT</pubDate>
+      <description>Why the most useful learning product decisions start with the coordination problems students face every day, not with a longer feature list.</description>
+    </item>
+    <item>
+      <title>What Project GRID taught me about student builder programs</title>
+      <link>https://tanishq.work/notes/what-project-grid-taught-me-about-student-programs/</link>
+      <guid isPermaLink="true">https://tanishq.work/notes/what-project-grid-taught-me-about-student-programs/</guid>
+      <pubDate>Sat, 11 Jul 2026 06:30:00 GMT</pubDate>
+      <description>A student innovation program becomes credible when its stages, expectations, judging, and follow-through are designed as one system.</description>
+    </item>
+    <item>
+      <title>Why game mechanics influence my product design</title>
+      <link>https://tanishq.work/notes/why-game-mechanics-influence-my-product-design/</link>
+      <guid isPermaLink="true">https://tanishq.work/notes/why-game-mechanics-influence-my-product-design/</guid>
+      <pubDate>Sat, 11 Jul 2026 06:30:00 GMT</pubDate>
+      <description>Progression, feedback, pacing, and playful reactions can make serious products easier to understand without turning them into gimmicks.</description>
+    </item>
+    <item>
+      <title>Turning founder chaos into systems</title>
+      <link>https://tanishq.work/notes/turning-founder-chaos-into-systems/</link>
+      <guid isPermaLink="true">https://tanishq.work/notes/turning-founder-chaos-into-systems/</guid>
+      <pubDate>Sat, 11 Jul 2026 06:30:00 GMT</pubDate>
+      <description>How I move from scattered ideas, outreach threads, screenshots, and feature lists toward a system that can actually ship.</description>
+    </item>
+  </channel>
+</rss>

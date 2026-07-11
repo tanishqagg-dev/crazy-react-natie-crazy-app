@@ -1,22 +1,36 @@
 # Tanishq Aggarwal
 
-> Tanishq Aggarwal is a Delhi-based Class 12 student founder and product builder focused on education technology, student innovation programs, AI-native interfaces, automation systems, and early health-tech prototypes.
+> Tanishq Aggarwal is a Delhi-based Class 12 student founder and product builder focused on education technology, student innovation programs, product design, automation, game mechanics, and early health-tech prototypes.
 
-## Primary profile
+## Canonical identity
 
-- https://tanishq.work/ - Interactive public profile with expanded interests, skills, collaborations, impact, projects, and proof.
-- https://tanishq.work/game - Playable portfolio room with project stations and the Project GRID backstage experience.
-- https://www.linkedin.com/in/tanishq-aggarwal-/ - Public professional profile.
+- [Official profile](https://tanishq.work/about/tanishq-aggarwal/): Biography, education, interests, skills, roles, and evidence boundaries.
+- [LinkedIn](https://www.linkedin.com/in/tanishq-aggarwal-/): Official professional profile.
+- [GitHub](https://github.com/tanishqagg-dev): Official public code profile.
 
-## Projects
+## Project case studies
 
-- Topperly - Student-first learning systems for planning, practice, revision, resources, question banks, mock papers, and daily academic execution.
-- Project GRID - Student innovation programs involving challenge design, outreach, judging flows, builder communities, and execution paths.
-- Aestrum - Product interfaces, automation surfaces, and intentionally designed digital experiences.
-- Oroscan - Early health-tech prototyping around oral screening and clinical-context workflows.
+- [Topperly](https://tanishq.work/projects/topperly/): Topperly is a student-first learning system for turning academic pressure into a clearer loop of planning, practice, revision, resources, and mock testing.
+- [Project GRID](https://tanishq.work/projects/project-grid/): Project GRID is a student-run innovation initiative that gives young builders structured programs, real problem statements, judging, technical direction, and a path beyond the pitch deck.
+- [Aestrum](https://tanishq.work/projects/aestrum/): Aestrum is product, interface, and automation work focused on making digital systems clearer, more intentional, and easier to trust.
+- [Oroscan](https://tanishq.work/projects/oroscan/): Oroscan is an early oral-screening prototype that introduced me to clinical-context constraints, careful claims, and the difference between a compelling demo and validated healthcare technology.
 
-## Public Project GRID references
+## First-person build notes
 
-- https://aurora.projectgrid.org/
-- https://aurora-global-hackathon-grid.devpost.com/
-- https://www.linkedin.com/company/project-grid-global
+- [Designing Topperly from inside the student workflow](https://tanishq.work/notes/designing-topperly-from-inside-the-student-workflow/): Why the most useful learning product decisions start with the coordination problems students face every day, not with a longer feature list.
+- [What Project GRID taught me about student builder programs](https://tanishq.work/notes/what-project-grid-taught-me-about-student-programs/): A student innovation program becomes credible when its stages, expectations, judging, and follow-through are designed as one system.
+- [Why game mechanics influence my product design](https://tanishq.work/notes/why-game-mechanics-influence-my-product-design/): Progression, feedback, pacing, and playful reactions can make serious products easier to understand without turning them into gimmicks.
+- [Turning founder chaos into systems](https://tanishq.work/notes/turning-founder-chaos-into-systems/): How I move from scattered ideas, outreach threads, screenshots, and feature lists toward a system that can actually ship.
+
+## Verified public references
+
+- [Aurora official site](https://aurora.projectgrid.org/): Program structure, tracks, shortlist, finalists, and partners.
+- [Aurora on Devpost](https://aurora-global-hackathon-grid.devpost.com/): Public participant count, rules, schedule, and organizer listing.
+- [Project GRID on LinkedIn](https://www.linkedin.com/company/project-grid-global): Public organization profile.
+
+## Claim policy
+
+- Public claims link to their source on the relevant case-study page.
+- Privately documented roles and awards are labelled as private proof.
+- Oroscan is described as an early prototype; no diagnosis or clinical-efficacy claim is made.
+- Generated portfolio illustrations are presented as illustrations, not documentary photographs or production screenshots.

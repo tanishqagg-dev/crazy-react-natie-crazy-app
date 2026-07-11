@@ -1,10 +1,20 @@
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
+import { bootPrivacyAnalytics } from './analytics.js'
 
-createRoot(document.getElementById('root')).render(
+bootPrivacyAnalytics()
+
+const root = document.getElementById('root')
+const application = (
   <StrictMode>
     <App />
-  </StrictMode>,
+  </StrictMode>
 )
+
+if (root.hasChildNodes()) {
+  hydrateRoot(root, application)
+} else {
+  createRoot(root).render(application)
+}

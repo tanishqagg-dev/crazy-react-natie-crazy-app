@@ -3,6 +3,75 @@
   publish = "dist"
 
 [[redirects]]
+  from = "/about/tanishq-aggarwal"
+  to = "/about/tanishq-aggarwal/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/topperly"
+  to = "/projects/topperly/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/project-grid"
+  to = "/projects/project-grid/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/aestrum"
+  to = "/projects/aestrum/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/oroscan"
+  to = "/projects/oroscan/"
+  status = 301
+
+[[redirects]]
+  from = "/notes"
+  to = "/notes/"
+  status = 301
+
+[[redirects]]
+  from = "/game"
+  to = "/game/"
+  status = 301
+
+[[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 200
+  to = "/404.html"
+  status = 404
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; base-uri 'self'; connect-src 'self' https://plausible.io; font-src 'self' data:; form-action 'self' mailto:; frame-ancestors 'none'; img-src 'self' data: blob:; object-src 'none'; script-src 'self' 'unsafe-inline' https://plausible.io; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; upgrade-insecure-requests"
+    Permissions-Policy = "camera=(), geolocation=(), microphone=(), payment=(), usb=()"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/game/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, follow"
+
+[[headers]]
+  for = "/assets/imagegen-game/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/assets/game/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/assets/topperly-os/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
