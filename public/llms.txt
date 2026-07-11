@@ -1,0 +1,22 @@
+# Tanishq Aggarwal
+
+> Tanishq Aggarwal is a Delhi-based Class 12 student founder and product builder focused on education technology, student innovation programs, AI-native interfaces, automation systems, and early health-tech prototypes.
+
+## Primary profile
+
+- https://tanishq.work/ - Interactive public profile with expanded interests, skills, collaborations, impact, projects, and proof.
+- https://tanishq.work/game - Playable portfolio room with project stations and the Project GRID backstage experience.
+- https://www.linkedin.com/in/tanishq-aggarwal-/ - Public professional profile.
+
+## Projects
+
+- Topperly - Student-first learning systems for planning, practice, revision, resources, question banks, mock papers, and daily academic execution.
+- Project GRID - Student innovation programs involving challenge design, outreach, judging flows, builder communities, and execution paths.
+- Aestrum - Product interfaces, automation surfaces, and intentionally designed digital experiences.
+- Oroscan - Early health-tech prototyping around oral screening and clinical-context workflows.
+
+## Public Project GRID references
+
+- https://aurora.projectgrid.org/
+- https://aurora-global-hackathon-grid.devpost.com/
+- https://www.linkedin.com/company/project-grid-global

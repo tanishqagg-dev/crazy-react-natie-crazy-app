@@ -419,6 +419,7 @@ function App() {
             <span>{profile.school}</span>
           </div>
           <div className="profile-actions">
+            <a href="/game">Play the portfolio</a>
             <a href={profile.linkedin} target="_blank" rel="noreferrer">
               LinkedIn
             </a>
